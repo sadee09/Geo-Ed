@@ -1,0 +1,280 @@
+{
+  "districts": [
+    {
+      "geoid": "2200030",
+      "name": "Acadia Parish School District"
+    },
+    {
+      "geoid": "2200060",
+      "name": "Allen Parish School District"
+    },
+    {
+      "geoid": "2200090",
+      "name": "Ascension Parish School District"
+    },
+    {
+      "geoid": "2200120",
+      "name": "Assumption Parish School District"
+    },
+    {
+      "geoid": "2200150",
+      "name": "Avoyelles Parish School District"
+    },
+    {
+      "geoid": "2200040",
+      "name": "Baker City School District"
+    },
+    {
+      "geoid": "2200180",
+      "name": "Beauregard Parish School District"
+    },
+    {
+      "geoid": "2200210",
+      "name": "Bienville Parish School District"
+    },
+    {
+      "geoid": "2200240",
+      "name": "Bogalusa City School District"
+    },
+    {
+      "geoid": "2200270",
+      "name": "Bossier Parish School District"
+    },
+    {
+      "geoid": "2200300",
+      "name": "Caddo Parish School District"
+    },
+    {
+      "geoid": "2200330",
+      "name": "Calcasieu Parish School District"
+    },
+    {
+      "geoid": "2200360",
+      "name": "Caldwell Parish School District"
+    },
+    {
+      "geoid": "2200390",
+      "name": "Cameron Parish School District"
+    },
+    {
+      "geoid": "2200420",
+      "name": "Catahoula Parish School District"
+    },
+    {
+      "geoid": "2206840",
+      "name": "Central Community School District"
+    },
+    {
+      "geoid": "2200450",
+      "name": "Claiborne Parish School District"
+    },
+    {
+      "geoid": "2200480",
+      "name": "Concordia Parish School District"
+    },
+    {
+      "geoid": "2200510",
+      "name": "De Soto Parish School District"
+    },
+    {
+      "geoid": "2200540",
+      "name": "East Baton Rouge Parish School District"
+    },
+    {
+      "geoid": "2200570",
+      "name": "East Carroll Parish School District"
+    },
+    {
+      "geoid": "2200600",
+      "name": "East Feliciana Parish School District"
+    },
+    {
+      "geoid": "2200630",
+      "name": "Evangeline Parish School District"
+    },
+    {
+      "geoid": "2200660",
+      "name": "Franklin Parish School District"
+    },
+    {
+      "geoid": "2200690",
+      "name": "Grant Parish School District"
+    },
+    {
+      "geoid": "2200720",
+      "name": "Iberia Parish School District"
+    },
+    {
+      "geoid": "2200750",
+      "name": "Iberville Parish School District"
+    },
+    {
+      "geoid": "2200780",
+      "name": "Jackson Parish School District"
+    },
+    {
+      "geoid": "2200810",
+      "name": "Jefferson Davis Parish School District"
+    },
+    {
+      "geoid": "2200840",
+      "name": "Jefferson Parish School District"
+    },
+    {
+      "geoid": "2200960",
+      "name": "La Salle Parish School District"
+    },
+    {
+      "geoid": "2200870",
+      "name": "Lafayette Parish School District"
+    },
+    {
+      "geoid": "2200900",
+      "name": "Lafourche Parish School District"
+    },
+    {
+      "geoid": "2200990",
+      "name": "Lincoln Parish School District"
+    },
+    {
+      "geoid": "2201020",
+      "name": "Livingston Parish School District"
+    },
+    {
+      "geoid": "2201050",
+      "name": "Madison Parish School District"
+    },
+    {
+      "geoid": "2201080",
+      "name": "Monroe City School District"
+    },
+    {
+      "geoid": "2201110",
+      "name": "Morehouse Parish School District"
+    },
+    {
+      "geoid": "2201140",
+      "name": "Natchitoches Parish School District"
+    },
+    {
+      "geoid": "2201170",
+      "name": "Orleans Parish School District"
+    },
+    {
+      "geoid": "2201200",
+      "name": "Ouachita Parish School District"
+    },
+    {
+      "geoid": "2201230",
+      "name": "Plaquemines Parish School District"
+    },
+    {
+      "geoid": "2201260",
+      "name": "Pointe Coupee Parish School District"
+    },
+    {
+      "geoid": "2201290",
+      "name": "Rapides Parish School District"
+    },
+    {
+      "geoid": "2201320",
+      "name": "Red River Parish School District"
+    },
+    {
+      "geoid": "2201350",
+      "name": "Richland Parish School District"
+    },
+    {
+      "geoid": "2201380",
+      "name": "Sabine Parish School District"
+    },
+    {
+      "geoid": "2201410",
+      "name": "St. Bernard Parish School District"
+    },
+    {
+      "geoid": "2201440",
+      "name": "St. Charles Parish School District"
+    },
+    {
+      "geoid": "2201470",
+      "name": "St. Helena Parish School District"
+    },
+    {
+      "geoid": "2201500",
+      "name": "St. James Parish School District"
+    },
+    {
+      "geoid": "2201530",
+      "name": "St. John the Baptist Parish School District"
+    },
+    {
+      "geoid": "2201560",
+      "name": "St. Landry Parish School District"
+    },
+    {
+      "geoid": "2201590",
+      "name": "St. Martin Parish School District"
+    },
+    {
+      "geoid": "2201620",
+      "name": "St. Mary Parish School District"
+    },
+    {
+      "geoid": "2201650",
+      "name": "St. Tammany Parish School District"
+    },
+    {
+      "geoid": "2201680",
+      "name": "Tangipahoa Parish School District"
+    },
+    {
+      "geoid": "2201710",
+      "name": "Tensas Parish School District"
+    },
+    {
+      "geoid": "2201740",
+      "name": "Terrebonne Parish School District"
+    },
+    {
+      "geoid": "2201770",
+      "name": "Union Parish School District"
+    },
+    {
+      "geoid": "2201800",
+      "name": "Vermilion Parish School District"
+    },
+    {
+      "geoid": "2201830",
+      "name": "Vernon Parish School District"
+    },
+    {
+      "geoid": "2201860",
+      "name": "Washington Parish School District"
+    },
+    {
+      "geoid": "2201890",
+      "name": "Webster Parish School District"
+    },
+    {
+      "geoid": "2201920",
+      "name": "West Baton Rouge Parish School District"
+    },
+    {
+      "geoid": "2201950",
+      "name": "West Carroll Parish School District"
+    },
+    {
+      "geoid": "2201980",
+      "name": "West Feliciana Parish School District"
+    },
+    {
+      "geoid": "2202010",
+      "name": "Winn Parish School District"
+    },
+    {
+      "geoid": "2200039",
+      "name": "Zachary Community School District"
+    }
+  ]
+}

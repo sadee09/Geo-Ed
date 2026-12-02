@@ -1,0 +1,10 @@
+source,region_key,metric_group,metric,series_id,year,period,value,notes
+bls_public_api_v2,regional_division,cpi,cpi_u_west_south_central_sa,CUUR0370SA0,2026,M04,131.429,"CPI-U, West South Central, SA — division including LA"
+bls_public_api_v2,louisiana_state,laus_unemployment,unemployment_rate_sa,LASST220000000000003,2026,M03,4.4,"LAUS: unemployment rate, seasonally adjusted, state"
+bls_public_api_v2,alexandria_msa,laus_unemployment,unemployment_rate_sa,LAUMT221078000000003,2026,M02,4.2,Alexandria LA MSA
+bls_public_api_v2,batonrouge_msa,laus_unemployment,unemployment_rate_sa,LAUMT221294000000003,2026,M02,4.2,Baton Rouge LA MSA
+bls_public_api_v2,lafayette_msa,laus_unemployment,unemployment_rate_sa,LAUMT222918000000003,2026,M02,4.0,Lafayette LA MSA
+bls_public_api_v2,lakecharles_msa,laus_unemployment,unemployment_rate_sa,LAUMT222934000000003,2026,M02,4.7,Lake Charles LA MSA
+bls_public_api_v2,monroe_msa,laus_unemployment,unemployment_rate_sa,LAUMT223374000000003,2026,M02,4.9,Monroe LA MSA
+bls_public_api_v2,neworleans_msa,laus_unemployment,unemployment_rate_sa,LAUMT223538000000003,2026,M02,4.5,New Orleans-Metairie LA MSA
+bls_public_api_v2,shreveport_msa,laus_unemployment,unemployment_rate_sa,LAUMT224334000000003,2026,M02,4.5,Shreveport-Bossier City LA MSA

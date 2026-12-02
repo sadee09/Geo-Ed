@@ -1,0 +1,5983 @@
+{
+  "meta": {
+    "source": "NCES Private School Universe Survey (PSS) 2021-22, public-use file",
+    "sourceUrl": "https://nces.ed.gov/surveys/pss/",
+    "notes": "Demographics = % of enrollment by race (PSS P_* fields). Orientation from PSS RELIG. Same source ProPublica uses for its private-school-demographics tool.",
+    "state": "Louisiana",
+    "generatedAt": "2026-06-29",
+    "schoolCount": 284,
+    "totalPrivateEnrollment": 79343
+  },
+  "byParish": {
+    "Jefferson": {
+      "privateSchools": 37,
+      "privateEnrollment": 9219,
+      "privateWhitePct": 70.1,
+      "privateNonwhitePct": 29.9
+    },
+    "Plaquemines": {
+      "privateSchools": 1,
+      "privateEnrollment": 22,
+      "privateWhitePct": 72.7,
+      "privateNonwhitePct": 27.3
+    },
+    "Orleans": {
+      "privateSchools": 41,
+      "privateEnrollment": 11660,
+      "privateWhitePct": 54.0,
+      "privateNonwhitePct": 46.0
+    },
+    "St. Tammany": {
+      "privateSchools": 17,
+      "privateEnrollment": 5434,
+      "privateWhitePct": 85.3,
+      "privateNonwhitePct": 14.7
+    },
+    "St. Bernard": {
+      "privateSchools": 1,
+      "privateEnrollment": 300,
+      "privateWhitePct": 79.7,
+      "privateNonwhitePct": 20.3
+    },
+    "Washington": {
+      "privateSchools": 3,
+      "privateEnrollment": 804,
+      "privateWhitePct": 92.2,
+      "privateNonwhitePct": 7.8
+    },
+    "St. John the Baptist": {
+      "privateSchools": 4,
+      "privateEnrollment": 888,
+      "privateWhitePct": 60.9,
+      "privateNonwhitePct": 39.1
+    },
+    "St. Charles": {
+      "privateSchools": 1,
+      "privateEnrollment": 344,
+      "privateWhitePct": 86.0,
+      "privateNonwhitePct": 14.0
+    },
+    "Caddo": {
+      "privateSchools": 15,
+      "privateEnrollment": 4052,
+      "privateWhitePct": 71.7,
+      "privateNonwhitePct": 28.3
+    },
+    "Avoyelles": {
+      "privateSchools": 4,
+      "privateEnrollment": 778,
+      "privateWhitePct": 90.5,
+      "privateNonwhitePct": 9.5
+    },
+    "Ouachita": {
+      "privateSchools": 10,
+      "privateEnrollment": 2050,
+      "privateWhitePct": 76.4,
+      "privateNonwhitePct": 23.6
+    },
+    "Rapides": {
+      "privateSchools": 7,
+      "privateEnrollment": 1696,
+      "privateWhitePct": 77.9,
+      "privateNonwhitePct": 22.1
+    },
+    "East Baton Rouge": {
+      "privateSchools": 40,
+      "privateEnrollment": 12591,
+      "privateWhitePct": 77.5,
+      "privateNonwhitePct": 22.5
+    },
+    "St. James": {
+      "privateSchools": 1,
+      "privateEnrollment": 227,
+      "privateWhitePct": 99.6,
+      "privateNonwhitePct": 0.4
+    },
+    "Assumption": {
+      "privateSchools": 1,
+      "privateEnrollment": 148,
+      "privateWhitePct": 81.8,
+      "privateNonwhitePct": 18.2
+    },
+    "Tangipahoa": {
+      "privateSchools": 6,
+      "privateEnrollment": 1861,
+      "privateWhitePct": 86.9,
+      "privateNonwhitePct": 13.1
+    },
+    "Lafayette": {
+      "privateSchools": 16,
+      "privateEnrollment": 6840,
+      "privateWhitePct": 82.1,
+      "privateNonwhitePct": 17.9
+    },
+    "Acadia": {
+      "privateSchools": 6,
+      "privateEnrollment": 1598,
+      "privateWhitePct": 94.5,
+      "privateNonwhitePct": 5.5
+    },
+    "St. Landry": {
+      "privateSchools": 6,
+      "privateEnrollment": 1851,
+      "privateWhitePct": 72.3,
+      "privateNonwhitePct": 27.7
+    },
+    "Iberia": {
+      "privateSchools": 5,
+      "privateEnrollment": 1395,
+      "privateWhitePct": 73.7,
+      "privateNonwhitePct": 26.3
+    },
+    "St. Mary": {
+      "privateSchools": 2,
+      "privateEnrollment": 353,
+      "privateWhitePct": 80.2,
+      "privateNonwhitePct": 19.8
+    },
+    "Lafourche": {
+      "privateSchools": 5,
+      "privateEnrollment": 1753,
+      "privateWhitePct": 79.1,
+      "privateNonwhitePct": 20.9
+    },
+    "Terrebonne": {
+      "privateSchools": 8,
+      "privateEnrollment": 3151,
+      "privateWhitePct": 80.3,
+      "privateNonwhitePct": 19.7
+    },
+    "Lincoln": {
+      "privateSchools": 3,
+      "privateEnrollment": 711,
+      "privateWhitePct": 91.7,
+      "privateNonwhitePct": 8.3
+    },
+    "East Feliciana": {
+      "privateSchools": 2,
+      "privateEnrollment": 1033,
+      "privateWhitePct": 98.6,
+      "privateNonwhitePct": 1.4
+    },
+    "Webster": {
+      "privateSchools": 1,
+      "privateEnrollment": 383,
+      "privateWhitePct": 94.5,
+      "privateNonwhitePct": 5.5
+    },
+    "Morehouse": {
+      "privateSchools": 1,
+      "privateEnrollment": 245,
+      "privateWhitePct": 93.5,
+      "privateNonwhitePct": 6.5
+    },
+    "Tensas": {
+      "privateSchools": 1,
+      "privateEnrollment": 128,
+      "privateWhitePct": 85.2,
+      "privateNonwhitePct": 14.8
+    },
+    "Franklin": {
+      "privateSchools": 2,
+      "privateEnrollment": 544,
+      "privateWhitePct": 92.7,
+      "privateNonwhitePct": 7.3
+    },
+    "Claiborne": {
+      "privateSchools": 2,
+      "privateEnrollment": 314,
+      "privateWhitePct": 94.9,
+      "privateNonwhitePct": 5.1
+    },
+    "Red River": {
+      "privateSchools": 1,
+      "privateEnrollment": 184,
+      "privateWhitePct": 98.9,
+      "privateNonwhitePct": 1.1
+    },
+    "Calcasieu": {
+      "privateSchools": 8,
+      "privateEnrollment": 2249,
+      "privateWhitePct": 82.0,
+      "privateNonwhitePct": 18.0
+    },
+    "Ascension": {
+      "privateSchools": 4,
+      "privateEnrollment": 781,
+      "privateWhitePct": 63.5,
+      "privateNonwhitePct": 36.5
+    },
+    "Pointe Coupee": {
+      "privateSchools": 1,
+      "privateEnrollment": 244,
+      "privateWhitePct": 75.4,
+      "privateNonwhitePct": 24.6
+    },
+    "St. Martin": {
+      "privateSchools": 3,
+      "privateEnrollment": 424,
+      "privateWhitePct": 89.4,
+      "privateNonwhitePct": 10.6
+    },
+    "Jefferson Davis": {
+      "privateSchools": 1,
+      "privateEnrollment": 173,
+      "privateWhitePct": 87.3,
+      "privateNonwhitePct": 12.7
+    },
+    "Madison": {
+      "privateSchools": 1,
+      "privateEnrollment": 172,
+      "privateWhitePct": 91.9,
+      "privateNonwhitePct": 8.1
+    },
+    "Vermilion": {
+      "privateSchools": 2,
+      "privateEnrollment": 593,
+      "privateWhitePct": 68.1,
+      "privateNonwhitePct": 31.9
+    },
+    "Natchitoches": {
+      "privateSchools": 2,
+      "privateEnrollment": 348,
+      "privateWhitePct": 83.6,
+      "privateNonwhitePct": 16.4
+    },
+    "LaSalle": {
+      "privateSchools": 1,
+      "privateEnrollment": 98,
+      "privateWhitePct": 91.8,
+      "privateNonwhitePct": 8.2
+    },
+    "Evangeline": {
+      "privateSchools": 1,
+      "privateEnrollment": 415,
+      "privateWhitePct": 98.6,
+      "privateNonwhitePct": 1.4
+    },
+    "Caldwell": {
+      "privateSchools": 1,
+      "privateEnrollment": 77,
+      "privateWhitePct": 92.2,
+      "privateNonwhitePct": 7.8
+    },
+    "Allen": {
+      "privateSchools": 1,
+      "privateEnrollment": 10,
+      "privateWhitePct": 0.0,
+      "privateNonwhitePct": 100.0
+    },
+    "Livingston": {
+      "privateSchools": 2,
+      "privateEnrollment": 201,
+      "privateWhitePct": 85.0,
+      "privateNonwhitePct": 15.0
+    },
+    "Iberville": {
+      "privateSchools": 2,
+      "privateEnrollment": 390,
+      "privateWhitePct": 90.5,
+      "privateNonwhitePct": 9.5
+    },
+    "West Baton Rouge": {
+      "privateSchools": 2,
+      "privateEnrollment": 452,
+      "privateWhitePct": 91.9,
+      "privateNonwhitePct": 8.1
+    },
+    "Beauregard": {
+      "privateSchools": 1,
+      "privateEnrollment": 105,
+      "privateWhitePct": 97.1,
+      "privateNonwhitePct": 2.9
+    },
+    "Catahoula": {
+      "privateSchools": 1,
+      "privateEnrollment": 54,
+      "privateWhitePct": 98.1,
+      "privateNonwhitePct": 1.9
+    }
+  },
+  "schools": [
+    {
+      "name": "Immaculate Conception School",
+      "city": "Marrero",
+      "parish": "Jefferson",
+      "lat": 29.900615,
+      "lng": -90.096559,
+      "enrollment": 402,
+      "teachers": 28.3,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 58.5,
+        "black": 17.2,
+        "hispanic": 5.0,
+        "asian": 8.7,
+        "pacific": 0.0,
+        "amIndian": 0.5,
+        "twoOrMore": 10.2
+      },
+      "nonwhitePct": 41.5
+    },
+    {
+      "name": "Our Lady Of Perpetual Help School",
+      "city": "Belle Chasse",
+      "parish": "Plaquemines",
+      "lat": 29.84236,
+      "lng": -89.998701,
+      "enrollment": 22,
+      "teachers": 3.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 72.7,
+        "black": 13.6,
+        "hispanic": 0.0,
+        "asian": 13.6,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 27.3
+    },
+    {
+      "name": "St Philip Neri School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 30.01093,
+      "lng": -90.216641,
+      "enrollment": 459,
+      "teachers": 24.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 86.5,
+        "black": 0.2,
+        "hispanic": 4.8,
+        "asian": 2.6,
+        "pacific": 0.0,
+        "amIndian": 0.7,
+        "twoOrMore": 5.2
+      },
+      "nonwhitePct": 13.5
+    },
+    {
+      "name": "Christian Brothers School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.98812,
+      "lng": -90.091111,
+      "enrollment": 753,
+      "teachers": 49.1,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 88.0,
+        "black": 4.0,
+        "hispanic": 2.1,
+        "asian": 1.3,
+        "pacific": 0.0,
+        "amIndian": 0.3,
+        "twoOrMore": 4.2
+      },
+      "nonwhitePct": 12.0
+    },
+    {
+      "name": "Holy Name Of Jesus School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.9362,
+      "lng": -90.119491,
+      "enrollment": 379,
+      "teachers": 35.8,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 86.8,
+        "black": 6.9,
+        "hispanic": 1.8,
+        "asian": 0.5,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 4.0
+      },
+      "nonwhitePct": 13.2
+    },
+    {
+      "name": "Mount Carmel Academy",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.0186,
+      "lng": -90.110571,
+      "enrollment": 1197,
+      "teachers": 114.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 82.8,
+        "black": 3.6,
+        "hispanic": 6.3,
+        "asian": 3.5,
+        "pacific": 0.0,
+        "amIndian": 0.2,
+        "twoOrMore": 3.7
+      },
+      "nonwhitePct": 17.2
+    },
+    {
+      "name": "Resurrection Of Our Lord",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.024374,
+      "lng": -89.972559,
+      "enrollment": 222,
+      "teachers": 18.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 0.0,
+        "black": 94.1,
+        "hispanic": 1.4,
+        "asian": 4.5,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "St Dominic School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.0058,
+      "lng": -90.105921,
+      "enrollment": 620,
+      "teachers": 52.1,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 92.9,
+        "black": 1.0,
+        "hispanic": 1.9,
+        "asian": 1.8,
+        "pacific": 0.0,
+        "amIndian": 0.2,
+        "twoOrMore": 2.3
+      },
+      "nonwhitePct": 7.1
+    },
+    {
+      "name": "St Marys Dominican High School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.956555,
+      "lng": -90.114043,
+      "enrollment": 891,
+      "teachers": 59.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 67.0,
+        "black": 7.9,
+        "hispanic": 9.1,
+        "asian": 3.4,
+        "pacific": 0.0,
+        "amIndian": 0.1,
+        "twoOrMore": 12.6
+      },
+      "nonwhitePct": 33.0
+    },
+    {
+      "name": "St Stephen Catholic School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.92263,
+      "lng": -90.101281,
+      "enrollment": 167,
+      "teachers": 10.9,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 2.4,
+        "black": 85.0,
+        "hispanic": 1.8,
+        "asian": 0.0,
+        "pacific": 1.8,
+        "amIndian": 0.0,
+        "twoOrMore": 9.0
+      },
+      "nonwhitePct": 97.6
+    },
+    {
+      "name": "Ursuline Academy High School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.941117,
+      "lng": -90.113694,
+      "enrollment": 469,
+      "teachers": 50.1,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 54.2,
+        "black": 13.4,
+        "hispanic": 8.3,
+        "asian": 1.1,
+        "pacific": 18.1,
+        "amIndian": 0.2,
+        "twoOrMore": 4.7
+      },
+      "nonwhitePct": 45.8
+    },
+    {
+      "name": "Our Lady Of Lourdes Elementary School",
+      "city": "Slidell",
+      "parish": "St. Tammany",
+      "lat": 30.249348,
+      "lng": -89.787952,
+      "enrollment": 268,
+      "teachers": 23.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 85.8,
+        "black": 5.2,
+        "hispanic": 1.1,
+        "asian": 6.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.9
+      },
+      "nonwhitePct": 14.2
+    },
+    {
+      "name": "Our Lady Of Prompt Succor School",
+      "city": "Chalmette",
+      "parish": "St. Bernard",
+      "lat": 29.94063,
+      "lng": -89.966779,
+      "enrollment": 300,
+      "teachers": 28.1,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 79.7,
+        "black": 8.3,
+        "hispanic": 1.3,
+        "asian": 4.3,
+        "pacific": 0.0,
+        "amIndian": 0.7,
+        "twoOrMore": 5.7
+      },
+      "nonwhitePct": 20.3
+    },
+    {
+      "name": "Annunciation Catholic School",
+      "city": "Bogalusa",
+      "parish": "Washington",
+      "lat": 30.77671,
+      "lng": -89.868191,
+      "enrollment": 75,
+      "teachers": 10.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 66.7,
+        "black": 10.7,
+        "hispanic": 8.0,
+        "asian": 6.7,
+        "pacific": 1.3,
+        "amIndian": 0.0,
+        "twoOrMore": 6.7
+      },
+      "nonwhitePct": 33.3
+    },
+    {
+      "name": "St Louis King Of France School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 30.0174,
+      "lng": -90.124031,
+      "enrollment": 130,
+      "teachers": 15.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 60.8,
+        "black": 17.7,
+        "hispanic": 11.5,
+        "asian": 3.1,
+        "pacific": 0.0,
+        "amIndian": 0.8,
+        "twoOrMore": 6.2
+      },
+      "nonwhitePct": 39.2
+    },
+    {
+      "name": "St Edward The Confessor School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 29.98353,
+      "lng": -90.187141,
+      "enrollment": 290,
+      "teachers": 31.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 83.8,
+        "black": 1.4,
+        "hispanic": 9.7,
+        "asian": 4.5,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.7
+      },
+      "nonwhitePct": 16.2
+    },
+    {
+      "name": "St Clement Of Rome School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 30.01464,
+      "lng": -90.174591,
+      "enrollment": 150,
+      "teachers": 18.9,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 86.7,
+        "black": 2.0,
+        "hispanic": 6.7,
+        "asian": 4.7,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 13.3
+    },
+    {
+      "name": "St Catherine Of Siena",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 29.98786,
+      "lng": -90.142341,
+      "enrollment": 699,
+      "teachers": 43.4,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 93.3,
+        "black": 0.3,
+        "hispanic": 3.9,
+        "asian": 1.9,
+        "pacific": 0.1,
+        "amIndian": 0.1,
+        "twoOrMore": 0.4
+      },
+      "nonwhitePct": 6.7
+    },
+    {
+      "name": "St Ann Catholic Elementary School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 30.00904,
+      "lng": -90.194421,
+      "enrollment": 615,
+      "teachers": 33.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 75.9,
+        "black": 1.1,
+        "hispanic": 13.0,
+        "asian": 5.5,
+        "pacific": 0.0,
+        "amIndian": 0.5,
+        "twoOrMore": 3.9
+      },
+      "nonwhitePct": 24.1
+    },
+    {
+      "name": "Archbishop Chapelle High School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 30.00354,
+      "lng": -90.222571,
+      "enrollment": 588,
+      "teachers": 44.8,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 80.6,
+        "black": 5.3,
+        "hispanic": 10.0,
+        "asian": 3.6,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.5
+      },
+      "nonwhitePct": 19.4
+    },
+    {
+      "name": "Visitation Of Our Lady School",
+      "city": "Marrero",
+      "parish": "Jefferson",
+      "lat": 29.85343,
+      "lng": -90.109751,
+      "enrollment": 327,
+      "teachers": 23.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 72.8,
+        "black": 4.6,
+        "hispanic": 3.1,
+        "asian": 11.6,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 8.0
+      },
+      "nonwhitePct": 27.2
+    },
+    {
+      "name": "St Joan Of Arc Catholic School",
+      "city": "La Place",
+      "parish": "St. John the Baptist",
+      "lat": 30.068129,
+      "lng": -90.499225,
+      "enrollment": 221,
+      "teachers": 18.4,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 63.3,
+        "black": 28.1,
+        "hispanic": 5.4,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 3.2
+      },
+      "nonwhitePct": 36.7
+    },
+    {
+      "name": "St Rita School",
+      "city": "Harahan",
+      "parish": "Jefferson",
+      "lat": 29.93515,
+      "lng": -90.199861,
+      "enrollment": 239,
+      "teachers": 30.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 83.7,
+        "black": 5.4,
+        "hispanic": 5.0,
+        "asian": 0.8,
+        "pacific": 0.8,
+        "amIndian": 0.8,
+        "twoOrMore": 3.3
+      },
+      "nonwhitePct": 16.3
+    },
+    {
+      "name": "St Anthony School",
+      "city": "Gretna",
+      "parish": "Jefferson",
+      "lat": 29.93012,
+      "lng": -90.049218,
+      "enrollment": 205,
+      "teachers": 11.6,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 4.4,
+        "black": 78.0,
+        "hispanic": 11.2,
+        "asian": 2.4,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 3.9
+      },
+      "nonwhitePct": 95.6
+    },
+    {
+      "name": "St Scholastica Academy",
+      "city": "Covington",
+      "parish": "St. Tammany",
+      "lat": 30.47424,
+      "lng": -90.098549,
+      "enrollment": 539,
+      "teachers": 40.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 94.1,
+        "black": 0.4,
+        "hispanic": 3.0,
+        "asian": 2.2,
+        "pacific": 0.0,
+        "amIndian": 0.2,
+        "twoOrMore": 0.2
+      },
+      "nonwhitePct": 5.9
+    },
+    {
+      "name": "St Peter Catholic School",
+      "city": "Covington",
+      "parish": "St. Tammany",
+      "lat": 30.473521,
+      "lng": -90.099676,
+      "enrollment": 696,
+      "teachers": 47.3,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 94.1,
+        "black": 0.6,
+        "hispanic": 1.9,
+        "asian": 1.6,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.9
+      },
+      "nonwhitePct": 5.9
+    },
+    {
+      "name": "St Charles Borromeo School",
+      "city": "Destrehan",
+      "parish": "St. Charles",
+      "lat": 29.95025,
+      "lng": -90.375351,
+      "enrollment": 344,
+      "teachers": 23.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 86.0,
+        "black": 5.5,
+        "hispanic": 6.1,
+        "asian": 1.2,
+        "pacific": 0.6,
+        "amIndian": 0.0,
+        "twoOrMore": 0.6
+      },
+      "nonwhitePct": 14.0
+    },
+    {
+      "name": "St Peter School",
+      "city": "Reserve",
+      "parish": "St. John the Baptist",
+      "lat": 30.057779,
+      "lng": -90.560264,
+      "enrollment": 80,
+      "teachers": 9.8,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 73.8,
+        "black": 13.8,
+        "hispanic": 6.2,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 6.2
+      },
+      "nonwhitePct": 26.2
+    },
+    {
+      "name": "St Francis Xavier Catholic School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 29.98314,
+      "lng": -90.129041,
+      "enrollment": 301,
+      "teachers": 20.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 81.4,
+        "black": 2.7,
+        "hispanic": 8.0,
+        "asian": 4.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 3.7
+      },
+      "nonwhitePct": 18.6
+    },
+    {
+      "name": "St Rosalie Elementary School",
+      "city": "Harvey",
+      "parish": "Jefferson",
+      "lat": 29.90328,
+      "lng": -90.084871,
+      "enrollment": 174,
+      "teachers": 13.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 47.1,
+        "black": 20.1,
+        "hispanic": 1.7,
+        "asian": 21.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 9.8
+      },
+      "nonwhitePct": 52.9
+    },
+    {
+      "name": "St Michael Special School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.93297,
+      "lng": -90.068311,
+      "enrollment": 154,
+      "teachers": 22.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 57.8,
+        "black": 33.8,
+        "hispanic": 3.9,
+        "asian": 1.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 3.2
+      },
+      "nonwhitePct": 42.2
+    },
+    {
+      "name": "St Cletus Elementary School",
+      "city": "Gretna",
+      "parish": "Jefferson",
+      "lat": 29.884474,
+      "lng": -90.045081,
+      "enrollment": 326,
+      "teachers": 24.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 61.7,
+        "black": 8.9,
+        "hispanic": 8.0,
+        "asian": 12.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 9.2
+      },
+      "nonwhitePct": 38.3
+    },
+    {
+      "name": "St John Berchmans Cathedral School",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.49737,
+      "lng": -93.750551,
+      "enrollment": 168,
+      "teachers": 16.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 11.9,
+        "black": 6.0,
+        "hispanic": 61.3,
+        "asian": 6.5,
+        "pacific": 1.2,
+        "amIndian": 2.4,
+        "twoOrMore": 10.7
+      },
+      "nonwhitePct": 88.1
+    },
+    {
+      "name": "Loyola College Preparatory High School",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.498,
+      "lng": -93.749601,
+      "enrollment": 376,
+      "teachers": 32.6,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 83.0,
+        "black": 6.9,
+        "hispanic": 2.1,
+        "asian": 3.2,
+        "pacific": 0.5,
+        "amIndian": 1.1,
+        "twoOrMore": 3.2
+      },
+      "nonwhitePct": 17.0
+    },
+    {
+      "name": "Sacred Heart Catholic School",
+      "city": "Moreauville",
+      "parish": "Avoyelles",
+      "lat": 31.036796,
+      "lng": -91.976881,
+      "enrollment": 205,
+      "teachers": 20.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 94.1,
+        "black": 2.9,
+        "hispanic": 1.5,
+        "asian": 1.0,
+        "pacific": 0.0,
+        "amIndian": 0.5,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 5.9
+    },
+    {
+      "name": "Our Lady Of Fatima School",
+      "city": "Monroe",
+      "parish": "Ouachita",
+      "lat": 32.52409,
+      "lng": -92.083611,
+      "enrollment": 223,
+      "teachers": 29.3,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 4.5,
+        "black": 88.8,
+        "hispanic": 2.2,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 4.5
+      },
+      "nonwhitePct": 95.5
+    },
+    {
+      "name": "Jesus The Good Shepherd School",
+      "city": "Monroe",
+      "parish": "Ouachita",
+      "lat": 32.545689,
+      "lng": -92.115567,
+      "enrollment": 233,
+      "teachers": 23.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 85.4,
+        "black": 6.0,
+        "hispanic": 1.3,
+        "asian": 5.6,
+        "pacific": 0.0,
+        "amIndian": 0.4,
+        "twoOrMore": 1.3
+      },
+      "nonwhitePct": 14.6
+    },
+    {
+      "name": "St Frances Cabrini School",
+      "city": "Alexandria",
+      "parish": "Rapides",
+      "lat": 31.28331,
+      "lng": -92.456471,
+      "enrollment": 272,
+      "teachers": 21.8,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 58.1,
+        "black": 32.0,
+        "hispanic": 4.4,
+        "asian": 2.9,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.6
+      },
+      "nonwhitePct": 41.9
+    },
+    {
+      "name": "Our Lady-Prompt Succor School",
+      "city": "Alexandria",
+      "parish": "Rapides",
+      "lat": 31.30254,
+      "lng": -92.462791,
+      "enrollment": 338,
+      "teachers": 21.9,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 96.2,
+        "black": 0.6,
+        "hispanic": 1.2,
+        "asian": 0.6,
+        "pacific": 0.0,
+        "amIndian": 0.9,
+        "twoOrMore": 0.6
+      },
+      "nonwhitePct": 3.8
+    },
+    {
+      "name": "St Anthony School",
+      "city": "Bunkie",
+      "parish": "Avoyelles",
+      "lat": 30.952786,
+      "lng": -92.190113,
+      "enrollment": 112,
+      "teachers": 11.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 93.8,
+        "black": 4.5,
+        "hispanic": 1.8,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 6.2
+    },
+    {
+      "name": "St Mary'S Assumption School",
+      "city": "Cottonport",
+      "parish": "Avoyelles",
+      "lat": 30.987003,
+      "lng": -92.054809,
+      "enrollment": 186,
+      "teachers": 10.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 79.6,
+        "black": 1.6,
+        "hispanic": 10.2,
+        "asian": 3.2,
+        "pacific": 2.7,
+        "amIndian": 0.0,
+        "twoOrMore": 2.7
+      },
+      "nonwhitePct": 20.4
+    },
+    {
+      "name": "St Francis Xavier Catholic School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.4376,
+      "lng": -91.176741,
+      "enrollment": 84,
+      "teachers": 6.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 0.0,
+        "black": 81.0,
+        "hispanic": 19.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "St Peter Chanel Interparochial School",
+      "city": "Paulina",
+      "parish": "St. James",
+      "lat": 30.02793,
+      "lng": -90.712821,
+      "enrollment": 227,
+      "teachers": 25.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 99.6,
+        "black": 0.4,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 0.4
+    },
+    {
+      "name": "St Elizabeth School",
+      "city": "Paincourtville",
+      "parish": "Assumption",
+      "lat": 29.990722,
+      "lng": -91.054913,
+      "enrollment": 148,
+      "teachers": 14.3,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 81.8,
+        "black": 17.6,
+        "hispanic": 0.7,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 18.2
+    },
+    {
+      "name": "Mater Dolorosa Catholic School",
+      "city": "Independence",
+      "parish": "Tangipahoa",
+      "lat": 30.63639,
+      "lng": -90.504112,
+      "enrollment": 117,
+      "teachers": 9.4,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 63.2,
+        "black": 26.5,
+        "hispanic": 6.8,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 3.4
+      },
+      "nonwhitePct": 36.8
+    },
+    {
+      "name": "St Thomas More Catholic School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.44991,
+      "lng": -91.055601,
+      "enrollment": 563,
+      "teachers": 34.9,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 65.2,
+        "black": 6.7,
+        "hispanic": 4.8,
+        "asian": 20.6,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.7
+      },
+      "nonwhitePct": 34.8
+    },
+    {
+      "name": "Our Lady Of Mercy Elementary School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.446875,
+      "lng": -91.125202,
+      "enrollment": 858,
+      "teachers": 99.4,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 88.6,
+        "black": 1.5,
+        "hispanic": 4.9,
+        "asian": 2.0,
+        "pacific": 0.1,
+        "amIndian": 0.2,
+        "twoOrMore": 2.7
+      },
+      "nonwhitePct": 11.4
+    },
+    {
+      "name": "St Cecilia School",
+      "city": "Broussard",
+      "parish": "Lafayette",
+      "lat": 30.14924,
+      "lng": -91.965921,
+      "enrollment": 416,
+      "teachers": 26.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 93.0,
+        "black": 1.2,
+        "hispanic": 1.2,
+        "asian": 2.4,
+        "pacific": 0.2,
+        "amIndian": 0.5,
+        "twoOrMore": 1.4
+      },
+      "nonwhitePct": 7.0
+    },
+    {
+      "name": "Carencro Catholic School",
+      "city": "Carencro",
+      "parish": "Lafayette",
+      "lat": 30.31845,
+      "lng": -92.051161,
+      "enrollment": 187,
+      "teachers": 12.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 86.6,
+        "black": 5.3,
+        "hispanic": 4.3,
+        "asian": 1.6,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.1
+      },
+      "nonwhitePct": 13.4
+    },
+    {
+      "name": "Our Mother Of Peace Elementary",
+      "city": "Church Point",
+      "parish": "Acadia",
+      "lat": 30.40777,
+      "lng": -92.215586,
+      "enrollment": 190,
+      "teachers": 11.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 94.7,
+        "black": 2.1,
+        "hispanic": 1.1,
+        "asian": 1.1,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.1
+      },
+      "nonwhitePct": 5.3
+    },
+    {
+      "name": "St Michael Elementary School",
+      "city": "Crowley",
+      "parish": "Acadia",
+      "lat": 30.226237,
+      "lng": -92.37062,
+      "enrollment": 435,
+      "teachers": 23.8,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 97.0,
+        "black": 0.9,
+        "hispanic": 0.2,
+        "asian": 0.7,
+        "pacific": 0.0,
+        "amIndian": 0.2,
+        "twoOrMore": 0.9
+      },
+      "nonwhitePct": 3.0
+    },
+    {
+      "name": "St Edmund Catholic School",
+      "city": "Eunice",
+      "parish": "St. Landry",
+      "lat": 30.498344,
+      "lng": -92.417911,
+      "enrollment": 364,
+      "teachers": 28.1,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 82.7,
+        "black": 3.0,
+        "hispanic": 6.3,
+        "asian": 1.6,
+        "pacific": 0.0,
+        "amIndian": 6.3,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 17.3
+    },
+    {
+      "name": "St Ignatius Elementary School",
+      "city": "Grand Coteau",
+      "parish": "St. Landry",
+      "lat": 30.420642,
+      "lng": -92.045511,
+      "enrollment": 309,
+      "teachers": 25.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 91.3,
+        "black": 4.5,
+        "hispanic": 1.9,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.3,
+        "twoOrMore": 1.9
+      },
+      "nonwhitePct": 8.7
+    },
+    {
+      "name": "St Francis School",
+      "city": "Iota",
+      "parish": "Acadia",
+      "lat": 30.318103,
+      "lng": -92.492455,
+      "enrollment": 126,
+      "teachers": 9.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 97.6,
+        "black": 0.0,
+        "hispanic": 1.6,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.8,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 2.4
+    },
+    {
+      "name": "Cathedral-Carmel School",
+      "city": "Lafayette",
+      "parish": "Lafayette",
+      "lat": 30.22409,
+      "lng": -92.023521,
+      "enrollment": 724,
+      "teachers": 42.4,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 99.3,
+        "black": 0.6,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.1
+      },
+      "nonwhitePct": 0.7
+    },
+    {
+      "name": "Holy Family Catholic School",
+      "city": "Lafayette",
+      "parish": "Lafayette",
+      "lat": 30.23357,
+      "lng": -92.023241,
+      "enrollment": 201,
+      "teachers": 13.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 0.0,
+        "black": 99.5,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.5
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Sts Leo-Seton Catholic School",
+      "city": "Lafayette",
+      "parish": "Lafayette",
+      "lat": 30.257104,
+      "lng": -92.012209,
+      "enrollment": 426,
+      "teachers": 21.9,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 86.9,
+        "black": 7.7,
+        "hispanic": 1.2,
+        "asian": 1.6,
+        "pacific": 0.2,
+        "amIndian": 0.5,
+        "twoOrMore": 1.9
+      },
+      "nonwhitePct": 13.1
+    },
+    {
+      "name": "Teurlings Catholic High School",
+      "city": "Lafayette",
+      "parish": "Lafayette",
+      "lat": 30.24034,
+      "lng": -91.989841,
+      "enrollment": 781,
+      "teachers": 48.9,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 85.5,
+        "black": 8.3,
+        "hispanic": 3.2,
+        "asian": 1.4,
+        "pacific": 0.0,
+        "amIndian": 0.3,
+        "twoOrMore": 1.3
+      },
+      "nonwhitePct": 14.5
+    },
+    {
+      "name": "Catholic High School",
+      "city": "New Iberia",
+      "parish": "Iberia",
+      "lat": 29.988609,
+      "lng": -91.832004,
+      "enrollment": 613,
+      "teachers": 46.8,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 78.6,
+        "black": 17.3,
+        "hispanic": 1.0,
+        "asian": 2.4,
+        "pacific": 0.2,
+        "amIndian": 0.5,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 21.4
+    },
+    {
+      "name": "Rayne Catholic Elementary",
+      "city": "Rayne",
+      "parish": "Acadia",
+      "lat": 30.232649,
+      "lng": -92.267062,
+      "enrollment": 193,
+      "teachers": 13.8,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 94.3,
+        "black": 4.1,
+        "hispanic": 1.0,
+        "asian": 0.5,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 5.7
+    },
+    {
+      "name": "St Edward School",
+      "city": "New Iberia",
+      "parish": "Iberia",
+      "lat": 30.00246,
+      "lng": -91.825471,
+      "enrollment": 213,
+      "teachers": 17.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 80.3,
+        "black": 14.6,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 5.2
+      },
+      "nonwhitePct": 19.7
+    },
+    {
+      "name": "Hanson Memorial High School",
+      "city": "Franklin",
+      "parish": "St. Mary",
+      "lat": 29.793944,
+      "lng": -91.508255,
+      "enrollment": 137,
+      "teachers": 12.8,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 82.5,
+        "black": 2.2,
+        "hispanic": 0.0,
+        "asian": 3.6,
+        "pacific": 0.0,
+        "amIndian": 8.8,
+        "twoOrMore": 2.9
+      },
+      "nonwhitePct": 17.5
+    },
+    {
+      "name": "Opelousas Catholic School",
+      "city": "Opelousas",
+      "parish": "St. Landry",
+      "lat": 30.54352,
+      "lng": -92.076921,
+      "enrollment": 547,
+      "teachers": 39.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 86.1,
+        "black": 10.1,
+        "hispanic": 0.0,
+        "asian": 1.1,
+        "pacific": 0.0,
+        "amIndian": 0.2,
+        "twoOrMore": 2.6
+      },
+      "nonwhitePct": 13.9
+    },
+    {
+      "name": "Holy Rosary Catholic School",
+      "city": "Larose",
+      "parish": "Lafourche",
+      "lat": 29.57159,
+      "lng": -90.380701,
+      "enrollment": 93,
+      "teachers": 14.6,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 89.2,
+        "black": 1.1,
+        "hispanic": 3.2,
+        "asian": 3.2,
+        "pacific": 0.0,
+        "amIndian": 2.2,
+        "twoOrMore": 1.1
+      },
+      "nonwhitePct": 10.8
+    },
+    {
+      "name": "St Bernadette School",
+      "city": "Houma",
+      "parish": "Terrebonne",
+      "lat": 29.63225,
+      "lng": -90.752171,
+      "enrollment": 407,
+      "teachers": 23.4,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 85.3,
+        "black": 3.2,
+        "hispanic": 1.2,
+        "asian": 3.2,
+        "pacific": 0.0,
+        "amIndian": 2.0,
+        "twoOrMore": 5.2
+      },
+      "nonwhitePct": 14.7
+    },
+    {
+      "name": "St Francis De Sales Cathedral School",
+      "city": "Houma",
+      "parish": "Terrebonne",
+      "lat": 29.59506,
+      "lng": -90.723491,
+      "enrollment": 575,
+      "teachers": 38.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 90.1,
+        "black": 1.7,
+        "hispanic": 3.1,
+        "asian": 0.3,
+        "pacific": 0.0,
+        "amIndian": 1.9,
+        "twoOrMore": 2.8
+      },
+      "nonwhitePct": 9.9
+    },
+    {
+      "name": "St Genevieve School",
+      "city": "Thibodaux",
+      "parish": "Lafourche",
+      "lat": 29.79054,
+      "lng": -90.839161,
+      "enrollment": 469,
+      "teachers": 28.8,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 94.0,
+        "black": 1.3,
+        "hispanic": 0.6,
+        "asian": 1.5,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.6
+      },
+      "nonwhitePct": 6.0
+    },
+    {
+      "name": "St Gregory Barbarigo School",
+      "city": "Houma",
+      "parish": "Terrebonne",
+      "lat": 29.60853,
+      "lng": -90.718501,
+      "enrollment": 146,
+      "teachers": 10.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 43.8,
+        "black": 42.5,
+        "hispanic": 6.8,
+        "asian": 1.4,
+        "pacific": 0.0,
+        "amIndian": 0.7,
+        "twoOrMore": 4.8
+      },
+      "nonwhitePct": 56.2
+    },
+    {
+      "name": "St Mary'S Nativity School",
+      "city": "Raceland",
+      "parish": "Lafourche",
+      "lat": 29.73235,
+      "lng": -90.627541,
+      "enrollment": 196,
+      "teachers": 14.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 89.3,
+        "black": 4.1,
+        "hispanic": 0.5,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 2.0,
+        "twoOrMore": 4.1
+      },
+      "nonwhitePct": 10.7
+    },
+    {
+      "name": "Central Catholic  School",
+      "city": "Morgan City",
+      "parish": "St. Mary",
+      "lat": 29.71308,
+      "lng": -91.206067,
+      "enrollment": 216,
+      "teachers": 20.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 78.7,
+        "black": 19.4,
+        "hispanic": 0.9,
+        "asian": 0.5,
+        "pacific": 0.0,
+        "amIndian": 0.5,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 21.3
+    },
+    {
+      "name": "The Montessori School For Shreveport",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.485595,
+      "lng": -93.720215,
+      "enrollment": 146,
+      "teachers": 21.3,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 78.8,
+        "black": 8.2,
+        "hispanic": 2.7,
+        "asian": 5.5,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 4.8
+      },
+      "nonwhitePct": 21.2
+    },
+    {
+      "name": "Grace Episcopal School",
+      "city": "Monroe",
+      "parish": "Ouachita",
+      "lat": 32.51556,
+      "lng": -92.124701,
+      "enrollment": 56,
+      "teachers": 13.1,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 69.6,
+        "black": 14.3,
+        "hispanic": 10.7,
+        "asian": 5.4,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 30.4
+    },
+    {
+      "name": "Episcopal High School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.42334,
+      "lng": -91.036581,
+      "enrollment": 893,
+      "teachers": 95.5,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 75.0,
+        "black": 12.3,
+        "hispanic": 2.5,
+        "asian": 6.8,
+        "pacific": 0.8,
+        "amIndian": 0.3,
+        "twoOrMore": 2.2
+      },
+      "nonwhitePct": 25.0
+    },
+    {
+      "name": "St Lukes Episcopal School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.44303,
+      "lng": -91.092061,
+      "enrollment": 195,
+      "teachers": 30.8,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 76.9,
+        "black": 8.7,
+        "hispanic": 1.5,
+        "asian": 7.7,
+        "pacific": 0.0,
+        "amIndian": 1.5,
+        "twoOrMore": 3.6
+      },
+      "nonwhitePct": 23.1
+    },
+    {
+      "name": "St Matthew'S Episcopal School",
+      "city": "Houma",
+      "parish": "Terrebonne",
+      "lat": 29.596941,
+      "lng": -90.718668,
+      "enrollment": 94,
+      "teachers": 9.3,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 76.6,
+        "black": 10.6,
+        "hispanic": 2.1,
+        "asian": 1.1,
+        "pacific": 0.0,
+        "amIndian": 5.3,
+        "twoOrMore": 4.3
+      },
+      "nonwhitePct": 23.4
+    },
+    {
+      "name": "Trinity Episcopal School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.93184,
+      "lng": -90.077881,
+      "enrollment": 334,
+      "teachers": 51.4,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 88.9,
+        "black": 4.8,
+        "hispanic": 4.2,
+        "asian": 0.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.8
+      },
+      "nonwhitePct": 11.1
+    },
+    {
+      "name": "St Georges Episcopal School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.92105,
+      "lng": -90.101201,
+      "enrollment": 211,
+      "teachers": 39.5,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 67.8,
+        "black": 9.5,
+        "hispanic": 5.7,
+        "asian": 4.3,
+        "pacific": 0.0,
+        "amIndian": 0.9,
+        "twoOrMore": 11.8
+      },
+      "nonwhitePct": 32.2
+    },
+    {
+      "name": "Cedar Creek School",
+      "city": "Ruston",
+      "parish": "Lincoln",
+      "lat": 32.555142,
+      "lng": -92.619305,
+      "enrollment": 636,
+      "teachers": 70.5,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 92.5,
+        "black": 1.7,
+        "hispanic": 0.5,
+        "asian": 3.8,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.6
+      },
+      "nonwhitePct": 7.5
+    },
+    {
+      "name": "Atonement Lutheran School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 30.00871,
+      "lng": -90.217491,
+      "enrollment": 167,
+      "teachers": 13.1,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 61.7,
+        "black": 5.4,
+        "hispanic": 23.4,
+        "asian": 4.8,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 4.8
+      },
+      "nonwhitePct": 38.3
+    },
+    {
+      "name": "Silliman Institute",
+      "city": "Clinton",
+      "parish": "East Feliciana",
+      "lat": 30.85885,
+      "lng": -91.020021,
+      "enrollment": 510,
+      "teachers": 36.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 98.4,
+        "black": 1.0,
+        "hispanic": 0.2,
+        "asian": 0.4,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 1.6
+    },
+    {
+      "name": "Lutheran High School Of Greater New Orleans",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 30.00819,
+      "lng": -90.172231,
+      "enrollment": 64,
+      "teachers": 5.8,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 42.2,
+        "black": 48.4,
+        "hispanic": 3.1,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 6.2
+      },
+      "nonwhitePct": 57.8
+    },
+    {
+      "name": "Faith Lutheran School",
+      "city": "Harahan",
+      "parish": "Jefferson",
+      "lat": 29.93778,
+      "lng": -90.206201,
+      "enrollment": 54,
+      "teachers": 6.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 51.9,
+        "black": 38.9,
+        "hispanic": 0.0,
+        "asian": 3.7,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 5.6
+      },
+      "nonwhitePct": 48.1
+    },
+    {
+      "name": "St Marks Cathedral School",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.483115,
+      "lng": -93.748865,
+      "enrollment": 228,
+      "teachers": 34.4,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 83.3,
+        "black": 5.7,
+        "hispanic": 5.7,
+        "asian": 3.5,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.8
+      },
+      "nonwhitePct": 16.7
+    },
+    {
+      "name": "St James Episcopal Day School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.44849,
+      "lng": -91.186731,
+      "enrollment": 166,
+      "teachers": 19.3,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 91.6,
+        "black": 3.6,
+        "hispanic": 0.0,
+        "asian": 3.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.8
+      },
+      "nonwhitePct": 8.4
+    },
+    {
+      "name": "Glenbrook School",
+      "city": "Minden",
+      "parish": "Webster",
+      "lat": 32.641564,
+      "lng": -93.29455,
+      "enrollment": 383,
+      "teachers": 31.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 94.5,
+        "black": 1.3,
+        "hispanic": 3.1,
+        "asian": 0.8,
+        "pacific": 0.0,
+        "amIndian": 0.3,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 5.5
+    },
+    {
+      "name": "Lake Castle Private School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.04157,
+      "lng": -89.998821,
+      "enrollment": 360,
+      "teachers": 22.1,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 6.9,
+        "black": 39.4,
+        "hispanic": 1.9,
+        "asian": 51.4,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.3
+      },
+      "nonwhitePct": 93.1
+    },
+    {
+      "name": "Louise S Mcgehee School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.93199,
+      "lng": -90.081681,
+      "enrollment": 443,
+      "teachers": 52.9,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 77.9,
+        "black": 9.9,
+        "hispanic": 1.6,
+        "asian": 2.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 8.4
+      },
+      "nonwhitePct": 22.1
+    },
+    {
+      "name": "Alexandria Country Day School",
+      "city": "Alexandria",
+      "parish": "Rapides",
+      "lat": 31.3038,
+      "lng": -92.501741,
+      "enrollment": 497,
+      "teachers": 38.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 72.0,
+        "black": 14.5,
+        "hispanic": 1.6,
+        "asian": 8.2,
+        "pacific": 0.0,
+        "amIndian": 0.4,
+        "twoOrMore": 3.2
+      },
+      "nonwhitePct": 28.0
+    },
+    {
+      "name": "Metairie Park Country Day School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 29.982992,
+      "lng": -90.13167,
+      "enrollment": 700,
+      "teachers": 93.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 74.1,
+        "black": 5.9,
+        "hispanic": 3.9,
+        "asian": 3.6,
+        "pacific": 0.3,
+        "amIndian": 0.0,
+        "twoOrMore": 12.3
+      },
+      "nonwhitePct": 25.9
+    },
+    {
+      "name": "Kehoe-France School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 29.982608,
+      "lng": -90.199644,
+      "enrollment": 273,
+      "teachers": 74.6,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 72.2,
+        "black": 1.8,
+        "hispanic": 3.7,
+        "asian": 18.3,
+        "pacific": 0.0,
+        "amIndian": 0.4,
+        "twoOrMore": 3.7
+      },
+      "nonwhitePct": 27.8
+    },
+    {
+      "name": "Oak Forest Academy",
+      "city": "Amite",
+      "parish": "Tangipahoa",
+      "lat": 30.734012,
+      "lng": -90.519313,
+      "enrollment": 676,
+      "teachers": 65.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 92.5,
+        "black": 1.8,
+        "hispanic": 0.4,
+        "asian": 3.8,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.5
+      },
+      "nonwhitePct": 7.5
+    },
+    {
+      "name": "Prairie View Academy",
+      "city": "Bastrop",
+      "parish": "Morehouse",
+      "lat": 32.779935,
+      "lng": -91.878551,
+      "enrollment": 245,
+      "teachers": 21.9,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 93.5,
+        "black": 3.3,
+        "hispanic": 1.6,
+        "asian": 1.6,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 6.5
+    },
+    {
+      "name": "Ridgewood Preparatory School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 29.97621,
+      "lng": -90.173141,
+      "enrollment": 138,
+      "teachers": 25.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 61.6,
+        "black": 10.1,
+        "hispanic": 10.1,
+        "asian": 13.0,
+        "pacific": 0.7,
+        "amIndian": 0.0,
+        "twoOrMore": 4.3
+      },
+      "nonwhitePct": 38.4
+    },
+    {
+      "name": "Riverside Academy",
+      "city": "Reserve",
+      "parish": "St. John the Baptist",
+      "lat": 30.062144,
+      "lng": -90.561387,
+      "enrollment": 456,
+      "teachers": 29.6,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 67.5,
+        "black": 26.8,
+        "hispanic": 3.9,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.8
+      },
+      "nonwhitePct": 32.5
+    },
+    {
+      "name": "Southfield School",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.45747,
+      "lng": -93.751841,
+      "enrollment": 295,
+      "teachers": 19.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 74.9,
+        "black": 9.2,
+        "hispanic": 6.1,
+        "asian": 5.8,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 4.1
+      },
+      "nonwhitePct": 25.1
+    },
+    {
+      "name": "Tensas Academy",
+      "city": "Saint Joseph",
+      "parish": "Tensas",
+      "lat": 31.929953,
+      "lng": -91.246916,
+      "enrollment": 128,
+      "teachers": 21.8,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 85.2,
+        "black": 3.1,
+        "hispanic": 9.4,
+        "asian": 1.6,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.8
+      },
+      "nonwhitePct": 14.8
+    },
+    {
+      "name": "Trinity Episcopal Day School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.41666,
+      "lng": -91.156521,
+      "enrollment": 105,
+      "teachers": 11.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 86.7,
+        "black": 4.8,
+        "hispanic": 1.9,
+        "asian": 1.9,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 4.8
+      },
+      "nonwhitePct": 13.3
+    },
+    {
+      "name": "First Baptist Church School",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.46881,
+      "lng": -93.739583,
+      "enrollment": 346,
+      "teachers": 62.9,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 97.1,
+        "black": 1.2,
+        "hispanic": 1.2,
+        "asian": 0.6,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 2.9
+    },
+    {
+      "name": "Central Private School",
+      "city": "Baker",
+      "parish": "East Baton Rouge",
+      "lat": 30.5663,
+      "lng": -91.060391,
+      "enrollment": 461,
+      "teachers": 41.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 93.1,
+        "black": 0.7,
+        "hispanic": 2.6,
+        "asian": 2.4,
+        "pacific": 0.2,
+        "amIndian": 1.1,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 6.9
+    },
+    {
+      "name": "Calvary Baptist Academy",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.40376,
+      "lng": -93.761111,
+      "enrollment": 852,
+      "teachers": 61.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 82.6,
+        "black": 13.7,
+        "hispanic": 1.5,
+        "asian": 0.7,
+        "pacific": 0.0,
+        "amIndian": 0.6,
+        "twoOrMore": 0.8
+      },
+      "nonwhitePct": 17.4
+    },
+    {
+      "name": "River Oaks School",
+      "city": "Monroe",
+      "parish": "Ouachita",
+      "lat": 32.56665,
+      "lng": -92.062111,
+      "enrollment": 226,
+      "teachers": 38.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 83.6,
+        "black": 5.3,
+        "hispanic": 2.2,
+        "asian": 8.4,
+        "pacific": 0.4,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 16.4
+    },
+    {
+      "name": "Bethel Christian School",
+      "city": "Ruston",
+      "parish": "Lincoln",
+      "lat": 32.49821,
+      "lng": -92.641701,
+      "enrollment": 53,
+      "teachers": 9.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 86.8,
+        "black": 5.7,
+        "hispanic": 3.8,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 3.8
+      },
+      "nonwhitePct": 13.2
+    },
+    {
+      "name": "Franklin Academy",
+      "city": "Winnsboro",
+      "parish": "Franklin",
+      "lat": 32.15631,
+      "lng": -91.706257,
+      "enrollment": 217,
+      "teachers": 25.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 96.8,
+        "black": 0.9,
+        "hispanic": 0.0,
+        "asian": 2.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 3.2
+    },
+    {
+      "name": "Claiborne Academy",
+      "city": "Haynesville",
+      "parish": "Claiborne",
+      "lat": 32.863091,
+      "lng": -93.080545,
+      "enrollment": 179,
+      "teachers": 18.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 97.8,
+        "black": 0.6,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.6,
+        "amIndian": 0.0,
+        "twoOrMore": 1.1
+      },
+      "nonwhitePct": 2.2
+    },
+    {
+      "name": "Riverdale Academy",
+      "city": "Coushatta",
+      "parish": "Red River",
+      "lat": 32.16381,
+      "lng": -93.429381,
+      "enrollment": 184,
+      "teachers": 16.9,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 98.9,
+        "black": 0.5,
+        "hispanic": 0.5,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 1.1
+    },
+    {
+      "name": "Bishop Noland Episcopal Day School",
+      "city": "Lake Charles",
+      "parish": "Calcasieu",
+      "lat": 30.23088,
+      "lng": -93.209001,
+      "enrollment": 305,
+      "teachers": 32.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 74.8,
+        "black": 5.2,
+        "hispanic": 3.6,
+        "asian": 10.2,
+        "pacific": 0.0,
+        "amIndian": 4.6,
+        "twoOrMore": 1.6
+      },
+      "nonwhitePct": 25.2
+    },
+    {
+      "name": "Bowling Green School",
+      "city": "Franklinton",
+      "parish": "Washington",
+      "lat": 30.838519,
+      "lng": -90.157033,
+      "enrollment": 435,
+      "teachers": 45.1,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 97.0,
+        "black": 1.1,
+        "hispanic": 1.1,
+        "asian": 0.7,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 3.0
+    },
+    {
+      "name": "Hope Baptist School",
+      "city": "Alexandria",
+      "parish": "Rapides",
+      "lat": 31.29506,
+      "lng": -92.538991,
+      "enrollment": 24,
+      "teachers": 3.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 83.3,
+        "black": 16.7,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 16.7
+    },
+    {
+      "name": "Concordia Lutheran School",
+      "city": "Marrero",
+      "parish": "Jefferson",
+      "lat": 29.894872,
+      "lng": -90.122538,
+      "enrollment": 156,
+      "teachers": 10.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 5.8,
+        "black": 87.8,
+        "hispanic": 1.3,
+        "asian": 1.3,
+        "pacific": 0.0,
+        "amIndian": 0.6,
+        "twoOrMore": 3.2
+      },
+      "nonwhitePct": 94.2
+    },
+    {
+      "name": "Ascension Catholic Diocesan Regional School",
+      "city": "Donaldsonville",
+      "parish": "Ascension",
+      "lat": 30.10211,
+      "lng": -90.985131,
+      "enrollment": 388,
+      "teachers": 35.3,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 74.7,
+        "black": 21.4,
+        "hispanic": 0.8,
+        "asian": 1.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.1
+      },
+      "nonwhitePct": 25.3
+    },
+    {
+      "name": "Ascension Episcopal School",
+      "city": "Lafayette",
+      "parish": "Lafayette",
+      "lat": 30.102962,
+      "lng": -92.017088,
+      "enrollment": 623,
+      "teachers": 84.5,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 91.0,
+        "black": 1.1,
+        "hispanic": 3.0,
+        "asian": 1.9,
+        "pacific": 0.0,
+        "amIndian": 1.3,
+        "twoOrMore": 1.6
+      },
+      "nonwhitePct": 9.0
+    },
+    {
+      "name": "Bishop Mcmanus Academy",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.05538,
+      "lng": -89.951252,
+      "enrollment": 100,
+      "teachers": 8.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 3.0,
+        "black": 91.0,
+        "hispanic": 2.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 4.0
+      },
+      "nonwhitePct": 97.0
+    },
+    {
+      "name": "False River Academy",
+      "city": "New Roads",
+      "parish": "Pointe Coupee",
+      "lat": 30.688464,
+      "lng": -91.45516,
+      "enrollment": 244,
+      "teachers": 23.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 75.4,
+        "black": 23.0,
+        "hispanic": 1.2,
+        "asian": 0.4,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 24.6
+    },
+    {
+      "name": "Ascension Of Our Lord Catholic School",
+      "city": "La Place",
+      "parish": "St. John the Baptist",
+      "lat": 30.084297,
+      "lng": -90.481198,
+      "enrollment": 131,
+      "teachers": 11.9,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 26.0,
+        "black": 61.8,
+        "hispanic": 9.9,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.3
+      },
+      "nonwhitePct": 74.0
+    },
+    {
+      "name": "St Thomas More Catholic High School",
+      "city": "Lafayette",
+      "parish": "Lafayette",
+      "lat": 30.14575,
+      "lng": -92.040881,
+      "enrollment": 928,
+      "teachers": 77.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 93.3,
+        "black": 2.4,
+        "hispanic": 2.3,
+        "asian": 1.6,
+        "pacific": 0.0,
+        "amIndian": 0.4,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 6.7
+    },
+    {
+      "name": "St Bernard School",
+      "city": "Breaux Bridge",
+      "parish": "St. Martin",
+      "lat": 30.274923,
+      "lng": -91.898817,
+      "enrollment": 347,
+      "teachers": 23.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 90.8,
+        "black": 4.3,
+        "hispanic": 2.0,
+        "asian": 0.9,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.0
+      },
+      "nonwhitePct": 9.2
+    },
+    {
+      "name": "Immaculate Conception Cathedral School",
+      "city": "Lake Charles",
+      "parish": "Calcasieu",
+      "lat": 30.21976,
+      "lng": -93.219561,
+      "enrollment": 341,
+      "teachers": 25.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 91.8,
+        "black": 2.6,
+        "hispanic": 2.1,
+        "asian": 0.9,
+        "pacific": 0.0,
+        "amIndian": 1.2,
+        "twoOrMore": 1.5
+      },
+      "nonwhitePct": 8.2
+    },
+    {
+      "name": "Our Lady Queen Of Heaven School",
+      "city": "Lake Charles",
+      "parish": "Calcasieu",
+      "lat": 30.18622,
+      "lng": -93.229141,
+      "enrollment": 563,
+      "teachers": 42.8,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 88.1,
+        "black": 2.0,
+        "hispanic": 1.4,
+        "asian": 5.2,
+        "pacific": 0.0,
+        "amIndian": 0.2,
+        "twoOrMore": 3.2
+      },
+      "nonwhitePct": 11.9
+    },
+    {
+      "name": "St Margaret Catholic School",
+      "city": "Lake Charles",
+      "parish": "Calcasieu",
+      "lat": 30.20804,
+      "lng": -93.204431,
+      "enrollment": 232,
+      "teachers": 20.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 59.9,
+        "black": 21.6,
+        "hispanic": 8.2,
+        "asian": 1.7,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 8.6
+      },
+      "nonwhitePct": 40.1
+    },
+    {
+      "name": "Our Lady Immaculate School",
+      "city": "Jennings",
+      "parish": "Jefferson Davis",
+      "lat": 30.23448,
+      "lng": -92.6498,
+      "enrollment": 173,
+      "teachers": 15.1,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 87.3,
+        "black": 3.5,
+        "hispanic": 3.5,
+        "asian": 1.2,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 4.6
+      },
+      "nonwhitePct": 12.7
+    },
+    {
+      "name": "Gethsemane Christian Academy",
+      "city": "Lafayette",
+      "parish": "Lafayette",
+      "lat": 30.22001,
+      "lng": -92.003971,
+      "enrollment": 25,
+      "teachers": 8.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 0.0,
+        "black": 92.0,
+        "hispanic": 8.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Episcopal School Of Acadiana",
+      "city": "Cade",
+      "parish": "Lafayette",
+      "lat": 30.198494,
+      "lng": -92.004226,
+      "enrollment": 542,
+      "teachers": 89.3,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 82.8,
+        "black": 4.2,
+        "hispanic": 2.4,
+        "asian": 8.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.2
+      },
+      "nonwhitePct": 17.2
+    },
+    {
+      "name": "Northside Christian School",
+      "city": "Crowley",
+      "parish": "Acadia",
+      "lat": 30.225854,
+      "lng": -92.369765,
+      "enrollment": 316,
+      "teachers": 22.8,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 88.0,
+        "black": 5.4,
+        "hispanic": 0.3,
+        "asian": 1.6,
+        "pacific": 0.9,
+        "amIndian": 0.0,
+        "twoOrMore": 3.8
+      },
+      "nonwhitePct": 12.0
+    },
+    {
+      "name": "Ascension Christian School, Elementary",
+      "city": "Gonzales",
+      "parish": "Ascension",
+      "lat": 30.219041,
+      "lng": -90.892165,
+      "enrollment": 240,
+      "teachers": 20.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 76.2,
+        "black": 14.6,
+        "hispanic": 3.3,
+        "asian": 1.7,
+        "pacific": 0.0,
+        "amIndian": 1.2,
+        "twoOrMore": 2.9
+      },
+      "nonwhitePct": 23.8
+    },
+    {
+      "name": "Trinity Lutheran School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.42596,
+      "lng": -91.018491,
+      "enrollment": 72,
+      "teachers": 6.4,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 70.8,
+        "black": 19.4,
+        "hispanic": 0.0,
+        "asian": 1.4,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 8.3
+      },
+      "nonwhitePct": 29.2
+    },
+    {
+      "name": "Victory Christian Academy",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.487704,
+      "lng": -91.037445,
+      "enrollment": 231,
+      "teachers": 18.5,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 77.9,
+        "black": 12.6,
+        "hispanic": 2.6,
+        "asian": 2.2,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 4.8
+      },
+      "nonwhitePct": 22.1
+    },
+    {
+      "name": "Hosanna Christian Academy",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.44223,
+      "lng": -91.091601,
+      "enrollment": 385,
+      "teachers": 29.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 0.0,
+        "black": 97.1,
+        "hispanic": 2.1,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.8
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Martin Luther King Jr Christian Academy",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.489448,
+      "lng": -91.138706,
+      "enrollment": 74,
+      "teachers": 6.8,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 0.0,
+        "black": 100.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Greater Baton Rouge Hope Academy",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.3767,
+      "lng": -91.017261,
+      "enrollment": 62,
+      "teachers": 8.4,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 43.5,
+        "black": 53.2,
+        "hispanic": 1.6,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.6
+      },
+      "nonwhitePct": 56.5
+    },
+    {
+      "name": "Memorial Baptist School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 30.00722,
+      "lng": -90.205121,
+      "enrollment": 247,
+      "teachers": 16.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 47.0,
+        "black": 12.1,
+        "hispanic": 37.2,
+        "asian": 1.2,
+        "pacific": 1.2,
+        "amIndian": 0.0,
+        "twoOrMore": 1.2
+      },
+      "nonwhitePct": 53.0
+    },
+    {
+      "name": "Epiphany Day School",
+      "city": "New Iberia",
+      "parish": "Iberia",
+      "lat": 30.00834,
+      "lng": -91.821701,
+      "enrollment": 69,
+      "teachers": 10.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 81.2,
+        "black": 8.7,
+        "hispanic": 1.4,
+        "asian": 4.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 4.3
+      },
+      "nonwhitePct": 18.8
+    },
+    {
+      "name": "St Jude School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.36625,
+      "lng": -91.121111,
+      "enrollment": 495,
+      "teachers": 35.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 87.3,
+        "black": 2.8,
+        "hispanic": 3.4,
+        "asian": 2.4,
+        "pacific": 1.0,
+        "amIndian": 0.4,
+        "twoOrMore": 2.6
+      },
+      "nonwhitePct": 12.7
+    },
+    {
+      "name": "St Thomas Aquinas Regional Catholic High School",
+      "city": "Hammond",
+      "parish": "Tangipahoa",
+      "lat": 30.529226,
+      "lng": -90.487945,
+      "enrollment": 297,
+      "teachers": 25.6,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 81.5,
+        "black": 10.8,
+        "hispanic": 0.0,
+        "asian": 0.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 7.4
+      },
+      "nonwhitePct": 18.5
+    },
+    {
+      "name": "Evangel Christian Academy",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.43582,
+      "lng": -93.873131,
+      "enrollment": 467,
+      "teachers": 54.3,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 53.5,
+        "black": 34.7,
+        "hispanic": 4.5,
+        "asian": 2.1,
+        "pacific": 0.6,
+        "amIndian": 0.9,
+        "twoOrMore": 3.6
+      },
+      "nonwhitePct": 46.5
+    },
+    {
+      "name": "Acadiana Christian School",
+      "city": "New Iberia",
+      "parish": "Iberia",
+      "lat": 29.96449,
+      "lng": -91.773791,
+      "enrollment": 186,
+      "teachers": 7.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 61.3,
+        "black": 22.0,
+        "hispanic": 1.1,
+        "asian": 2.2,
+        "pacific": 0.0,
+        "amIndian": 2.7,
+        "twoOrMore": 10.8
+      },
+      "nonwhitePct": 38.7
+    },
+    {
+      "name": "Tallulah Academy",
+      "city": "Tallulah",
+      "parish": "Madison",
+      "lat": 32.398182,
+      "lng": -91.179975,
+      "enrollment": 172,
+      "teachers": 14.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 91.9,
+        "black": 0.0,
+        "hispanic": 5.8,
+        "asian": 2.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 8.1
+    },
+    {
+      "name": "St John Lutheran School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.97386,
+      "lng": -90.099171,
+      "enrollment": 117,
+      "teachers": 11.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 4.3,
+        "black": 88.9,
+        "hispanic": 4.3,
+        "asian": 1.7,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.9
+      },
+      "nonwhitePct": 95.7
+    },
+    {
+      "name": "Ouachita Christian School",
+      "city": "Monroe",
+      "parish": "Ouachita",
+      "lat": 32.59819,
+      "lng": -92.069801,
+      "enrollment": 654,
+      "teachers": 64.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 94.0,
+        "black": 2.4,
+        "hispanic": 0.0,
+        "asian": 2.1,
+        "pacific": 0.2,
+        "amIndian": 1.2,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 6.0
+    },
+    {
+      "name": "Bens Ford Christian School",
+      "city": "Bogalusa",
+      "parish": "Washington",
+      "lat": 30.738974,
+      "lng": -89.897218,
+      "enrollment": 294,
+      "teachers": 16.3,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 91.5,
+        "black": 3.1,
+        "hispanic": 2.0,
+        "asian": 1.4,
+        "pacific": 0.3,
+        "amIndian": 0.0,
+        "twoOrMore": 1.7
+      },
+      "nonwhitePct": 8.5
+    },
+    {
+      "name": "Harvest Time Christian Academy",
+      "city": "Abbeville",
+      "parish": "Vermilion",
+      "lat": 29.978367,
+      "lng": -92.105304,
+      "enrollment": 126,
+      "teachers": 19.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 0.0,
+        "black": 0.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 100.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Life Of Christ Christian Academy",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.98226,
+      "lng": -90.069311,
+      "enrollment": 74,
+      "teachers": 6.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 0.0,
+        "black": 100.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Questech Learning",
+      "city": "Monroe",
+      "parish": "Ouachita",
+      "lat": 32.53782,
+      "lng": -92.106541,
+      "enrollment": 60,
+      "teachers": 15.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 61.7,
+        "black": 38.3,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 38.3
+    },
+    {
+      "name": "Parkview Baptist School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.39944,
+      "lng": -91.049341,
+      "enrollment": 1070,
+      "teachers": 100.1,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 79.0,
+        "black": 10.6,
+        "hispanic": 5.4,
+        "asian": 2.2,
+        "pacific": 0.0,
+        "amIndian": 0.3,
+        "twoOrMore": 2.5
+      },
+      "nonwhitePct": 21.0
+    },
+    {
+      "name": "St Alphonsus Liguori School",
+      "city": "Greenwell Springs",
+      "parish": "East Baton Rouge",
+      "lat": 30.50761,
+      "lng": -91.029261,
+      "enrollment": 335,
+      "teachers": 23.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 96.1,
+        "black": 1.2,
+        "hispanic": 1.5,
+        "asian": 0.9,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.3
+      },
+      "nonwhitePct": 3.9
+    },
+    {
+      "name": "St Joseph Catholic School",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.46842,
+      "lng": -93.716637,
+      "enrollment": 252,
+      "teachers": 23.6,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 82.9,
+        "black": 4.4,
+        "hispanic": 6.0,
+        "asian": 3.2,
+        "pacific": 0.0,
+        "amIndian": 0.8,
+        "twoOrMore": 2.8
+      },
+      "nonwhitePct": 17.1
+    },
+    {
+      "name": "St Marys Catholic School",
+      "city": "Natchitoches",
+      "parish": "Natchitoches",
+      "lat": 31.77287,
+      "lng": -93.077551,
+      "enrollment": 297,
+      "teachers": 27.1,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 90.2,
+        "black": 6.1,
+        "hispanic": 1.3,
+        "asian": 0.3,
+        "pacific": 0.0,
+        "amIndian": 1.7,
+        "twoOrMore": 0.3
+      },
+      "nonwhitePct": 9.8
+    },
+    {
+      "name": "St Mary Magdalen School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 29.9848,
+      "lng": -90.205981,
+      "enrollment": 134,
+      "teachers": 11.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 73.9,
+        "black": 3.7,
+        "hispanic": 14.2,
+        "asian": 4.5,
+        "pacific": 0.0,
+        "amIndian": 1.5,
+        "twoOrMore": 2.2
+      },
+      "nonwhitePct": 26.1
+    },
+    {
+      "name": "Temple Christian Academy",
+      "city": "Jena",
+      "parish": "LaSalle",
+      "lat": 31.684977,
+      "lng": -92.117828,
+      "enrollment": 98,
+      "teachers": 9.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 91.8,
+        "black": 3.1,
+        "hispanic": 2.0,
+        "asian": 1.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.0
+      },
+      "nonwhitePct": 8.2
+    },
+    {
+      "name": "The Good Shepherd Nativity Mission School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.98749,
+      "lng": -90.067101,
+      "enrollment": 237,
+      "teachers": 25.9,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 0.0,
+        "black": 100.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Auntie B Preschool & Kindergarten",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.05144,
+      "lng": -89.978011,
+      "enrollment": 2,
+      "teachers": 2.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 0.0,
+        "black": 100.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Conquering Word Christin Academy Westbank",
+      "city": "Marrero",
+      "parish": "Jefferson",
+      "lat": 29.8962,
+      "lng": -90.098571,
+      "enrollment": 30,
+      "teachers": 4.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 6.7,
+        "black": 80.0,
+        "hispanic": 6.7,
+        "asian": 3.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 3.3
+      },
+      "nonwhitePct": 93.3
+    },
+    {
+      "name": "Ecole Bilingue De La Nouvelle Orleans",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.92025,
+      "lng": -90.099721,
+      "enrollment": 268,
+      "teachers": 37.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 70.5,
+        "black": 9.3,
+        "hispanic": 3.4,
+        "asian": 1.5,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 15.3
+      },
+      "nonwhitePct": 29.5
+    },
+    {
+      "name": "Family Worship Christian Academy",
+      "city": "Opelousas",
+      "parish": "St. Landry",
+      "lat": 30.56565,
+      "lng": -92.080203,
+      "enrollment": 205,
+      "teachers": 17.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 1.5,
+        "black": 96.1,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.4
+      },
+      "nonwhitePct": 98.5
+    },
+    {
+      "name": "Islamic School Of Greater New Orleans",
+      "city": "Kenner",
+      "parish": "Jefferson",
+      "lat": 29.99984,
+      "lng": -90.237861,
+      "enrollment": 107,
+      "teachers": 12.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 89.7,
+        "black": 3.7,
+        "hispanic": 0.0,
+        "asian": 6.5,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 10.3
+    },
+    {
+      "name": "Knights Academy & High School Llc",
+      "city": "Harvey",
+      "parish": "Jefferson",
+      "lat": 29.87075,
+      "lng": -90.085071,
+      "enrollment": 23,
+      "teachers": 3.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 0.0,
+        "black": 78.3,
+        "hispanic": 8.7,
+        "asian": 0.0,
+        "pacific": 8.7,
+        "amIndian": 0.0,
+        "twoOrMore": 4.3
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Light City Christian Academy",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.96027,
+      "lng": -90.010601,
+      "enrollment": 14,
+      "teachers": 2.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 0.0,
+        "black": 100.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "The Brighton School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.40544,
+      "lng": -91.045441,
+      "enrollment": 181,
+      "teachers": 26.9,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 82.3,
+        "black": 13.8,
+        "hispanic": 1.7,
+        "asian": 1.7,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.6
+      },
+      "nonwhitePct": 17.7
+    },
+    {
+      "name": "Sacred Heart School",
+      "city": "Ville Platte",
+      "parish": "Evangeline",
+      "lat": 30.685452,
+      "lng": -92.268664,
+      "enrollment": 415,
+      "teachers": 23.4,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 98.6,
+        "black": 0.0,
+        "hispanic": 0.0,
+        "asian": 1.2,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.2
+      },
+      "nonwhitePct": 1.4
+    },
+    {
+      "name": "The Chartwell Center",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.93869,
+      "lng": -90.071471,
+      "enrollment": 16,
+      "teachers": 18.9,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 50.0,
+        "black": 25.0,
+        "hispanic": 12.5,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 12.5
+      },
+      "nonwhitePct": 50.0
+    },
+    {
+      "name": "Academy Of The Sacred Heart",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.92692,
+      "lng": -90.103931,
+      "enrollment": 588,
+      "teachers": 132.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 88.6,
+        "black": 4.3,
+        "hispanic": 4.1,
+        "asian": 1.2,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.9
+      },
+      "nonwhitePct": 11.4
+    },
+    {
+      "name": "Elan Vital Montessori School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.37618,
+      "lng": -91.137291,
+      "enrollment": 4,
+      "teachers": 6.3,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 75.0,
+        "black": 0.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 25.0
+      },
+      "nonwhitePct": 25.0
+    },
+    {
+      "name": "Muslim Academy",
+      "city": "Gretna",
+      "parish": "Jefferson",
+      "lat": 29.87872,
+      "lng": -90.029551,
+      "enrollment": 293,
+      "teachers": 18.3,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 99.7,
+        "black": 0.3,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 0.3
+    },
+    {
+      "name": "Notre Dame High School",
+      "city": "Crowley",
+      "parish": "Acadia",
+      "lat": 30.221626,
+      "lng": -92.36762,
+      "enrollment": 338,
+      "teachers": 26.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 96.4,
+        "black": 2.7,
+        "hispanic": 0.0,
+        "asian": 0.3,
+        "pacific": 0.0,
+        "amIndian": 0.6,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 3.6
+    },
+    {
+      "name": "Archbishop Hannan High School",
+      "city": "Covington",
+      "parish": "St. Tammany",
+      "lat": 30.467965,
+      "lng": -90.181803,
+      "enrollment": 648,
+      "teachers": 43.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 87.2,
+        "black": 2.5,
+        "hispanic": 2.8,
+        "asian": 0.9,
+        "pacific": 0.2,
+        "amIndian": 0.0,
+        "twoOrMore": 6.5
+      },
+      "nonwhitePct": 12.8
+    },
+    {
+      "name": "Harvest Christian Academy",
+      "city": "Slidell",
+      "parish": "St. Tammany",
+      "lat": 30.31256,
+      "lng": -89.780451,
+      "enrollment": 14,
+      "teachers": 1.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 14.3,
+        "black": 64.3,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 21.4
+      },
+      "nonwhitePct": 85.7
+    },
+    {
+      "name": "La Printaniere Montessori",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.41228,
+      "lng": -91.136421,
+      "enrollment": 43,
+      "teachers": 4.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 79.1,
+        "black": 4.7,
+        "hispanic": 2.3,
+        "asian": 4.7,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 9.3
+      },
+      "nonwhitePct": 20.9
+    },
+    {
+      "name": "Montessori School Of Baton Rouge",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.37482,
+      "lng": -91.088951,
+      "enrollment": 15,
+      "teachers": 5.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 60.0,
+        "black": 13.3,
+        "hispanic": 13.3,
+        "asian": 13.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 40.0
+    },
+    {
+      "name": "Old Bethel Christian Academy",
+      "city": "Clarks",
+      "parish": "Caldwell",
+      "lat": 32.014595,
+      "lng": -92.183392,
+      "enrollment": 77,
+      "teachers": 8.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 92.2,
+        "black": 6.5,
+        "hispanic": 0.0,
+        "asian": 1.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 7.8
+    },
+    {
+      "name": "St Mary'S Academy",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.014812,
+      "lng": -90.00743,
+      "enrollment": 435,
+      "teachers": 61.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 0.2,
+        "black": 99.3,
+        "hispanic": 0.5,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 99.8
+    },
+    {
+      "name": "St Alphonsus School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.93019,
+      "lng": -90.074481,
+      "enrollment": 185,
+      "teachers": 12.6,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 0.0,
+        "black": 99.5,
+        "hispanic": 0.5,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "St Benedict The Moor School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.01289,
+      "lng": -90.036891,
+      "enrollment": 33,
+      "teachers": 7.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 0.0,
+        "black": 97.0,
+        "hispanic": 3.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "St Leo The Great School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.98816,
+      "lng": -90.073761,
+      "enrollment": 217,
+      "teachers": 17.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 0.0,
+        "black": 100.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Evangel House Christian Academy",
+      "city": "Saint Martinville",
+      "parish": "St. Martin",
+      "lat": 30.089375,
+      "lng": -91.834536,
+      "enrollment": 11,
+      "teachers": 2.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 54.5,
+        "black": 9.1,
+        "hispanic": 9.1,
+        "asian": 27.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 45.5
+    },
+    {
+      "name": "Covenant Christian Academy",
+      "city": "Houma",
+      "parish": "Terrebonne",
+      "lat": 29.66396,
+      "lng": -90.769511,
+      "enrollment": 440,
+      "teachers": 27.4,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 77.5,
+        "black": 11.4,
+        "hispanic": 4.1,
+        "asian": 0.7,
+        "pacific": 0.9,
+        "amIndian": 3.2,
+        "twoOrMore": 2.3
+      },
+      "nonwhitePct": 22.5
+    },
+    {
+      "name": "Greater New Orleans Christian Academy",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 30.0206,
+      "lng": -90.204601,
+      "enrollment": 21,
+      "teachers": 2.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 0.0,
+        "black": 23.8,
+        "hispanic": 42.9,
+        "asian": 0.0,
+        "pacific": 9.5,
+        "amIndian": 0.0,
+        "twoOrMore": 23.8
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Indian Bible Academy",
+      "city": "Elton",
+      "parish": "Allen",
+      "lat": 30.518285,
+      "lng": -92.71423,
+      "enrollment": 10,
+      "teachers": 2.1,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 0.0,
+        "black": 30.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 70.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Open Door Christian Academy",
+      "city": "Denham Springs",
+      "parish": "Livingston",
+      "lat": 30.459484,
+      "lng": -90.926656,
+      "enrollment": 180,
+      "teachers": 14.8,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 84.4,
+        "black": 5.6,
+        "hispanic": 8.3,
+        "asian": 1.1,
+        "pacific": 0.6,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 15.6
+    },
+    {
+      "name": "St John Elementary School",
+      "city": "Plaquemine",
+      "parish": "Iberville",
+      "lat": 30.275918,
+      "lng": -91.24122,
+      "enrollment": 193,
+      "teachers": 20.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 92.7,
+        "black": 3.6,
+        "hispanic": 0.5,
+        "asian": 2.1,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.0
+      },
+      "nonwhitePct": 7.3
+    },
+    {
+      "name": "Sts Peter & Paul Catholic Elementary School",
+      "city": "Scott",
+      "parish": "Lafayette",
+      "lat": 30.23099,
+      "lng": -92.090151,
+      "enrollment": 342,
+      "teachers": 27.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 93.0,
+        "black": 1.2,
+        "hispanic": 3.2,
+        "asian": 2.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.3
+      },
+      "nonwhitePct": 7.0
+    },
+    {
+      "name": "Slater Torah Academy",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 30.01706,
+      "lng": -90.203101,
+      "enrollment": 48,
+      "teachers": 6.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 25.0,
+        "black": 35.4,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 39.6
+      },
+      "nonwhitePct": 75.0
+    },
+    {
+      "name": "Zachary Christian Academy",
+      "city": "Zachary",
+      "parish": "East Baton Rouge",
+      "lat": 30.65965,
+      "lng": -91.039731,
+      "enrollment": 95,
+      "teachers": 13.9,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 86.3,
+        "black": 12.6,
+        "hispanic": 1.1,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 13.7
+    },
+    {
+      "name": "Family Community Christian School",
+      "city": "Winnsboro",
+      "parish": "Franklin",
+      "lat": 32.228657,
+      "lng": -91.735066,
+      "enrollment": 327,
+      "teachers": 26.3,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 89.9,
+        "black": 7.0,
+        "hispanic": 0.6,
+        "asian": 0.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.1
+      },
+      "nonwhitePct": 10.1
+    },
+    {
+      "name": "First Baptist Christian Academy",
+      "city": "Lake Charles",
+      "parish": "Calcasieu",
+      "lat": 30.30377,
+      "lng": -93.190501,
+      "enrollment": 234,
+      "teachers": 18.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 96.6,
+        "black": 0.9,
+        "hispanic": 1.3,
+        "asian": 1.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 3.4
+    },
+    {
+      "name": "Crescent City Montessori School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.024478,
+      "lng": -90.090094,
+      "enrollment": 1,
+      "teachers": 2.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 100.0,
+        "black": 0.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 0.0
+    },
+    {
+      "name": "Gardere Community Christian School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.35468,
+      "lng": -91.126721,
+      "enrollment": 95,
+      "teachers": 8.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 0.0,
+        "black": 50.5,
+        "hispanic": 49.5,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Mcmillian'S First Steps Cdc / Academy",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.94371,
+      "lng": -90.093431,
+      "enrollment": 78,
+      "teachers": 12.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 0.0,
+        "black": 97.4,
+        "hispanic": 2.6,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Prevailing Faith Christian Academy",
+      "city": "Monroe",
+      "parish": "Ouachita",
+      "lat": 32.52576,
+      "lng": -92.091781,
+      "enrollment": 39,
+      "teachers": 4.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 0.0,
+        "black": 92.3,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 7.7
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Raphael Academy",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.92353,
+      "lng": -90.074651,
+      "enrollment": 11,
+      "teachers": 3.3,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 63.6,
+        "black": 18.2,
+        "hispanic": 18.2,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 36.4
+    },
+    {
+      "name": "St Katharine Drexel Preparatory School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.91986,
+      "lng": -90.110551,
+      "enrollment": 192,
+      "teachers": 17.4,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 0.0,
+        "black": 99.5,
+        "hispanic": 0.5,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Southern Magnolia Montessori School",
+      "city": "Abita Springs",
+      "parish": "St. Tammany",
+      "lat": 30.478666,
+      "lng": -90.035061,
+      "enrollment": 58,
+      "teachers": 6.9,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 96.6,
+        "black": 0.0,
+        "hispanic": 1.7,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.7
+      },
+      "nonwhitePct": 3.4
+    },
+    {
+      "name": "St Lillian Academy",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.443922,
+      "lng": -91.079244,
+      "enrollment": 49,
+      "teachers": 9.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 79.6,
+        "black": 12.2,
+        "hispanic": 4.1,
+        "asian": 4.1,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 20.4
+    },
+    {
+      "name": "The Church Academy",
+      "city": "Saint Amant",
+      "parish": "Ascension",
+      "lat": 30.26687,
+      "lng": -90.871541,
+      "enrollment": 127,
+      "teachers": 18.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 0.0,
+        "black": 0.0,
+        "hispanic": 100.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Louisiana Christian School",
+      "city": "Breaux Bridge",
+      "parish": "St. Martin",
+      "lat": 30.30949,
+      "lng": -91.878461,
+      "enrollment": 66,
+      "teachers": 8.9,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 87.9,
+        "black": 7.6,
+        "hispanic": 0.0,
+        "asian": 3.0,
+        "pacific": 0.0,
+        "amIndian": 1.5,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 12.1
+    },
+    {
+      "name": "Mckinney Byrd Academy",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.469507,
+      "lng": -93.832029,
+      "enrollment": 24,
+      "teachers": 8.5,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 8.3,
+        "black": 91.7,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 91.7
+    },
+    {
+      "name": "Bethany Christian School South Campus",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.3864,
+      "lng": -91.056671,
+      "enrollment": 75,
+      "teachers": 7.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 45.3,
+        "black": 45.3,
+        "hispanic": 1.3,
+        "asian": 1.3,
+        "pacific": 1.3,
+        "amIndian": 0.0,
+        "twoOrMore": 5.3
+      },
+      "nonwhitePct": 54.7
+    },
+    {
+      "name": "Children'S College",
+      "city": "Slidell",
+      "parish": "St. Tammany",
+      "lat": 30.29022,
+      "lng": -89.783031,
+      "enrollment": 5,
+      "teachers": 3.9,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 0.0,
+        "black": 100.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "De La Salle High School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.92712,
+      "lng": -90.112111,
+      "enrollment": 518,
+      "teachers": 41.8,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 47.9,
+        "black": 35.3,
+        "hispanic": 8.7,
+        "asian": 2.5,
+        "pacific": 0.2,
+        "amIndian": 0.4,
+        "twoOrMore": 5.0
+      },
+      "nonwhitePct": 52.1
+    },
+    {
+      "name": "Diocese Of Baton Rouge Special Education Program",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.448002,
+      "lng": -91.124486,
+      "enrollment": 61,
+      "teachers": 8.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 60.7,
+        "black": 32.8,
+        "hispanic": 3.3,
+        "asian": 3.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 39.3
+    },
+    {
+      "name": "Family Christian Academy",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.38449,
+      "lng": -91.090767,
+      "enrollment": 227,
+      "teachers": 16.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 100.0,
+        "black": 0.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 0.0
+    },
+    {
+      "name": "Lafayette Christian Academy",
+      "city": "Lafayette",
+      "parish": "Lafayette",
+      "lat": 30.255752,
+      "lng": -92.03165,
+      "enrollment": 970,
+      "teachers": 48.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 63.7,
+        "black": 31.8,
+        "hispanic": 0.9,
+        "asian": 0.6,
+        "pacific": 0.0,
+        "amIndian": 0.2,
+        "twoOrMore": 2.8
+      },
+      "nonwhitePct": 36.3
+    },
+    {
+      "name": "University Montessori School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.94141,
+      "lng": -90.127701,
+      "enrollment": 2,
+      "teachers": 2.1,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 50.0,
+        "black": 0.0,
+        "hispanic": 0.0,
+        "asian": 50.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 50.0
+    },
+    {
+      "name": "Weatherford Academy",
+      "city": "Gretna",
+      "parish": "Jefferson",
+      "lat": 29.907986,
+      "lng": -90.141987,
+      "enrollment": 7,
+      "teachers": 1.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 14.3,
+        "black": 85.7,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 85.7
+    },
+    {
+      "name": "Ascension Classical School",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.353688,
+      "lng": -93.714633,
+      "enrollment": 111,
+      "teachers": 10.9,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 92.8,
+        "black": 4.5,
+        "hispanic": 0.0,
+        "asian": 2.7,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 7.2
+    },
+    {
+      "name": "Cathedral Montessori School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.01932,
+      "lng": -90.082831,
+      "enrollment": 47,
+      "teachers": 8.3,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 76.6,
+        "black": 6.4,
+        "hispanic": 6.4,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 10.6
+      },
+      "nonwhitePct": 23.4
+    },
+    {
+      "name": "Cristo Rey Baton Rouge Franciscan High School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.49716,
+      "lng": -91.149593,
+      "enrollment": 135,
+      "teachers": 20.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 2.2,
+        "black": 89.6,
+        "hispanic": 8.1,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 97.8
+    },
+    {
+      "name": "Elearning Academy",
+      "city": "Thibodaux",
+      "parish": "Lafourche",
+      "lat": 29.776776,
+      "lng": -90.802886,
+      "enrollment": 292,
+      "teachers": 18.3,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 16.4,
+        "black": 3.1,
+        "hispanic": 0.3,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 80.1
+      },
+      "nonwhitePct": 83.6
+    },
+    {
+      "name": "Geneva Academy",
+      "city": "West Monroe",
+      "parish": "Ouachita",
+      "lat": 32.50597,
+      "lng": -92.130651,
+      "enrollment": 118,
+      "teachers": 19.8,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 94.9,
+        "black": 2.5,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.5
+      },
+      "nonwhitePct": 5.1
+    },
+    {
+      "name": "Holy Family School",
+      "city": "Port Allen",
+      "parish": "West Baton Rouge",
+      "lat": 30.454601,
+      "lng": -91.206388,
+      "enrollment": 357,
+      "teachers": 23.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 90.8,
+        "black": 8.1,
+        "hispanic": 0.6,
+        "asian": 0.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.3
+      },
+      "nonwhitePct": 9.2
+    },
+    {
+      "name": "Holy Ghost School",
+      "city": "Hammond",
+      "parish": "Tangipahoa",
+      "lat": 30.508063,
+      "lng": -90.464513,
+      "enrollment": 495,
+      "teachers": 34.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 89.1,
+        "black": 2.4,
+        "hispanic": 5.7,
+        "asian": 2.4,
+        "pacific": 0.4,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 10.9
+    },
+    {
+      "name": "Hype Academy",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.040686,
+      "lng": -89.998254,
+      "enrollment": 36,
+      "teachers": 3.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 0.0,
+        "black": 94.4,
+        "hispanic": 5.6,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Jones Creek Adventist Academy",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.41295,
+      "lng": -91.014651,
+      "enrollment": 31,
+      "teachers": 3.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 9.7,
+        "black": 12.9,
+        "hispanic": 77.4,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 90.3
+    },
+    {
+      "name": "Lakeside Christian Academy",
+      "city": "Slidell",
+      "parish": "St. Tammany",
+      "lat": 30.257933,
+      "lng": -89.788758,
+      "enrollment": 178,
+      "teachers": 23.3,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 46.6,
+        "black": 42.1,
+        "hispanic": 11.2,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 53.4
+    },
+    {
+      "name": "Redemptorist St. Gerard Elementary",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.497599,
+      "lng": -91.152309,
+      "enrollment": 126,
+      "teachers": 12.6,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 0.8,
+        "black": 89.7,
+        "hispanic": 9.5,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 99.2
+    },
+    {
+      "name": "St Christopher School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 29.97677,
+      "lng": -90.170321,
+      "enrollment": 295,
+      "teachers": 21.6,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 88.1,
+        "black": 0.7,
+        "hispanic": 8.8,
+        "asian": 1.7,
+        "pacific": 0.3,
+        "amIndian": 0.3,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 11.9
+    },
+    {
+      "name": "Westminster Christian Academy Lafayette Campus",
+      "city": "Lafayette",
+      "parish": "Lafayette",
+      "lat": 30.134324,
+      "lng": -92.067277,
+      "enrollment": 408,
+      "teachers": 33.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 74.8,
+        "black": 15.4,
+        "hispanic": 4.9,
+        "asian": 4.9,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 25.2
+    },
+    {
+      "name": "St Augustine High School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.983689,
+      "lng": -90.067966,
+      "enrollment": 547,
+      "teachers": 39.6,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 0.0,
+        "black": 99.5,
+        "hispanic": 0.5,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "The Dunham School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.38257,
+      "lng": -91.085001,
+      "enrollment": 715,
+      "teachers": 89.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 81.3,
+        "black": 11.0,
+        "hispanic": 0.4,
+        "asian": 2.9,
+        "pacific": 0.3,
+        "amIndian": 0.4,
+        "twoOrMore": 3.6
+      },
+      "nonwhitePct": 18.7
+    },
+    {
+      "name": "Dreamkeepers Academy",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.45919,
+      "lng": -93.761771,
+      "enrollment": 67,
+      "teachers": 3.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 0.0,
+        "black": 100.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "The Christian Academy Of Louisiana",
+      "city": "Addis",
+      "parish": "West Baton Rouge",
+      "lat": 30.371085,
+      "lng": -91.254546,
+      "enrollment": 95,
+      "teachers": 9.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 95.8,
+        "black": 4.2,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 4.2
+    },
+    {
+      "name": "Willow Academy",
+      "city": "Dubach",
+      "parish": "Calcasieu",
+      "lat": 36.76887,
+      "lng": -119.612471,
+      "enrollment": 10,
+      "teachers": 2.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 50.0,
+        "black": 0.0,
+        "hispanic": 40.0,
+        "asian": 10.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 50.0
+    },
+    {
+      "name": "Cornerstone Christian Academy",
+      "city": "Deridder",
+      "parish": "Beauregard",
+      "lat": 30.84661,
+      "lng": -93.29867,
+      "enrollment": 105,
+      "teachers": 14.5,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 97.1,
+        "black": 2.9,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 2.9
+    },
+    {
+      "name": "Elearning Academy Of Houma",
+      "city": "Houma",
+      "parish": "Terrebonne",
+      "lat": 29.580624,
+      "lng": -90.729,
+      "enrollment": 165,
+      "teachers": 9.6,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 44.8,
+        "black": 49.1,
+        "hispanic": 0.0,
+        "asian": 6.1,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 55.2
+    },
+    {
+      "name": "Gonzales Baptist Academy",
+      "city": "Brittany",
+      "parish": "Ascension",
+      "lat": 30.208293,
+      "lng": -90.904433,
+      "enrollment": 26,
+      "teachers": 2.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 88.5,
+        "black": 11.5,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 11.5
+    },
+    {
+      "name": "Mckinney Byrd Academy Inc.",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.48001,
+      "lng": -93.888261,
+      "enrollment": 705,
+      "teachers": 115.6,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 61.7,
+        "black": 7.9,
+        "hispanic": 15.3,
+        "asian": 8.8,
+        "pacific": 0.3,
+        "amIndian": 0.0,
+        "twoOrMore": 6.0
+      },
+      "nonwhitePct": 38.3
+    },
+    {
+      "name": "Reach Institute",
+      "city": "Lafayette",
+      "parish": "Lafayette",
+      "lat": 30.200796,
+      "lng": -92.055627,
+      "enrollment": 18,
+      "teachers": 6.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 55.6,
+        "black": 5.6,
+        "hispanic": 0.0,
+        "asian": 33.3,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 5.6
+      },
+      "nonwhitePct": 44.4
+    },
+    {
+      "name": "St John Primary & Saint Theresa Middle",
+      "city": "Gonzales",
+      "parish": "East Baton Rouge",
+      "lat": 30.431457,
+      "lng": -91.154142,
+      "enrollment": 667,
+      "teachers": 41.3,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 90.7,
+        "black": 1.5,
+        "hispanic": 2.4,
+        "asian": 0.7,
+        "pacific": 0.0,
+        "amIndian": 0.1,
+        "twoOrMore": 4.5
+      },
+      "nonwhitePct": 9.3
+    },
+    {
+      "name": "Gethsemane Christian Academy",
+      "city": "Lafayette",
+      "parish": "Lafayette",
+      "lat": 30.220128,
+      "lng": -92.004197,
+      "enrollment": 26,
+      "teachers": 9.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 19.2,
+        "black": 73.1,
+        "hispanic": 7.7,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 80.8
+    },
+    {
+      "name": "New Life Christian Academy",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.433642,
+      "lng": -93.836052,
+      "enrollment": 9,
+      "teachers": 3.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 66.7,
+        "black": 22.2,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 11.1
+      },
+      "nonwhitePct": 33.3
+    },
+    {
+      "name": "Episcopal School Of Acadiana",
+      "city": "Lafayette",
+      "parish": "Lafayette",
+      "lat": 30.163239,
+      "lng": -92.003445,
+      "enrollment": 223,
+      "teachers": 20.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 78.5,
+        "black": 4.5,
+        "hispanic": 8.1,
+        "asian": 2.2,
+        "pacific": 0.9,
+        "amIndian": 1.3,
+        "twoOrMore": 4.5
+      },
+      "nonwhitePct": 21.5
+    },
+    {
+      "name": "Lake Castle Madisonville",
+      "city": "Madisonville",
+      "parish": "St. Tammany",
+      "lat": 30.42342,
+      "lng": -90.159678,
+      "enrollment": 593,
+      "teachers": 36.4,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 64.8,
+        "black": 8.6,
+        "hispanic": 4.0,
+        "asian": 5.4,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 17.2
+      },
+      "nonwhitePct": 35.2
+    },
+    {
+      "name": "Silman Institute",
+      "city": "Clinton",
+      "parish": "East Feliciana",
+      "lat": 30.858849,
+      "lng": -91.02002,
+      "enrollment": 523,
+      "teachers": 33.8,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 98.7,
+        "black": 1.0,
+        "hispanic": 0.0,
+        "asian": 0.4,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 1.3
+    },
+    {
+      "name": "Life Academy",
+      "city": "Walker",
+      "parish": "Livingston",
+      "lat": 30.483799,
+      "lng": -90.898797,
+      "enrollment": 21,
+      "teachers": 3.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 90.5,
+        "black": 9.5,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 9.5
+    },
+    {
+      "name": "Arden Cahill Academy",
+      "city": "Gretna",
+      "parish": "Jefferson",
+      "lat": 29.86754,
+      "lng": -90.029951,
+      "enrollment": 232,
+      "teachers": 6.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 56.5,
+        "black": 20.3,
+        "hispanic": 2.6,
+        "asian": 14.7,
+        "pacific": 0.0,
+        "amIndian": 0.9,
+        "twoOrMore": 5.2
+      },
+      "nonwhitePct": 43.5
+    },
+    {
+      "name": "Houma Christian School",
+      "city": "Houma",
+      "parish": "Terrebonne",
+      "lat": 29.58104,
+      "lng": -90.733211,
+      "enrollment": 604,
+      "teachers": 26.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 82.6,
+        "black": 7.5,
+        "hispanic": 3.6,
+        "asian": 1.3,
+        "pacific": 0.3,
+        "amIndian": 4.6,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 17.4
+    },
+    {
+      "name": "Little Learners Montessori",
+      "city": "Sulphur",
+      "parish": "Calcasieu",
+      "lat": 30.22927,
+      "lng": -93.320631,
+      "enrollment": 11,
+      "teachers": 2.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 100.0,
+        "black": 0.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 0.0
+    },
+    {
+      "name": "Montessori Educational Center",
+      "city": "Alexandria",
+      "parish": "Rapides",
+      "lat": 31.33336,
+      "lng": -92.497171,
+      "enrollment": 131,
+      "teachers": 17.3,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 82.4,
+        "black": 3.8,
+        "hispanic": 1.5,
+        "asian": 6.9,
+        "pacific": 0.0,
+        "amIndian": 0.8,
+        "twoOrMore": 4.6
+      },
+      "nonwhitePct": 17.6
+    },
+    {
+      "name": "Oaks Montessori School",
+      "city": "Hammond",
+      "parish": "Tangipahoa",
+      "lat": 30.48652,
+      "lng": -90.448731,
+      "enrollment": 59,
+      "teachers": 11.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 62.7,
+        "black": 6.8,
+        "hispanic": 10.2,
+        "asian": 8.5,
+        "pacific": 1.7,
+        "amIndian": 0.0,
+        "twoOrMore": 10.2
+      },
+      "nonwhitePct": 37.3
+    },
+    {
+      "name": "Trafton Academy At Hammond",
+      "city": "Hammond",
+      "parish": "Tangipahoa",
+      "lat": 30.54409,
+      "lng": -90.460571,
+      "enrollment": 217,
+      "teachers": 28.8,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 91.2,
+        "black": 3.7,
+        "hispanic": 4.6,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.5
+      },
+      "nonwhitePct": 8.8
+    },
+    {
+      "name": "Westminster Christian Academy",
+      "city": "Opelousas",
+      "parish": "St. Landry",
+      "lat": 30.46092,
+      "lng": -92.105791,
+      "enrollment": 391,
+      "teachers": 35.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 63.9,
+        "black": 30.2,
+        "hispanic": 1.3,
+        "asian": 1.5,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 3.1
+      },
+      "nonwhitePct": 36.1
+    },
+    {
+      "name": "Grace Christian School",
+      "city": "Alexandria",
+      "parish": "Rapides",
+      "lat": 31.27514,
+      "lng": -92.483011,
+      "enrollment": 335,
+      "teachers": 46.1,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 77.3,
+        "black": 17.0,
+        "hispanic": 5.7,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 22.7
+    },
+    {
+      "name": "Covington Montessori School",
+      "city": "Covington",
+      "parish": "St. Tammany",
+      "lat": 30.47674,
+      "lng": -90.102171,
+      "enrollment": 6,
+      "teachers": 2.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 100.0,
+        "black": 0.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 0.0
+    },
+    {
+      "name": "First Baptist Christian School",
+      "city": "Slidell",
+      "parish": "St. Tammany",
+      "lat": 30.248736,
+      "lng": -89.795684,
+      "enrollment": 248,
+      "teachers": 17.3,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 76.6,
+        "black": 12.5,
+        "hispanic": 2.0,
+        "asian": 2.8,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 6.0
+      },
+      "nonwhitePct": 23.4
+    },
+    {
+      "name": "Oasis Of Love Christian Academy",
+      "city": "Natchitoches",
+      "parish": "Natchitoches",
+      "lat": 31.725248,
+      "lng": -93.081559,
+      "enrollment": 51,
+      "teachers": 5.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 45.1,
+        "black": 51.0,
+        "hispanic": 2.0,
+        "asian": 2.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 54.9
+    },
+    {
+      "name": "Slidell Christian Academy",
+      "city": "Slidell",
+      "parish": "St. Tammany",
+      "lat": 30.29405,
+      "lng": -89.735811,
+      "enrollment": 36,
+      "teachers": 4.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 52.8,
+        "black": 33.3,
+        "hispanic": 0.0,
+        "asian": 2.8,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 11.1
+      },
+      "nonwhitePct": 47.2
+    },
+    {
+      "name": "St Louis Catholic High School",
+      "city": "Lake Charles",
+      "parish": "Calcasieu",
+      "lat": 30.21836,
+      "lng": -93.208451,
+      "enrollment": 553,
+      "teachers": 36.3,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 77.0,
+        "black": 13.9,
+        "hispanic": 4.2,
+        "asian": 3.6,
+        "pacific": 0.2,
+        "amIndian": 1.1,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 23.0
+    },
+    {
+      "name": "Stepping Stones Montessori",
+      "city": "Terrytown",
+      "parish": "Jefferson",
+      "lat": 29.90536,
+      "lng": -90.030461,
+      "enrollment": 41,
+      "teachers": 9.9,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 29.3,
+        "black": 7.3,
+        "hispanic": 2.4,
+        "asian": 48.8,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 12.2
+      },
+      "nonwhitePct": 70.7
+    },
+    {
+      "name": "Highland Baptist Christian School",
+      "city": "New Iberia",
+      "parish": "Iberia",
+      "lat": 30.00929,
+      "lng": -91.800126,
+      "enrollment": 314,
+      "teachers": 2.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 65.3,
+        "black": 15.6,
+        "hispanic": 1.6,
+        "asian": 1.0,
+        "pacific": 0.3,
+        "amIndian": 1.3,
+        "twoOrMore": 15.0
+      },
+      "nonwhitePct": 34.7
+    },
+    {
+      "name": "Mary Queen Of Peace Catholic School",
+      "city": "Mandeville",
+      "parish": "St. Tammany",
+      "lat": 30.392028,
+      "lng": -90.098559,
+      "enrollment": 340,
+      "teachers": 23.8,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 89.1,
+        "black": 0.3,
+        "hispanic": 8.2,
+        "asian": 1.2,
+        "pacific": 0.0,
+        "amIndian": 0.3,
+        "twoOrMore": 0.9
+      },
+      "nonwhitePct": 10.9
+    },
+    {
+      "name": "Jewish Community Day School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 30.01521,
+      "lng": -90.166041,
+      "enrollment": 55,
+      "teachers": 10.3,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 90.9,
+        "black": 1.8,
+        "hispanic": 7.3,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 9.1
+    },
+    {
+      "name": "Northeast Baptist School",
+      "city": "West Monroe",
+      "parish": "Ouachita",
+      "lat": 32.51015,
+      "lng": -92.186641,
+      "enrollment": 172,
+      "teachers": 13.1,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 87.8,
+        "black": 7.6,
+        "hispanic": 1.2,
+        "asian": 0.6,
+        "pacific": 0.6,
+        "amIndian": 0.0,
+        "twoOrMore": 2.3
+      },
+      "nonwhitePct": 12.2
+    },
+    {
+      "name": "St Joan Of Arc Roman Catholic School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.947703,
+      "lng": -90.13385,
+      "enrollment": 118,
+      "teachers": 11.9,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 0.0,
+        "black": 100.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 100.0
+    },
+    {
+      "name": "Brighter Horizon School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.46559,
+      "lng": -91.112851,
+      "enrollment": 87,
+      "teachers": 10.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 97.7,
+        "black": 2.3,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 2.3
+    },
+    {
+      "name": "Early Lrng  Ctr  At Grace Memorial Baptist Church",
+      "city": "Slidell",
+      "parish": "St. Tammany",
+      "lat": 30.28433,
+      "lng": -89.735532,
+      "enrollment": 10,
+      "teachers": 4.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 100.0,
+        "black": 0.0,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 0.0
+    },
+    {
+      "name": "Good Shepherd Montessori School",
+      "city": "Port Barre",
+      "parish": "St. Landry",
+      "lat": 30.559955,
+      "lng": -91.953924,
+      "enrollment": 35,
+      "teachers": 4.3,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 91.4,
+        "black": 5.7,
+        "hispanic": 0.0,
+        "asian": 2.9,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 8.6
+    },
+    {
+      "name": "Louisiana New School Academy",
+      "city": "Zachary",
+      "parish": "East Baton Rouge",
+      "lat": 30.44749,
+      "lng": -91.168281,
+      "enrollment": 21,
+      "teachers": 4.5,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 4.8,
+        "black": 95.2,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 95.2
+    },
+    {
+      "name": "St John Interparochial School",
+      "city": "Plaquemine",
+      "parish": "Iberville",
+      "lat": 30.27498,
+      "lng": -91.242221,
+      "enrollment": 197,
+      "teachers": 34.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 88.3,
+        "black": 8.1,
+        "hispanic": 0.0,
+        "asian": 3.6,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 11.7
+    },
+    {
+      "name": "Bethany Christain School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.3864,
+      "lng": -91.056671,
+      "enrollment": 84,
+      "teachers": 3.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 65.5,
+        "black": 22.6,
+        "hispanic": 2.4,
+        "asian": 1.2,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 8.3
+      },
+      "nonwhitePct": 34.5
+    },
+    {
+      "name": "Colquitt Christian Academy",
+      "city": "Shreveport",
+      "parish": "Caddo",
+      "lat": 32.391003,
+      "lng": -93.820171,
+      "enrollment": 6,
+      "teachers": 1.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 50.0,
+        "black": 33.3,
+        "hispanic": 16.7,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 50.0
+    },
+    {
+      "name": "Christ Episcopal School",
+      "city": "Covington",
+      "parish": "St. Tammany",
+      "lat": 30.437681,
+      "lng": -90.142648,
+      "enrollment": 550,
+      "teachers": 87.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 92.0,
+        "black": 1.6,
+        "hispanic": 3.1,
+        "asian": 2.2,
+        "pacific": 0.2,
+        "amIndian": 0.5,
+        "twoOrMore": 0.4
+      },
+      "nonwhitePct": 8.0
+    },
+    {
+      "name": "Calvary Baptist School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.929129,
+      "lng": -90.033793,
+      "enrollment": 52,
+      "teachers": 7.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 19.2,
+        "black": 71.2,
+        "hispanic": 3.8,
+        "asian": 1.9,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 3.8
+      },
+      "nonwhitePct": 80.8
+    },
+    {
+      "name": "Mt Olive Christian School",
+      "city": "Athens",
+      "parish": "Claiborne",
+      "lat": 32.650514,
+      "lng": -93.019892,
+      "enrollment": 135,
+      "teachers": 17.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 91.1,
+        "black": 1.5,
+        "hispanic": 4.4,
+        "asian": 1.5,
+        "pacific": 1.5,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 8.9
+    },
+    {
+      "name": "St Paul'S Episcopal School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.00419,
+      "lng": -90.107571,
+      "enrollment": 225,
+      "teachers": 26.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 63.6,
+        "black": 8.4,
+        "hispanic": 7.1,
+        "asian": 5.8,
+        "pacific": 1.8,
+        "amIndian": 1.3,
+        "twoOrMore": 12.0
+      },
+      "nonwhitePct": 36.4
+    },
+    {
+      "name": "Sandy Lake Christian Academy",
+      "city": "Jonesville",
+      "parish": "Catahoula",
+      "lat": 31.68039,
+      "lng": -91.883861,
+      "enrollment": 54,
+      "teachers": 7.0,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 98.1,
+        "black": 1.9,
+        "hispanic": 0.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 1.9
+    },
+    {
+      "name": "St Joseph'S Academy",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.43756,
+      "lng": -91.158451,
+      "enrollment": 1121,
+      "teachers": 85.4,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 87.9,
+        "black": 4.8,
+        "hispanic": 3.4,
+        "asian": 2.5,
+        "pacific": 0.3,
+        "amIndian": 0.1,
+        "twoOrMore": 1.1
+      },
+      "nonwhitePct": 12.1
+    },
+    {
+      "name": "Cross Point Baptist School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.360568,
+      "lng": -91.009374,
+      "enrollment": 34,
+      "teachers": 5.4,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 94.1,
+        "black": 2.9,
+        "hispanic": 2.9,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 5.9
+    },
+    {
+      "name": "Our Lady-Mercy Catholic School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.448002,
+      "lng": -91.124486,
+      "enrollment": 900,
+      "teachers": 64.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 94.9,
+        "black": 2.7,
+        "hispanic": 1.3,
+        "asian": 1.1,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 5.1
+    },
+    {
+      "name": "Crosspoint Baptist Church",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.360568,
+      "lng": -91.009374,
+      "enrollment": 32,
+      "teachers": 5.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 93.8,
+        "black": 3.1,
+        "hispanic": 3.1,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 6.2
+    },
+    {
+      "name": "Holy Cross School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 30.01418,
+      "lng": -90.077051,
+      "enrollment": 877,
+      "teachers": 75.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 65.8,
+        "black": 21.7,
+        "hispanic": 4.0,
+        "asian": 1.3,
+        "pacific": 0.1,
+        "amIndian": 0.5,
+        "twoOrMore": 6.7
+      },
+      "nonwhitePct": 34.2
+    },
+    {
+      "name": "St Andrew'S Episcopal School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.946701,
+      "lng": -90.129319,
+      "enrollment": 120,
+      "teachers": 20.1,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 62.5,
+        "black": 15.8,
+        "hispanic": 5.8,
+        "asian": 7.5,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 8.3
+      },
+      "nonwhitePct": 37.5
+    },
+    {
+      "name": "Victory Christian Academy",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 29.9764,
+      "lng": -90.193361,
+      "enrollment": 185,
+      "teachers": 10.6,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 56.8,
+        "black": 19.5,
+        "hispanic": 21.6,
+        "asian": 2.2,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 43.2
+    },
+    {
+      "name": "Montessori School Of Ruston",
+      "city": "Ruston",
+      "parish": "Lincoln",
+      "lat": 32.54109,
+      "lng": -92.646351,
+      "enrollment": 22,
+      "teachers": 5.0,
+      "orientation": "Nonsectarian",
+      "demographics": {
+        "white": 81.8,
+        "black": 9.1,
+        "hispanic": 4.5,
+        "asian": 4.5,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 18.2
+    },
+    {
+      "name": "Alpine Christian School",
+      "city": "Pineville",
+      "parish": "Rapides",
+      "lat": 31.41434,
+      "lng": -92.468301,
+      "enrollment": 99,
+      "teachers": 14.4,
+      "orientation": "Other religious",
+      "demographics": {
+        "white": 93.9,
+        "black": 2.0,
+        "hispanic": 2.0,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 2.0
+      },
+      "nonwhitePct": 6.1
+    },
+    {
+      "name": "Cabrini High School",
+      "city": "New Orleans",
+      "parish": "Orleans",
+      "lat": 29.981415,
+      "lng": -90.088343,
+      "enrollment": 350,
+      "teachers": 33.6,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 44.6,
+        "black": 38.0,
+        "hispanic": 5.7,
+        "asian": 2.3,
+        "pacific": 0.0,
+        "amIndian": 1.1,
+        "twoOrMore": 8.3
+      },
+      "nonwhitePct": 55.4
+    },
+    {
+      "name": "Archbishop Rummel High School",
+      "city": "Metairie",
+      "parish": "Jefferson",
+      "lat": 29.99001,
+      "lng": -90.159301,
+      "enrollment": 664,
+      "teachers": 48.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 74.7,
+        "black": 10.8,
+        "hispanic": 11.7,
+        "asian": 2.6,
+        "pacific": 0.0,
+        "amIndian": 0.2,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 25.3
+    },
+    {
+      "name": "St Pauls High School",
+      "city": "Covington",
+      "parish": "St. Tammany",
+      "lat": 30.467439,
+      "lng": -90.105246,
+      "enrollment": 899,
+      "teachers": 60.6,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 90.7,
+        "black": 1.1,
+        "hispanic": 2.9,
+        "asian": 0.8,
+        "pacific": 0.0,
+        "amIndian": 0.8,
+        "twoOrMore": 3.8
+      },
+      "nonwhitePct": 9.3
+    },
+    {
+      "name": "St Frederick High School",
+      "city": "Monroe",
+      "parish": "Ouachita",
+      "lat": 32.534964,
+      "lng": -92.084487,
+      "enrollment": 269,
+      "teachers": 22.5,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 79.6,
+        "black": 12.3,
+        "hispanic": 3.3,
+        "asian": 3.3,
+        "pacific": 0.0,
+        "amIndian": 1.1,
+        "twoOrMore": 0.4
+      },
+      "nonwhitePct": 20.4
+    },
+    {
+      "name": "Vermilion Catholic High School",
+      "city": "Abbeville",
+      "parish": "Vermilion",
+      "lat": 29.981496,
+      "lng": -92.140354,
+      "enrollment": 467,
+      "teachers": 39.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 86.5,
+        "black": 4.9,
+        "hispanic": 2.1,
+        "asian": 5.1,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 1.3
+      },
+      "nonwhitePct": 13.5
+    },
+    {
+      "name": "E.D. White Catholic High School",
+      "city": "Thibodaux",
+      "parish": "Lafourche",
+      "lat": 29.79219,
+      "lng": -90.811261,
+      "enrollment": 703,
+      "teachers": 57.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 91.0,
+        "black": 2.3,
+        "hispanic": 1.1,
+        "asian": 1.3,
+        "pacific": 0.0,
+        "amIndian": 0.4,
+        "twoOrMore": 3.8
+      },
+      "nonwhitePct": 9.0
+    },
+    {
+      "name": "Vandebilt Catholic High School",
+      "city": "Houma",
+      "parish": "Terrebonne",
+      "lat": 29.60256,
+      "lng": -90.748201,
+      "enrollment": 720,
+      "teachers": 56.0,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 85.6,
+        "black": 7.5,
+        "hispanic": 2.8,
+        "asian": 1.4,
+        "pacific": 0.7,
+        "amIndian": 2.1,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 14.4
+    },
+    {
+      "name": "Pope John Paul Ii Catholic High School",
+      "city": "Slidell",
+      "parish": "St. Tammany",
+      "lat": 30.279777,
+      "lng": -89.743585,
+      "enrollment": 346,
+      "teachers": 24.1,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 88.4,
+        "black": 5.8,
+        "hispanic": 1.7,
+        "asian": 3.2,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.9
+      },
+      "nonwhitePct": 11.6
+    },
+    {
+      "name": "Archbishop Shaw High School",
+      "city": "Marrero",
+      "parish": "Jefferson",
+      "lat": 29.89333,
+      "lng": -90.103781,
+      "enrollment": 380,
+      "teachers": 36.3,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 44.7,
+        "black": 28.9,
+        "hispanic": 10.5,
+        "asian": 15.8,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 55.3
+    },
+    {
+      "name": "St Joseph School K-12",
+      "city": "Plaucheville",
+      "parish": "Avoyelles",
+      "lat": 30.965052,
+      "lng": -91.983495,
+      "enrollment": 275,
+      "teachers": 14.9,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 93.8,
+        "black": 5.5,
+        "hispanic": 0.7,
+        "asian": 0.0,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 6.2
+    },
+    {
+      "name": "Catholic High School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.44106,
+      "lng": -91.155581,
+      "enrollment": 1145,
+      "teachers": 91.1,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 81.7,
+        "black": 11.1,
+        "hispanic": 4.0,
+        "asian": 3.2,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 18.3
+    },
+    {
+      "name": "St Michael The Archangel High School",
+      "city": "Baton Rouge",
+      "parish": "East Baton Rouge",
+      "lat": 30.41029,
+      "lng": -90.989051,
+      "enrollment": 599,
+      "teachers": 51.6,
+      "orientation": "Catholic",
+      "demographics": {
+        "white": 83.5,
+        "black": 5.5,
+        "hispanic": 5.3,
+        "asian": 5.7,
+        "pacific": 0.0,
+        "amIndian": 0.0,
+        "twoOrMore": 0.0
+      },
+      "nonwhitePct": 16.5
+    }
+  ]
+}

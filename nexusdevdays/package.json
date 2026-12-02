@@ -1,0 +1,39 @@
+{
+  "name": "devdays",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "node --max-old-space-size=8192 node_modules/next/dist/bin/next build --webpack",
+    "start": "next start",
+    "lint": "eslint",
+    "geo:fetch": "node scripts/fetch-la-parishes.mjs",
+    "geo:fetch-school-districts": "node scripts/fetch-la-school-districts.mjs",
+    "geo:fetch-public-schools": "node scripts/fetch-la-public-schools.mjs"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "d3-geo": "^3.1.1",
+    "fuse.js": "^7.3.0",
+    "leaflet": "^1.9.4",
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "shapefile": "^0.6.6",
+    "topojson-client": "^3.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/d3-geo": "^3.1.0",
+    "@types/geojson": "^7946.0.16",
+    "@types/leaflet": "^1.9.21",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/topojson-client": "^3.1.5",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

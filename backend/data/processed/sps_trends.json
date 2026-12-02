@@ -1,0 +1,1606 @@
+{
+  "count": 65,
+  "trends": [
+    {
+      "parish": "Acadia",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 76.5
+        },
+        {
+          "year": 2022,
+          "avg_sps": 76.3
+        },
+        {
+          "year": 2023,
+          "avg_sps": 78.8
+        },
+        {
+          "year": 2024,
+          "avg_sps": 78.4
+        },
+        {
+          "year": 2025,
+          "avg_sps": 76.2
+        }
+      ]
+    },
+    {
+      "parish": "Allen",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 80.6
+        },
+        {
+          "year": 2022,
+          "avg_sps": 83.2
+        },
+        {
+          "year": 2023,
+          "avg_sps": 83.2
+        },
+        {
+          "year": 2024,
+          "avg_sps": 86.6
+        },
+        {
+          "year": 2025,
+          "avg_sps": 86.7
+        }
+      ]
+    },
+    {
+      "parish": "Ascension",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 84.1
+        },
+        {
+          "year": 2022,
+          "avg_sps": 85.7
+        },
+        {
+          "year": 2023,
+          "avg_sps": 87.3
+        },
+        {
+          "year": 2024,
+          "avg_sps": 89.0
+        },
+        {
+          "year": 2025,
+          "avg_sps": 88.7
+        }
+      ]
+    },
+    {
+      "parish": "Assumption",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 67.9
+        },
+        {
+          "year": 2022,
+          "avg_sps": 68.9
+        },
+        {
+          "year": 2023,
+          "avg_sps": 69.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 67.7
+        },
+        {
+          "year": 2025,
+          "avg_sps": 68.6
+        }
+      ]
+    },
+    {
+      "parish": "Avoyelles",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 69.6
+        },
+        {
+          "year": 2022,
+          "avg_sps": 73.8
+        },
+        {
+          "year": 2023,
+          "avg_sps": 72.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 75.5
+        },
+        {
+          "year": 2025,
+          "avg_sps": 77.8
+        }
+      ]
+    },
+    {
+      "parish": "Beauregard",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 77.2
+        },
+        {
+          "year": 2022,
+          "avg_sps": 77.0
+        },
+        {
+          "year": 2023,
+          "avg_sps": 79.4
+        },
+        {
+          "year": 2024,
+          "avg_sps": 80.6
+        },
+        {
+          "year": 2025,
+          "avg_sps": 76.2
+        }
+      ]
+    },
+    {
+      "parish": "Bienville",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 71.2
+        },
+        {
+          "year": 2022,
+          "avg_sps": 76.2
+        },
+        {
+          "year": 2023,
+          "avg_sps": 79.0
+        },
+        {
+          "year": 2024,
+          "avg_sps": 81.8
+        },
+        {
+          "year": 2025,
+          "avg_sps": 79.9
+        }
+      ]
+    },
+    {
+      "parish": "Bossier",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 77.0
+        },
+        {
+          "year": 2022,
+          "avg_sps": 79.8
+        },
+        {
+          "year": 2023,
+          "avg_sps": 79.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 79.4
+        },
+        {
+          "year": 2025,
+          "avg_sps": 79.6
+        }
+      ]
+    },
+    {
+      "parish": "Caddo",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 64.0
+        },
+        {
+          "year": 2022,
+          "avg_sps": 66.5
+        },
+        {
+          "year": 2023,
+          "avg_sps": 71.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 70.9
+        },
+        {
+          "year": 2025,
+          "avg_sps": 70.9
+        }
+      ]
+    },
+    {
+      "parish": "Calcasieu",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 83.1
+        },
+        {
+          "year": 2022,
+          "avg_sps": 74.7
+        },
+        {
+          "year": 2023,
+          "avg_sps": 77.7
+        },
+        {
+          "year": 2024,
+          "avg_sps": 79.0
+        },
+        {
+          "year": 2025,
+          "avg_sps": 79.3
+        }
+      ]
+    },
+    {
+      "parish": "Caldwell",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 71.4
+        },
+        {
+          "year": 2022,
+          "avg_sps": 72.8
+        },
+        {
+          "year": 2023,
+          "avg_sps": 70.4
+        },
+        {
+          "year": 2024,
+          "avg_sps": 68.5
+        },
+        {
+          "year": 2025,
+          "avg_sps": 68.7
+        }
+      ]
+    },
+    {
+      "parish": "Cameron",
+      "trend": [
+        {
+          "year": 2022,
+          "avg_sps": 87.4
+        },
+        {
+          "year": 2023,
+          "avg_sps": 86.9
+        },
+        {
+          "year": 2024,
+          "avg_sps": 88.6
+        },
+        {
+          "year": 2025,
+          "avg_sps": 91.8
+        }
+      ]
+    },
+    {
+      "parish": "Catahoula",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 69.8
+        },
+        {
+          "year": 2022,
+          "avg_sps": 70.7
+        },
+        {
+          "year": 2023,
+          "avg_sps": 66.8
+        },
+        {
+          "year": 2024,
+          "avg_sps": 70.8
+        },
+        {
+          "year": 2025,
+          "avg_sps": 74.8
+        }
+      ]
+    },
+    {
+      "parish": "Claiborne",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 65.2
+        },
+        {
+          "year": 2022,
+          "avg_sps": 67.9
+        },
+        {
+          "year": 2023,
+          "avg_sps": 68.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 65.8
+        },
+        {
+          "year": 2025,
+          "avg_sps": 66.2
+        }
+      ]
+    },
+    {
+      "parish": "Concordia",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 60.0
+        },
+        {
+          "year": 2022,
+          "avg_sps": 64.5
+        },
+        {
+          "year": 2023,
+          "avg_sps": 72.0
+        },
+        {
+          "year": 2024,
+          "avg_sps": 73.4
+        },
+        {
+          "year": 2025,
+          "avg_sps": 73.4
+        }
+      ]
+    },
+    {
+      "parish": "Desoto",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 82.8
+        },
+        {
+          "year": 2022,
+          "avg_sps": 83.9
+        },
+        {
+          "year": 2023,
+          "avg_sps": 87.8
+        },
+        {
+          "year": 2024,
+          "avg_sps": 89.7
+        },
+        {
+          "year": 2025,
+          "avg_sps": 89.6
+        }
+      ]
+    },
+    {
+      "parish": "East Baton Rouge",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 64.4
+        },
+        {
+          "year": 2022,
+          "avg_sps": 67.7
+        },
+        {
+          "year": 2023,
+          "avg_sps": 68.9
+        },
+        {
+          "year": 2024,
+          "avg_sps": 69.8
+        },
+        {
+          "year": 2025,
+          "avg_sps": 70.1
+        }
+      ]
+    },
+    {
+      "parish": "East Carroll",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 46.8
+        },
+        {
+          "year": 2022,
+          "avg_sps": 50.6
+        },
+        {
+          "year": 2023,
+          "avg_sps": 58.6
+        },
+        {
+          "year": 2024,
+          "avg_sps": 62.5
+        },
+        {
+          "year": 2025,
+          "avg_sps": 64.6
+        }
+      ]
+    },
+    {
+      "parish": "East Feliciana",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 61.6
+        },
+        {
+          "year": 2022,
+          "avg_sps": 67.1
+        },
+        {
+          "year": 2023,
+          "avg_sps": 66.0
+        },
+        {
+          "year": 2024,
+          "avg_sps": 67.9
+        },
+        {
+          "year": 2025,
+          "avg_sps": 71.0
+        }
+      ]
+    },
+    {
+      "parish": "Evangeline",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 70.2
+        },
+        {
+          "year": 2022,
+          "avg_sps": 73.3
+        },
+        {
+          "year": 2023,
+          "avg_sps": 76.9
+        },
+        {
+          "year": 2024,
+          "avg_sps": 74.5
+        },
+        {
+          "year": 2025,
+          "avg_sps": 75.0
+        }
+      ]
+    },
+    {
+      "parish": "Franklin",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 53.6
+        },
+        {
+          "year": 2022,
+          "avg_sps": 58.6
+        },
+        {
+          "year": 2023,
+          "avg_sps": 57.3
+        },
+        {
+          "year": 2024,
+          "avg_sps": 62.2
+        },
+        {
+          "year": 2025,
+          "avg_sps": 63.8
+        }
+      ]
+    },
+    {
+      "parish": "Grant",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 75.7
+        },
+        {
+          "year": 2022,
+          "avg_sps": 81.1
+        },
+        {
+          "year": 2023,
+          "avg_sps": 82.3
+        },
+        {
+          "year": 2024,
+          "avg_sps": 80.8
+        },
+        {
+          "year": 2025,
+          "avg_sps": 76.9
+        }
+      ]
+    },
+    {
+      "parish": "Iberia",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 74.3
+        },
+        {
+          "year": 2022,
+          "avg_sps": 76.3
+        },
+        {
+          "year": 2023,
+          "avg_sps": 78.2
+        },
+        {
+          "year": 2024,
+          "avg_sps": 77.9
+        },
+        {
+          "year": 2025,
+          "avg_sps": 77.1
+        }
+      ]
+    },
+    {
+      "parish": "Iberville",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 66.4
+        },
+        {
+          "year": 2022,
+          "avg_sps": 70.7
+        },
+        {
+          "year": 2023,
+          "avg_sps": 71.4
+        },
+        {
+          "year": 2024,
+          "avg_sps": 71.2
+        },
+        {
+          "year": 2025,
+          "avg_sps": 71.7
+        }
+      ]
+    },
+    {
+      "parish": "Jackson",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 65.5
+        },
+        {
+          "year": 2022,
+          "avg_sps": 67.3
+        },
+        {
+          "year": 2023,
+          "avg_sps": 69.3
+        },
+        {
+          "year": 2024,
+          "avg_sps": 68.9
+        },
+        {
+          "year": 2025,
+          "avg_sps": 70.2
+        }
+      ]
+    },
+    {
+      "parish": "Jefferson",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 67.0
+        },
+        {
+          "year": 2022,
+          "avg_sps": 71.8
+        },
+        {
+          "year": 2023,
+          "avg_sps": 71.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 73.5
+        },
+        {
+          "year": 2025,
+          "avg_sps": 75.3
+        }
+      ]
+    },
+    {
+      "parish": "Jefferson Davis",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 82.0
+        },
+        {
+          "year": 2022,
+          "avg_sps": 84.1
+        },
+        {
+          "year": 2023,
+          "avg_sps": 83.6
+        },
+        {
+          "year": 2024,
+          "avg_sps": 83.3
+        },
+        {
+          "year": 2025,
+          "avg_sps": 82.6
+        }
+      ]
+    },
+    {
+      "parish": "Lafayette",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 76.8
+        },
+        {
+          "year": 2022,
+          "avg_sps": 81.7
+        },
+        {
+          "year": 2023,
+          "avg_sps": 84.0
+        },
+        {
+          "year": 2024,
+          "avg_sps": 83.0
+        },
+        {
+          "year": 2025,
+          "avg_sps": 83.5
+        }
+      ]
+    },
+    {
+      "parish": "Lafourche",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 77.5
+        },
+        {
+          "year": 2023,
+          "avg_sps": 82.2
+        },
+        {
+          "year": 2024,
+          "avg_sps": 84.9
+        },
+        {
+          "year": 2025,
+          "avg_sps": 85.6
+        }
+      ]
+    },
+    {
+      "parish": "Lasalle",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 78.0
+        },
+        {
+          "year": 2022,
+          "avg_sps": 79.2
+        },
+        {
+          "year": 2023,
+          "avg_sps": 81.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 84.0
+        },
+        {
+          "year": 2025,
+          "avg_sps": 85.5
+        }
+      ]
+    },
+    {
+      "parish": "Lincoln",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 78.8
+        },
+        {
+          "year": 2022,
+          "avg_sps": 83.2
+        },
+        {
+          "year": 2023,
+          "avg_sps": 85.9
+        },
+        {
+          "year": 2024,
+          "avg_sps": 84.2
+        },
+        {
+          "year": 2025,
+          "avg_sps": 85.3
+        }
+      ]
+    },
+    {
+      "parish": "Livingston",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 84.8
+        },
+        {
+          "year": 2022,
+          "avg_sps": 83.6
+        },
+        {
+          "year": 2023,
+          "avg_sps": 83.6
+        },
+        {
+          "year": 2024,
+          "avg_sps": 86.0
+        },
+        {
+          "year": 2025,
+          "avg_sps": 86.6
+        }
+      ]
+    },
+    {
+      "parish": "Madison",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 42.7
+        },
+        {
+          "year": 2022,
+          "avg_sps": 49.6
+        },
+        {
+          "year": 2023,
+          "avg_sps": 53.1
+        },
+        {
+          "year": 2024,
+          "avg_sps": 47.3
+        },
+        {
+          "year": 2025,
+          "avg_sps": 47.2
+        }
+      ]
+    },
+    {
+      "parish": "Morehouse",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 50.3
+        },
+        {
+          "year": 2022,
+          "avg_sps": 52.4
+        },
+        {
+          "year": 2023,
+          "avg_sps": 56.6
+        },
+        {
+          "year": 2024,
+          "avg_sps": 61.3
+        },
+        {
+          "year": 2025,
+          "avg_sps": 64.5
+        }
+      ]
+    },
+    {
+      "parish": "Natchitoches",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 71.2
+        },
+        {
+          "year": 2022,
+          "avg_sps": 73.8
+        },
+        {
+          "year": 2023,
+          "avg_sps": 78.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 82.9
+        },
+        {
+          "year": 2025,
+          "avg_sps": 85.5
+        }
+      ]
+    },
+    {
+      "parish": "Orleans",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 62.0
+        },
+        {
+          "year": 2022,
+          "avg_sps": 65.7
+        },
+        {
+          "year": 2023,
+          "avg_sps": 70.0
+        },
+        {
+          "year": 2024,
+          "avg_sps": 73.0
+        },
+        {
+          "year": 2025,
+          "avg_sps": 72.9
+        }
+      ]
+    },
+    {
+      "parish": "Ouachita",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 68.9
+        },
+        {
+          "year": 2022,
+          "avg_sps": 70.9
+        },
+        {
+          "year": 2023,
+          "avg_sps": 71.2
+        },
+        {
+          "year": 2024,
+          "avg_sps": 70.7
+        },
+        {
+          "year": 2025,
+          "avg_sps": 72.0
+        }
+      ]
+    },
+    {
+      "parish": "Plaquemines",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 84.8
+        },
+        {
+          "year": 2022,
+          "avg_sps": 94.4
+        },
+        {
+          "year": 2023,
+          "avg_sps": 88.1
+        },
+        {
+          "year": 2024,
+          "avg_sps": 90.9
+        },
+        {
+          "year": 2025,
+          "avg_sps": 91.8
+        }
+      ]
+    },
+    {
+      "parish": "Pointe Coupee",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 58.3
+        },
+        {
+          "year": 2022,
+          "avg_sps": 60.8
+        },
+        {
+          "year": 2023,
+          "avg_sps": 62.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 60.7
+        },
+        {
+          "year": 2025,
+          "avg_sps": 66.8
+        }
+      ]
+    },
+    {
+      "parish": "Rapides",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 72.3
+        },
+        {
+          "year": 2022,
+          "avg_sps": 74.8
+        },
+        {
+          "year": 2023,
+          "avg_sps": 75.8
+        },
+        {
+          "year": 2024,
+          "avg_sps": 76.7
+        },
+        {
+          "year": 2025,
+          "avg_sps": 79.4
+        }
+      ]
+    },
+    {
+      "parish": "Red River",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 78.2
+        },
+        {
+          "year": 2022,
+          "avg_sps": 80.5
+        },
+        {
+          "year": 2023,
+          "avg_sps": 80.9
+        },
+        {
+          "year": 2024,
+          "avg_sps": 83.2
+        },
+        {
+          "year": 2025,
+          "avg_sps": 86.2
+        }
+      ]
+    },
+    {
+      "parish": "Richland",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 57.5
+        },
+        {
+          "year": 2022,
+          "avg_sps": 58.6
+        },
+        {
+          "year": 2023,
+          "avg_sps": 60.2
+        },
+        {
+          "year": 2024,
+          "avg_sps": 61.9
+        },
+        {
+          "year": 2025,
+          "avg_sps": 64.5
+        }
+      ]
+    },
+    {
+      "parish": "Sabine",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 80.0
+        },
+        {
+          "year": 2022,
+          "avg_sps": 83.7
+        },
+        {
+          "year": 2023,
+          "avg_sps": 84.2
+        },
+        {
+          "year": 2024,
+          "avg_sps": 85.1
+        },
+        {
+          "year": 2025,
+          "avg_sps": 86.4
+        }
+      ]
+    },
+    {
+      "parish": "St. Bernard",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 75.0
+        },
+        {
+          "year": 2022,
+          "avg_sps": 74.1
+        },
+        {
+          "year": 2023,
+          "avg_sps": 74.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 76.7
+        },
+        {
+          "year": 2025,
+          "avg_sps": 76.2
+        }
+      ]
+    },
+    {
+      "parish": "St. Charles",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 80.0
+        },
+        {
+          "year": 2023,
+          "avg_sps": 81.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 86.1
+        },
+        {
+          "year": 2025,
+          "avg_sps": 85.8
+        }
+      ]
+    },
+    {
+      "parish": "St. Helena",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 47.9
+        },
+        {
+          "year": 2023,
+          "avg_sps": 49.1
+        },
+        {
+          "year": 2024,
+          "avg_sps": 51.3
+        },
+        {
+          "year": 2025,
+          "avg_sps": 50.3
+        }
+      ]
+    },
+    {
+      "parish": "St. James",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 70.3
+        },
+        {
+          "year": 2022,
+          "avg_sps": 91.1
+        },
+        {
+          "year": 2023,
+          "avg_sps": 76.7
+        },
+        {
+          "year": 2024,
+          "avg_sps": 76.7
+        },
+        {
+          "year": 2025,
+          "avg_sps": 73.0
+        }
+      ]
+    },
+    {
+      "parish": "St. John The Baptist",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 56.0
+        },
+        {
+          "year": 2023,
+          "avg_sps": 63.8
+        },
+        {
+          "year": 2024,
+          "avg_sps": 64.2
+        },
+        {
+          "year": 2025,
+          "avg_sps": 68.6
+        }
+      ]
+    },
+    {
+      "parish": "St. Landry",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 66.4
+        },
+        {
+          "year": 2022,
+          "avg_sps": 68.4
+        },
+        {
+          "year": 2023,
+          "avg_sps": 71.9
+        },
+        {
+          "year": 2024,
+          "avg_sps": 72.0
+        },
+        {
+          "year": 2025,
+          "avg_sps": 70.1
+        }
+      ]
+    },
+    {
+      "parish": "St. Martin",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 65.9
+        },
+        {
+          "year": 2022,
+          "avg_sps": 66.5
+        },
+        {
+          "year": 2023,
+          "avg_sps": 71.2
+        },
+        {
+          "year": 2024,
+          "avg_sps": 75.2
+        },
+        {
+          "year": 2025,
+          "avg_sps": 71.1
+        }
+      ]
+    },
+    {
+      "parish": "St. Mary",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 74.8
+        },
+        {
+          "year": 2022,
+          "avg_sps": 74.8
+        },
+        {
+          "year": 2023,
+          "avg_sps": 75.8
+        },
+        {
+          "year": 2024,
+          "avg_sps": 78.3
+        },
+        {
+          "year": 2025,
+          "avg_sps": 79.5
+        }
+      ]
+    },
+    {
+      "parish": "St. Tammany",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 81.1
+        },
+        {
+          "year": 2022,
+          "avg_sps": 80.8
+        },
+        {
+          "year": 2023,
+          "avg_sps": 81.8
+        },
+        {
+          "year": 2024,
+          "avg_sps": 81.6
+        },
+        {
+          "year": 2025,
+          "avg_sps": 80.7
+        }
+      ]
+    },
+    {
+      "parish": "Statewide",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 52.4
+        },
+        {
+          "year": 2022,
+          "avg_sps": 51.5
+        },
+        {
+          "year": 2023,
+          "avg_sps": 58.9
+        },
+        {
+          "year": 2024,
+          "avg_sps": 66.8
+        },
+        {
+          "year": 2025,
+          "avg_sps": 61.1
+        }
+      ]
+    },
+    {
+      "parish": "Tangipahoa",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 60.1
+        },
+        {
+          "year": 2022,
+          "avg_sps": 63.1
+        },
+        {
+          "year": 2023,
+          "avg_sps": 61.9
+        },
+        {
+          "year": 2024,
+          "avg_sps": 64.0
+        },
+        {
+          "year": 2025,
+          "avg_sps": 66.9
+        }
+      ]
+    },
+    {
+      "parish": "Tensas",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 60.9
+        },
+        {
+          "year": 2022,
+          "avg_sps": 62.8
+        },
+        {
+          "year": 2023,
+          "avg_sps": 63.9
+        },
+        {
+          "year": 2024,
+          "avg_sps": 67.1
+        },
+        {
+          "year": 2025,
+          "avg_sps": 69.1
+        }
+      ]
+    },
+    {
+      "parish": "Terrebonne",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 77.4
+        },
+        {
+          "year": 2023,
+          "avg_sps": 78.8
+        },
+        {
+          "year": 2024,
+          "avg_sps": 82.0
+        },
+        {
+          "year": 2025,
+          "avg_sps": 81.8
+        }
+      ]
+    },
+    {
+      "parish": "Union",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 68.6
+        },
+        {
+          "year": 2022,
+          "avg_sps": 72.3
+        },
+        {
+          "year": 2023,
+          "avg_sps": 72.6
+        },
+        {
+          "year": 2024,
+          "avg_sps": 74.1
+        },
+        {
+          "year": 2025,
+          "avg_sps": 73.5
+        }
+      ]
+    },
+    {
+      "parish": "Vermilion",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 84.6
+        },
+        {
+          "year": 2022,
+          "avg_sps": 85.0
+        },
+        {
+          "year": 2023,
+          "avg_sps": 86.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 86.4
+        },
+        {
+          "year": 2025,
+          "avg_sps": 86.4
+        }
+      ]
+    },
+    {
+      "parish": "Vernon",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 85.7
+        },
+        {
+          "year": 2022,
+          "avg_sps": 86.3
+        },
+        {
+          "year": 2023,
+          "avg_sps": 86.7
+        },
+        {
+          "year": 2024,
+          "avg_sps": 88.3
+        },
+        {
+          "year": 2025,
+          "avg_sps": 86.9
+        }
+      ]
+    },
+    {
+      "parish": "Washington",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 67.6
+        },
+        {
+          "year": 2022,
+          "avg_sps": 68.0
+        },
+        {
+          "year": 2023,
+          "avg_sps": 69.6
+        },
+        {
+          "year": 2024,
+          "avg_sps": 70.2
+        },
+        {
+          "year": 2025,
+          "avg_sps": 69.7
+        }
+      ]
+    },
+    {
+      "parish": "Webster",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 59.5
+        },
+        {
+          "year": 2022,
+          "avg_sps": 65.9
+        },
+        {
+          "year": 2023,
+          "avg_sps": 66.1
+        },
+        {
+          "year": 2024,
+          "avg_sps": 70.8
+        },
+        {
+          "year": 2025,
+          "avg_sps": 66.7
+        }
+      ]
+    },
+    {
+      "parish": "West Baton Rouge",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 70.7
+        },
+        {
+          "year": 2022,
+          "avg_sps": 73.9
+        },
+        {
+          "year": 2023,
+          "avg_sps": 77.8
+        },
+        {
+          "year": 2024,
+          "avg_sps": 79.8
+        },
+        {
+          "year": 2025,
+          "avg_sps": 80.3
+        }
+      ]
+    },
+    {
+      "parish": "West Carroll",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 81.0
+        },
+        {
+          "year": 2022,
+          "avg_sps": 87.5
+        },
+        {
+          "year": 2023,
+          "avg_sps": 86.5
+        },
+        {
+          "year": 2024,
+          "avg_sps": 80.4
+        },
+        {
+          "year": 2025,
+          "avg_sps": 78.4
+        }
+      ]
+    },
+    {
+      "parish": "West Feliciana",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 91.1
+        },
+        {
+          "year": 2022,
+          "avg_sps": 91.1
+        },
+        {
+          "year": 2023,
+          "avg_sps": 91.4
+        },
+        {
+          "year": 2024,
+          "avg_sps": 93.5
+        },
+        {
+          "year": 2025,
+          "avg_sps": 94.1
+        }
+      ]
+    },
+    {
+      "parish": "Winn",
+      "trend": [
+        {
+          "year": 2021,
+          "avg_sps": 71.9
+        },
+        {
+          "year": 2022,
+          "avg_sps": 75.3
+        },
+        {
+          "year": 2023,
+          "avg_sps": 77.6
+        },
+        {
+          "year": 2024,
+          "avg_sps": 79.5
+        },
+        {
+          "year": 2025,
+          "avg_sps": 75.4
+        }
+      ]
+    }
+  ]
+}

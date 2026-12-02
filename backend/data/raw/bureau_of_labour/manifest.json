@@ -1,0 +1,56 @@
+{
+  "scraped_at": "2026-05-16T05:20:32.976793+00:00",
+  "eag_urls": {
+    "louisiana_state": "https://www.bls.gov/eag/eag.la.htm",
+    "alexandria_msa": "https://www.bls.gov/eag/eag.la_alexandria_msa.htm",
+    "neworleans_msa": "https://www.bls.gov/eag/eag.la_neworleans_msa.htm",
+    "batonrouge_msa": "https://www.bls.gov/eag/eag.la_batonrouge_msa.htm",
+    "houma_msa": "https://www.bls.gov/eag/eag.la_houma_msa.htm",
+    "lafayette_msa": "https://www.bls.gov/eag/eag.la_lafayette_msa.htm",
+    "lakecharles_msa": "https://www.bls.gov/eag/eag.la_lakecharles_msa.htm",
+    "monroe_msa": "https://www.bls.gov/eag/eag.la_monroe_msa.htm",
+    "shreveport_msa": "https://www.bls.gov/eag/eag.la_shreveport_msa.htm"
+  },
+  "eag_files": [
+    "louisiana_state_survey_links.json",
+    "louisiana_state_table_0.csv",
+    "louisiana_state_table_1.csv",
+    "alexandria_msa_survey_links.json",
+    "alexandria_msa_table_0.csv",
+    "alexandria_msa_table_1.csv",
+    "neworleans_msa_survey_links.json",
+    "neworleans_msa_table_0.csv",
+    "neworleans_msa_table_1.csv",
+    "batonrouge_msa_survey_links.json",
+    "batonrouge_msa_table_0.csv",
+    "batonrouge_msa_table_1.csv",
+    "houma_msa_survey_links.json",
+    "houma_msa_table_0.csv",
+    "houma_msa_table_1.csv",
+    "lafayette_msa_survey_links.json",
+    "lafayette_msa_table_0.csv",
+    "lafayette_msa_table_1.csv",
+    "lakecharles_msa_survey_links.json",
+    "lakecharles_msa_table_0.csv",
+    "lakecharles_msa_table_1.csv",
+    "monroe_msa_survey_links.json",
+    "monroe_msa_table_0.csv",
+    "monroe_msa_table_1.csv",
+    "shreveport_msa_survey_links.json",
+    "shreveport_msa_table_0.csv",
+    "shreveport_msa_table_1.csv"
+  ],
+  "eag_errors": {},
+  "api_files": [
+    "timeseries_long.csv",
+    "opportunity_metrics_derived_yoy.csv"
+  ],
+  "api_series_count": 20,
+  "api_year_range": [
+    2022,
+    2026
+  ],
+  "eag_fetch_method": "curl_cffi",
+  "eag_tables_scoring_relevant": [],
+  "opportunity_metrics_latest": "opportunity_metrics_latest.csv"
+}

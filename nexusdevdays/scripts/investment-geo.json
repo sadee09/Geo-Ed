@@ -1,0 +1,18 @@
+{
+  "_comment": "Precise site coordinates for LED investments, extracted from opportunitylouisiana.gov press releases. Keyed by \"company|parish\". Used by build-from-backend.mjs to pinpoint companies on the recommendations map.",
+  "sites": {
+    "Amazon Web Services|Caddo": { "lat": 32.4146, "lng": -93.8155, "locationName": "Shreveport, LA", "geoPrecision": "city" },
+    "Amazon Web Services|Bossier": { "lat": 32.5160, "lng": -93.7321, "locationName": "Bossier City, LA", "geoPrecision": "city" },
+    "Ascentek|Caddo": { "lat": 32.4067, "lng": -93.8330, "locationName": "7699 W. Bert Kouns Industrial Loop, Shreveport, LA", "geoPrecision": "address" },
+    "SLB|Caddo": { "lat": 32.5252, "lng": -93.7502, "locationName": "Caddo Parish, LA", "geoPrecision": "parish" },
+    "Saronic Technologies|St. Mary": { "lat": 29.7958, "lng": -91.5018, "locationName": "Franklin, LA (former Gulf Craft shipyard)", "geoPrecision": "city" },
+    "Hyundai Steel Company|Ascension": { "lat": 30.1005, "lng": -91.0009, "locationName": "Donaldsonville, LA (RiverPlex MegaPark)", "geoPrecision": "site" },
+    "CF Industries / JERA / Mitsui (Blue Point Complex)|Ascension": { "lat": 30.1005, "lng": -91.0009, "locationName": "Donaldsonville, LA (RiverPlex MegaPark)", "geoPrecision": "site" },
+    "Shintech Louisiana|Iberville": { "lat": 30.2891, "lng": -91.2349, "locationName": "Plaquemine, LA", "geoPrecision": "city" },
+    "Meta AI Data Center|Richland": { "lat": 32.3088, "lng": -91.7779, "locationName": "Former Franklin Farm megasite, Richland Parish, LA", "geoPrecision": "site" },
+    "Woodside Energy|Calcasieu": { "lat": 30.2266, "lng": -93.2174, "locationName": "Lake Charles, LA", "geoPrecision": "city" },
+    "Hut 8|West Feliciana": { "lat": 30.7783, "lng": -91.4015, "locationName": "River Bend site, West Feliciana Parish, LA", "geoPrecision": "site" },
+    "Epic Piping|Livingston": { "lat": 30.5016, "lng": -90.7556, "locationName": "28445 South Frost Road, Livingston, LA", "geoPrecision": "address" },
+    "ElementUSA|Unknown (Southeast Louisiana)": { "lat": 30.4515, "lng": -91.1871, "locationName": "Southeast Louisiana (site TBD)", "geoPrecision": "approximate" }
+  }
+}

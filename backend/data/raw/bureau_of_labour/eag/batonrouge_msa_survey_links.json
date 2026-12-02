@@ -1,0 +1,17 @@
+{
+  "url": "https://www.bls.gov/eag/eag.la_batonrouge_msa.htm",
+  "links": {
+    "Consumer Price Index": "https://www.bls.gov/cpi/",
+    "Employment Cost Index": "https://www.bls.gov/eci/",
+    "Quarterly Census of Employment and Wages": "https://data.bls.gov/cew/apps/bls_naics/bls_naics_app.htm",
+    "Geographic Profile": "https://www.bls.gov/opub/geographic-profile/",
+    "Employment, Hours, and Earnings from the CES survey": "https://www.bls.gov/sae/home.htm",
+    "Local Area Unemployment Statistics": "https://www.bls.gov/lau/home.htm",
+    "Create Customized Maps": "https://data.bls.gov/lausmap/showMap.jsp",
+    "Occupational Employment Statistics": "https://www.bls.gov/oes/home.htm",
+    "Consumer Expenditure Survey": "https://www.bls.gov/cex/home.htm",
+    "National Compensation Survey": "https://www.bls.gov/ncs/home.htm",
+    "Injuries, Illnesses, and Fatalities": "https://www.bls.gov/iif/home.htm"
+  },
+  "fallback_links": false
+}

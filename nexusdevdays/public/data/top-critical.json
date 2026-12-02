@@ -1,0 +1,2064 @@
+{
+  "schools": [
+    {
+      "id": "042010",
+      "name": "Rayville Elementary School",
+      "lat": 32.467448,
+      "lng": -91.760912,
+      "parish": "Richland",
+      "schoolSystem": "Richland Parish",
+      "sps2025": 38.8,
+      "letterGrade": "F",
+      "spsTrend": {
+        "2022": 43.2,
+        "2023": 46.6,
+        "2024": 45,
+        "2025": 38.8
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 4,
+        "equity_subgroups": "Black or African American, Economically Disadvantaged, Students with Disabilities",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 91.4,
+        "opportunity": 52.2,
+        "equity": 85.5,
+        "intersection": 47.7
+      },
+      "bucket": "BUILD_TRANSFORM",
+      "address": "124 Learning Place Street, Rayville, 71269",
+      "gradeConfig": "PS,PK4,K-5",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": "Meta AI Data Center",
+      "ledTotalJobs": 5000,
+      "frlPct": 97.7,
+      "spedPct": 13.8,
+      "clusterId": 4,
+      "clusterLabel": "High-poverty · Black-majority-flagged",
+      "barrierIndex": 58.3,
+      "improvementProbability": 74.5,
+      "scoreFactors": {
+        "need": {
+          "score": 91.4,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 38.8,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade F · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": -4.4,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Declining — increases need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 52.2,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 5000,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Meta AI Data Center"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": -4.1666666667,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.6% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 85.5,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": 97.7,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Higher FRL → more underserved students"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": 13.8,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Higher SPED → often under-resourced populations"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 9,
+            "context": "3 subgroups flagged: Black or African American, Economically Disadvantaged, Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 47.7,
+          "formula": "need × opportunity / 100",
+          "derivation": "91.4 × 52.2 / 100 = 47.7",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2201350",
+      "districtId": "richland-parish"
+    },
+    {
+      "id": "042003",
+      "name": "Delhi Elementary School",
+      "lat": 32.459331,
+      "lng": -91.492502,
+      "parish": "Richland",
+      "schoolSystem": "Richland Parish",
+      "sps2025": 41.3,
+      "letterGrade": "F",
+      "spsTrend": {
+        "2022": 29.2,
+        "2023": 36.3,
+        "2024": 36.6,
+        "2025": 41.3
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 3,
+        "equity_subgroups": "Black or African American, Economically Disadvantaged",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 89.9,
+        "opportunity": 52.2,
+        "equity": 78.6,
+        "intersection": 46.9
+      },
+      "bucket": "BUILD_TRANSFORM",
+      "address": "509 Main Street, Delhi, 71232",
+      "gradeConfig": "PS,PK4,K-5",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": "Meta AI Data Center",
+      "ledTotalJobs": 5000,
+      "frlPct": 97.1,
+      "spedPct": 9.3,
+      "clusterId": 4,
+      "clusterLabel": "High-poverty · Black-majority-flagged",
+      "barrierIndex": 43.3,
+      "improvementProbability": 56.1,
+      "scoreFactors": {
+        "need": {
+          "score": 89.9,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 41.3,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade F · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 12.1,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 52.2,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 5000,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Meta AI Data Center"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": -4.1666666667,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.6% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 78.6,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": 97.1,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Higher FRL → more underserved students"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": 9.3,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Higher SPED → often under-resourced populations"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 6,
+            "context": "2 subgroups flagged: Black or African American, Economically Disadvantaged"
+          }
+        },
+        "intersection": {
+          "score": 46.9,
+          "formula": "need × opportunity / 100",
+          "derivation": "89.9 × 52.2 / 100 = 46.9",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2201350",
+      "districtId": "richland-parish"
+    },
+    {
+      "id": "042002",
+      "name": "Delhi Middle School",
+      "lat": 32.461902,
+      "lng": -91.484673,
+      "parish": "Richland",
+      "schoolSystem": "Richland Parish",
+      "sps2025": 51.9,
+      "letterGrade": "D",
+      "spsTrend": {
+        "2022": 43,
+        "2023": 42.3,
+        "2024": 53.2,
+        "2025": 51.9
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 4,
+        "equity_subgroups": "Black or African American, Economically Disadvantaged, Students with Disabilities",
+        "on_track_exit": true
+      },
+      "scores": {
+        "need": 80.9,
+        "opportunity": 52.2,
+        "equity": 95.6,
+        "intersection": 42.2
+      },
+      "bucket": "BUILD_TRANSFORM",
+      "address": "106 Toombs Street, Delhi, 71232",
+      "gradeConfig": "6-8",
+      "sini_short": "CIR",
+      "onTrackExit": true,
+      "ledTopCompany": "Meta AI Data Center",
+      "ledTotalJobs": 5000,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 4,
+      "clusterLabel": "High-poverty · Black-majority-flagged",
+      "barrierIndex": 58.3,
+      "improvementProbability": 78,
+      "scoreFactors": {
+        "need": {
+          "score": 80.9,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 51.9,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade D · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 8.9,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 10,
+            "context": "Comprehensive Intervention Required · on track to exit in 2026 (−5)"
+          }
+        },
+        "opportunity": {
+          "score": 52.2,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 5000,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Meta AI Data Center"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": -4.1666666667,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.6% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 95.6,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 9,
+            "context": "3 subgroups flagged: Black or African American, Economically Disadvantaged, Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 42.2,
+          "formula": "need × opportunity / 100",
+          "derivation": "80.9 × 52.2 / 100 = 42.2",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2201350",
+      "districtId": "richland-parish"
+    },
+    {
+      "id": "042009",
+      "name": "Rayville Junior High School",
+      "lat": 32.458514,
+      "lng": -91.740296,
+      "parish": "Richland",
+      "schoolSystem": "Richland Parish",
+      "sps2025": 50.1,
+      "letterGrade": "D",
+      "spsTrend": {
+        "2022": 37.9,
+        "2023": 39.9,
+        "2024": 45.3,
+        "2025": 50.1
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 4,
+        "equity_subgroups": "Black or African American, Economically Disadvantaged, Students with Disabilities",
+        "on_track_exit": true
+      },
+      "scores": {
+        "need": 79.2,
+        "opportunity": 52.2,
+        "equity": 95.6,
+        "intersection": 41.3
+      },
+      "bucket": "BUILD_TRANSFORM",
+      "address": "225 Hwy. 3048, Rayville, 71269",
+      "gradeConfig": "6-8",
+      "sini_short": "CIR",
+      "onTrackExit": true,
+      "ledTopCompany": "Meta AI Data Center",
+      "ledTotalJobs": 5000,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 4,
+      "clusterLabel": "High-poverty · Black-majority-flagged",
+      "barrierIndex": 58.3,
+      "improvementProbability": 80.8,
+      "scoreFactors": {
+        "need": {
+          "score": 79.2,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 50.1,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade D · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 12.2,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 10,
+            "context": "Comprehensive Intervention Required · on track to exit in 2026 (−5)"
+          }
+        },
+        "opportunity": {
+          "score": 52.2,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 5000,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Meta AI Data Center"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": -4.1666666667,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.6% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 95.6,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 9,
+            "context": "3 subgroups flagged: Black or African American, Economically Disadvantaged, Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 41.3,
+          "formula": "need × opportunity / 100",
+          "derivation": "79.2 × 52.2 / 100 = 41.3",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2201350",
+      "districtId": "richland-parish"
+    },
+    {
+      "id": "042012",
+      "name": "Start Elementary School",
+      "lat": 32.487099,
+      "lng": -91.858544,
+      "parish": "Richland",
+      "schoolSystem": "Richland Parish",
+      "sps2025": 64.6,
+      "letterGrade": "C",
+      "spsTrend": {
+        "2022": 57.2,
+        "2023": 58.2,
+        "2024": 62.7,
+        "2025": 64.6
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 3,
+        "equity_subgroups": "Black or African American, Students with Disabilities",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 75.8,
+        "opportunity": 52.2,
+        "equity": 92.6,
+        "intersection": 39.6
+      },
+      "bucket": "BUILD_TRANSFORM",
+      "address": "883 Charleston Street, Start, 71279",
+      "gradeConfig": "PS,PK4,K-8",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": "Meta AI Data Center",
+      "ledTotalJobs": 5000,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 0,
+      "clusterLabel": "Mid-poverty · SpEd-heavy · improving",
+      "barrierIndex": 38.3,
+      "improvementProbability": 94,
+      "scoreFactors": {
+        "need": {
+          "score": 75.8,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 64.6,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade C · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 7.4,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 52.2,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 5000,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Meta AI Data Center"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": -4.1666666667,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.6% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 92.6,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 6,
+            "context": "2 subgroups flagged: Black or African American, Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 39.6,
+          "formula": "need × opportunity / 100",
+          "derivation": "75.8 × 52.2 / 100 = 39.6",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2201350",
+      "districtId": "richland-parish"
+    },
+    {
+      "id": "042007",
+      "name": "Mangham Junior High School",
+      "lat": 32.3103,
+      "lng": -91.7865,
+      "parish": "Richland",
+      "schoolSystem": "Richland Parish",
+      "sps2025": 72.4,
+      "letterGrade": "C",
+      "spsTrend": {
+        "2022": 60.3,
+        "2023": 69.1,
+        "2024": 73.8,
+        "2025": 72.4
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 2,
+        "equity_subgroups": "Students with Disabilities",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 70.9,
+        "opportunity": 52.2,
+        "equity": 89.6,
+        "intersection": 37
+      },
+      "bucket": "BUILD_TRANSFORM",
+      "address": "113 McConnell Street, Mangham, 71259",
+      "gradeConfig": "6-8",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": "Meta AI Data Center",
+      "ledTotalJobs": 5000,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 0,
+      "clusterLabel": "Mid-poverty · SpEd-heavy · improving",
+      "barrierIndex": 33.3,
+      "improvementProbability": 94.1,
+      "scoreFactors": {
+        "need": {
+          "score": 70.9,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 72.4,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade C · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 12.1,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 52.2,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 5000,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Meta AI Data Center"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": -4.1666666667,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.6% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 89.6,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 3,
+            "context": "1 subgroup flagged: Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 37,
+          "formula": "need × opportunity / 100",
+          "derivation": "70.9 × 52.2 / 100 = 37.0",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2201350",
+      "districtId": "richland-parish"
+    },
+    {
+      "id": "042004",
+      "name": "Holly Ridge Elementary School",
+      "lat": 32.4684,
+      "lng": -91.6278,
+      "parish": "Richland",
+      "schoolSystem": "Richland Parish",
+      "sps2025": 75,
+      "letterGrade": "B",
+      "spsTrend": {
+        "2022": 67.9,
+        "2023": 79,
+        "2024": 76.6,
+        "2025": 75
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 3,
+        "equity_subgroups": "Black or African American, Students with Disabilities",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 68.3,
+        "opportunity": 52.2,
+        "equity": 92.6,
+        "intersection": 35.7
+      },
+      "bucket": "BUILD_TRANSFORM",
+      "address": "2306 Hwy. 183, Rayville, 71269",
+      "gradeConfig": "PS,PK4,K-8",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": "Meta AI Data Center",
+      "ledTotalJobs": 5000,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 0,
+      "clusterLabel": "Mid-poverty · SpEd-heavy · improving",
+      "barrierIndex": 38.3,
+      "improvementProbability": 94.8,
+      "scoreFactors": {
+        "need": {
+          "score": 68.3,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 75,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade B · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 7.1,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 52.2,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 5000,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Meta AI Data Center"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": -4.1666666667,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.6% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 92.6,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 6,
+            "context": "2 subgroups flagged: Black or African American, Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 35.7,
+          "formula": "need × opportunity / 100",
+          "derivation": "68.3 × 52.2 / 100 = 35.7",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2201350",
+      "districtId": "richland-parish"
+    },
+    {
+      "id": "042001",
+      "name": "Delhi High School",
+      "lat": 32.458781,
+      "lng": -91.492495,
+      "parish": "Richland",
+      "schoolSystem": "Richland Parish",
+      "sps2025": 71.2,
+      "letterGrade": "C",
+      "spsTrend": {
+        "2022": 68.7,
+        "2023": 49.2,
+        "2024": 59.1,
+        "2025": 71.2
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 1,
+        "equity_subgroups": "",
+        "on_track_exit": true
+      },
+      "scores": {
+        "need": 68.1,
+        "opportunity": 52.2,
+        "equity": 86.6,
+        "intersection": 35.5
+      },
+      "bucket": "BUILD_TRANSFORM",
+      "address": "413 Main Street, Delhi, 71232",
+      "gradeConfig": "9-12",
+      "sini_short": "CIR",
+      "onTrackExit": true,
+      "ledTopCompany": "Meta AI Data Center",
+      "ledTotalJobs": 5000,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 1,
+      "clusterLabel": "Mid-poverty · improving",
+      "barrierIndex": 18.3,
+      "improvementProbability": 84.7,
+      "scoreFactors": {
+        "need": {
+          "score": 68.1,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 71.2,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade C · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 2.5,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 10,
+            "context": "Comprehensive Intervention Required · on track to exit in 2026 (−5)"
+          }
+        },
+        "opportunity": {
+          "score": 52.2,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 5000,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Meta AI Data Center"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": -4.1666666667,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.6% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 86.6,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 30.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ]
+        },
+        "intersection": {
+          "score": 35.5,
+          "formula": "need × opportunity / 100",
+          "derivation": "68.1 × 52.2 / 100 = 35.5",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2201350",
+      "districtId": "richland-parish"
+    },
+    {
+      "id": "003010",
+      "name": "Lowery Middle School",
+      "lat": 30.094482,
+      "lng": -91.026307,
+      "parish": "Ascension",
+      "schoolSystem": "Ascension Parish",
+      "sps2025": 59,
+      "letterGrade": "D",
+      "spsTrend": {
+        "2022": 52.8,
+        "2023": 57,
+        "2024": 60.1,
+        "2025": 59
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 4,
+        "equity_subgroups": "Black or African American, Economically Disadvantaged, Students with Disabilities",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 71.1,
+        "opportunity": 49.9,
+        "equity": 85.7,
+        "intersection": 35.5
+      },
+      "bucket": "BUILD_TRANSFORM",
+      "address": "2389-A Hwy 1 South, Donaldsonville, 70346",
+      "gradeConfig": "6-8",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": "Hyundai Steel Company",
+      "ledTotalJobs": 5814,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 4,
+      "clusterLabel": "High-poverty · Black-majority-flagged",
+      "barrierIndex": 47.4,
+      "improvementProbability": 75.6,
+      "scoreFactors": {
+        "need": {
+          "score": 71.1,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 59,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade D · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 12.3,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 6.2,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 49.9,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 5814,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Hyundai Steel Company"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 0,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.1% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 85.7,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 12.3,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 9,
+            "context": "3 subgroups flagged: Black or African American, Economically Disadvantaged, Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 35.5,
+          "formula": "need × opportunity / 100",
+          "derivation": "71.1 × 49.9 / 100 = 35.5",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2200090",
+      "districtId": "ascension-parish"
+    },
+    {
+      "id": "009046",
+      "name": "Bethune/Oak Park Elementary",
+      "lat": 32.460674,
+      "lng": -93.820443,
+      "parish": "Caddo",
+      "schoolSystem": "Caddo Parish",
+      "sps2025": 42,
+      "letterGrade": "F",
+      "spsTrend": {
+        "2024": 49.2,
+        "2025": 42
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 4,
+        "equity_subgroups": "Black or African American, Economically Disadvantaged, Students with Disabilities",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 99.4,
+        "opportunity": 32.5,
+        "equity": 96.2,
+        "intersection": 32.3
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "4331 Henry Street, Shreveport, 71109",
+      "gradeConfig": "PS,PK4,K-5",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": "Amazon Web Services",
+      "ledTotalJobs": 1458,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 4,
+      "clusterLabel": "High-poverty · Black-majority-flagged",
+      "barrierIndex": 58.9,
+      "improvementProbability": 65.2,
+      "scoreFactors": {
+        "need": {
+          "score": 99.4,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 42,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade F · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 31.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": null,
+              "unit": null,
+              "weight": 0.2,
+              "context": "Not enough years to trend"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 32.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 1458,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Amazon Web Services"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 0,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.3% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 96.2,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 31.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 9,
+            "context": "3 subgroups flagged: Black or African American, Economically Disadvantaged, Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 32.3,
+          "formula": "need × opportunity / 100",
+          "derivation": "99.4 × 32.5 / 100 = 32.3",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2200300",
+      "districtId": "caddo-parish"
+    },
+    {
+      "id": "009044",
+      "name": "Linear/Northside Middle School",
+      "lat": 32.541326,
+      "lng": -93.798442,
+      "parish": "Caddo",
+      "schoolSystem": "Caddo Parish",
+      "sps2025": 52,
+      "letterGrade": "D",
+      "spsTrend": {
+        "2025": 52
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 5,
+        "equity_subgroups": "Black or African American, Economically Disadvantaged, Homeless, Students with Disabilities",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 97.5,
+        "opportunity": 32.5,
+        "equity": 99.2,
+        "intersection": 31.7
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "1845 Linear St., Shreveport, 71107",
+      "gradeConfig": "6-8",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": "Amazon Web Services",
+      "ledTotalJobs": 1458,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 3,
+      "clusterLabel": "High-poverty · Homelessness-affected · improving",
+      "barrierIndex": 73.9,
+      "improvementProbability": 82.9,
+      "scoreFactors": {
+        "need": {
+          "score": 97.5,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 52,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade D · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 31.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": null,
+              "unit": null,
+              "weight": 0.2,
+              "context": "Not enough years to trend"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 32.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 1458,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Amazon Web Services"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 0,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.3% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 99.2,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 31.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 12,
+            "context": "4 subgroups flagged: Black or African American, Economically Disadvantaged, Homeless, Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 31.7,
+          "formula": "need × opportunity / 100",
+          "derivation": "97.5 × 32.5 / 100 = 31.7",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2200300",
+      "districtId": "caddo-parish"
+    },
+    {
+      "id": "009011",
+      "name": "Caddo Heights Math/Science Elementary School",
+      "lat": 32.463904,
+      "lng": -93.763218,
+      "parish": "Caddo",
+      "schoolSystem": "Caddo Parish",
+      "sps2025": 43.8,
+      "letterGrade": "F",
+      "spsTrend": {
+        "2022": 49.6,
+        "2023": 57.6,
+        "2024": 51.2,
+        "2025": 43.8
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 5,
+        "equity_subgroups": "Black or African American, Economically Disadvantaged, Homeless, Students with Disabilities",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 92.5,
+        "opportunity": 32.5,
+        "equity": 99.2,
+        "intersection": 30.1
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "1702 Corbitt Street, Shreveport, 71108",
+      "gradeConfig": "PS,PK4,K-5",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": "Amazon Web Services",
+      "ledTotalJobs": 1458,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 3,
+      "clusterLabel": "High-poverty · Homelessness-affected · improving",
+      "barrierIndex": 73.9,
+      "improvementProbability": 80,
+      "scoreFactors": {
+        "need": {
+          "score": 92.5,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 43.8,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade F · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 31.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": -5.8,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Declining — increases need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 32.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 1458,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Amazon Web Services"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 0,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.3% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 99.2,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 31.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 12,
+            "context": "4 subgroups flagged: Black or African American, Economically Disadvantaged, Homeless, Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 30.1,
+          "formula": "need × opportunity / 100",
+          "derivation": "92.5 × 32.5 / 100 = 30.1",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2200300",
+      "districtId": "caddo-parish"
+    },
+    {
+      "id": "009018",
+      "name": "Creswell Elementary School",
+      "lat": 32.483541,
+      "lng": -93.741655,
+      "parish": "Caddo",
+      "schoolSystem": "Caddo Parish",
+      "sps2025": 44.9,
+      "letterGrade": "F",
+      "spsTrend": {
+        "2022": 52.7,
+        "2023": 58.8,
+        "2024": 50.3,
+        "2025": 44.9
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 6,
+        "equity_subgroups": "Black or African American, Economically Disadvantaged, English Learner, Hispanic/Latino, Students with Disabilities",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 91.6,
+        "opportunity": 32.5,
+        "equity": 100,
+        "intersection": 29.8
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "2901 Creswell Avenue, Shreveport, 71104",
+      "gradeConfig": "PS,PK,K-5",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": "Amazon Web Services",
+      "ledTotalJobs": 1458,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 2,
+      "clusterLabel": "Mid-poverty · Hispanic-flagged",
+      "barrierIndex": 78.9,
+      "improvementProbability": 91.5,
+      "scoreFactors": {
+        "need": {
+          "score": 91.6,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 44.9,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade F · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 31.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": -7.8,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Declining — increases need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 32.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 1458,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Amazon Web Services"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 0,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.3% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 31.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 15,
+            "context": "5 subgroups flagged: Black or African American, Economically Disadvantaged, English Learner, Hispanic/Latino, Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 29.8,
+          "formula": "need × opportunity / 100",
+          "derivation": "91.6 × 32.5 / 100 = 29.8",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2200300",
+      "districtId": "caddo-parish"
+    },
+    {
+      "id": "009072",
+      "name": "Westwood Elementary School",
+      "lat": 32.437427,
+      "lng": -93.797195,
+      "parish": "Caddo",
+      "schoolSystem": "Caddo Parish",
+      "sps2025": 45.7,
+      "letterGrade": "F",
+      "spsTrend": {
+        "2022": 54.8,
+        "2023": 56.3,
+        "2024": 47.1,
+        "2025": 45.7
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 4,
+        "equity_subgroups": "Black or African American, Economically Disadvantaged, Students with Disabilities",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 91.2,
+        "opportunity": 32.5,
+        "equity": 83.1,
+        "intersection": 29.6
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "7325 Jewella Avenue, Shreveport, 71108",
+      "gradeConfig": "PS,PK4,K-5",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": "Amazon Web Services",
+      "ledTotalJobs": 1458,
+      "frlPct": 96.7,
+      "spedPct": 10.7,
+      "clusterId": 4,
+      "clusterLabel": "High-poverty · Black-majority-flagged",
+      "barrierIndex": 58.9,
+      "improvementProbability": 76.4,
+      "scoreFactors": {
+        "need": {
+          "score": 91.2,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 45.7,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade F · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 31.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": -9.1,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Declining — increases need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 32.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 1458,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Amazon Web Services"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 0,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.3% · falling unemployment is positive"
+            }
+          ]
+        },
+        "equity": {
+          "score": 83.1,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": 96.7,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Higher FRL → more underserved students"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 31.5,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": 10.7,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Higher SPED → often under-resourced populations"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 9,
+            "context": "3 subgroups flagged: Black or African American, Economically Disadvantaged, Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 29.6,
+          "formula": "need × opportunity / 100",
+          "derivation": "91.2 × 32.5 / 100 = 29.6",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2200300",
+      "districtId": "caddo-parish"
+    },
+    {
+      "id": "051018",
+      "name": "LaGrange Elementary School",
+      "lat": 29.792205,
+      "lng": -91.523468,
+      "parish": "St. Mary",
+      "schoolSystem": "St. Mary Parish",
+      "sps2025": 57.6,
+      "letterGrade": "D",
+      "spsTrend": {
+        "2022": 42.4,
+        "2023": 44.9,
+        "2024": 47.9,
+        "2025": 57.6
+      },
+      "interventionUrgency": "CRITICAL",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 4,
+        "equity_subgroups": "Black or African American, Economically Disadvantaged, Students with Disabilities",
+        "on_track_exit": true
+      },
+      "scores": {
+        "need": 81,
+        "opportunity": 36.2,
+        "equity": 97.9,
+        "intersection": 29.3
+      },
+      "bucket": "BUILD_TRANSFORM",
+      "address": "2129 Chatsworth Road, Franklin, 70538",
+      "gradeConfig": "PS,PK,K-5",
+      "sini_short": "CIR",
+      "onTrackExit": true,
+      "ledTopCompany": "Saronic Technologies",
+      "ledTotalJobs": 3270,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 4,
+      "clusterLabel": "High-poverty · Black-majority-flagged",
+      "barrierIndex": 60.8,
+      "improvementProbability": 78,
+      "scoreFactors": {
+        "need": {
+          "score": 81,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 57.6,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade D · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 34.6,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 15.2,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 10,
+            "context": "Comprehensive Intervention Required · on track to exit in 2026 (−5)"
+          }
+        },
+        "opportunity": {
+          "score": 36.2,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 3270,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "Top: Saronic Technologies"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 2.6315789474,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 3.9% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 97.9,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": 34.6,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "CHR 2024 — % Children in Poverty (SAIPE)"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 9,
+            "context": "3 subgroups flagged: Black or African American, Economically Disadvantaged, Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 29.3,
+          "formula": "need × opportunity / 100",
+          "derivation": "81.0 × 36.2 / 100 = 29.3",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      },
+      "districtGeoid": "2201620",
+      "districtId": "st-mary-parish"
+    }
+  ]
+}

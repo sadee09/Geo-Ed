@@ -1,0 +1,1588 @@
+{
+  "schools": [
+    {
+      "id": "001036",
+      "name": "AMIKids Acadiana",
+      "lat": 30.327815,
+      "lng": -92.231198,
+      "parish": "Statewide",
+      "schoolSystem": "Juvenile Site",
+      "sps2025": 35.5,
+      "letterGrade": "F",
+      "spsTrend": {
+        "2025": 35.5
+      },
+      "interventionUrgency": "URGENT",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 2,
+        "equity_subgroups": "Economically Disadvantaged",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 100,
+        "opportunity": 20.5,
+        "equity": 100,
+        "intersection": 20.5
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "611 Celestine La Tortue Road, Branch, 70516",
+      "gradeConfig": "6-12",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": null,
+      "ledTotalJobs": 0,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 4,
+      "clusterLabel": "High-poverty · Black-majority-flagged",
+      "barrierIndex": 34.3,
+      "improvementProbability": 50.8,
+      "scoreFactors": {
+        "need": {
+          "score": 100,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 35.5,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade F · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": null,
+              "unit": null,
+              "weight": 0.2,
+              "context": "Not enough years to trend"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 20.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 0,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "No major LED-announced investment landing in this parish"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 4.6511627907,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.5% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 3,
+            "context": "1 subgroup flagged: Economically Disadvantaged"
+          }
+        },
+        "intersection": {
+          "score": 20.5,
+          "formula": "need × opportunity / 100",
+          "derivation": "100.0 × 20.5 / 100 = 20.5",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      }
+    },
+    {
+      "id": "101043",
+      "name": "Louisiana School for the Deaf",
+      "lat": null,
+      "lng": null,
+      "parish": "Statewide",
+      "schoolSystem": "Special School District",
+      "sps2025": 47.6,
+      "letterGrade": "F",
+      "spsTrend": {
+        "2022": 46.2,
+        "2023": 26.9,
+        "2024": 54.3,
+        "2025": 47.6
+      },
+      "interventionUrgency": "URGENT",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 1,
+        "equity_subgroups": "",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 100,
+        "opportunity": 20.5,
+        "equity": 100,
+        "intersection": 20.5
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "2888 Brightside Lane, Baton Rouge, 70802",
+      "gradeConfig": "PS,PK4,K-12",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": null,
+      "ledTotalJobs": 0,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 1,
+      "clusterLabel": "Mid-poverty · improving",
+      "barrierIndex": 14.3,
+      "improvementProbability": 76.5,
+      "scoreFactors": {
+        "need": {
+          "score": 100,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 47.6,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade F · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 1.4,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 20.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 0,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "No major LED-announced investment landing in this parish"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 4.6511627907,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.5% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ]
+        },
+        "intersection": {
+          "score": 20.5,
+          "formula": "need × opportunity / 100",
+          "derivation": "100.0 × 20.5 / 100 = 20.5",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      }
+    },
+    {
+      "id": "101010",
+      "name": "Pinecrest Supports & Services Center",
+      "lat": 31.3641,
+      "lng": -92.4048,
+      "parish": "Statewide",
+      "schoolSystem": "Special School District",
+      "sps2025": 9.7,
+      "letterGrade": "F",
+      "spsTrend": {
+        "2025": 9.7
+      },
+      "interventionUrgency": "URGENT",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 1,
+        "equity_subgroups": "",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 100,
+        "opportunity": 20.5,
+        "equity": 100,
+        "intersection": 20.5
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "5191 Pinecrest Dr. OPC/Dental claim Bldg, Pineville, 71360",
+      "gradeConfig": "K-12",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": null,
+      "ledTotalJobs": 0,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 0,
+      "clusterLabel": "Mid-poverty · SpEd-heavy · improving",
+      "barrierIndex": 14.3,
+      "improvementProbability": 73.6,
+      "scoreFactors": {
+        "need": {
+          "score": 100,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 9.7,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade F · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": null,
+              "unit": null,
+              "weight": 0.2,
+              "context": "Not enough years to trend"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 20.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 0,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "No major LED-announced investment landing in this parish"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 4.6511627907,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.5% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ]
+        },
+        "intersection": {
+          "score": 20.5,
+          "formula": "need × opportunity / 100",
+          "derivation": "100.0 × 20.5 / 100 = 20.5",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      }
+    },
+    {
+      "id": "041008",
+      "name": "Ware Youth Center",
+      "lat": 32.0779,
+      "lng": -93.3753,
+      "parish": "Statewide",
+      "schoolSystem": "Juvenile Site",
+      "sps2025": 38.2,
+      "letterGrade": "F",
+      "spsTrend": {
+        "2022": 7.1,
+        "2023": 48.3,
+        "2024": 51.7,
+        "2025": 38.2
+      },
+      "interventionUrgency": "URGENT",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 2,
+        "equity_subgroups": "Economically Disadvantaged",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 100,
+        "opportunity": 20.5,
+        "equity": 100,
+        "intersection": 20.5
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "3565 Highway 71, Coushatta, 71019",
+      "gradeConfig": "K-12",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": null,
+      "ledTotalJobs": 0,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 4,
+      "clusterLabel": "High-poverty · Black-majority-flagged",
+      "barrierIndex": 34.3,
+      "improvementProbability": 53.9,
+      "scoreFactors": {
+        "need": {
+          "score": 100,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 38.2,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade F · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 31.1,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 20.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 0,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "No major LED-announced investment landing in this parish"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 4.6511627907,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.5% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 3,
+            "context": "1 subgroup flagged: Economically Disadvantaged"
+          }
+        },
+        "intersection": {
+          "score": 20.5,
+          "formula": "need × opportunity / 100",
+          "derivation": "100.0 × 20.5 / 100 = 20.5",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      }
+    },
+    {
+      "id": "033010",
+      "name": "Christian Acres Alternative School",
+      "lat": 32.4068,
+      "lng": -91.1733,
+      "parish": "Statewide",
+      "schoolSystem": "Juvenile Site",
+      "sps2025": 55.1,
+      "letterGrade": "D",
+      "spsTrend": {
+        "2022": 38.3,
+        "2023": 54.4,
+        "2024": 72.8,
+        "2025": 55.1
+      },
+      "interventionUrgency": "URGENT",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 3,
+        "equity_subgroups": "Black or African American, Economically Disadvantaged",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 96.2,
+        "opportunity": 20.5,
+        "equity": 100,
+        "intersection": 19.7
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "200 Loop Road, Tallulah, 71282",
+      "gradeConfig": "6-12",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": null,
+      "ledTotalJobs": 0,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 4,
+      "clusterLabel": "High-poverty · Black-majority-flagged",
+      "barrierIndex": 39.3,
+      "improvementProbability": 58.1,
+      "scoreFactors": {
+        "need": {
+          "score": 96.2,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 55.1,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade D · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 16.8,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 20.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 0,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "No major LED-announced investment landing in this parish"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 4.6511627907,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.5% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 6,
+            "context": "2 subgroups flagged: Black or African American, Economically Disadvantaged"
+          }
+        },
+        "intersection": {
+          "score": 19.7,
+          "formula": "need × opportunity / 100",
+          "derivation": "96.2 × 20.5 / 100 = 19.7",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      }
+    },
+    {
+      "id": "101042",
+      "name": "Louisiana School for the Visually Impaired",
+      "lat": null,
+      "lng": null,
+      "parish": "Statewide",
+      "schoolSystem": "Special School District",
+      "sps2025": 65.8,
+      "letterGrade": "C",
+      "spsTrend": {
+        "2022": 74.8,
+        "2023": 62.7,
+        "2024": 57.8,
+        "2025": 65.8
+      },
+      "interventionUrgency": "URGENT",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 1,
+        "equity_subgroups": "",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 87.3,
+        "opportunity": 20.5,
+        "equity": 100,
+        "intersection": 17.9
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "2888 Brightside Lane, Baton Rouge, 70820",
+      "gradeConfig": "PS,PK4,K-12",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": null,
+      "ledTotalJobs": 0,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 1,
+      "clusterLabel": "Mid-poverty · improving",
+      "barrierIndex": 14.3,
+      "improvementProbability": 85.3,
+      "scoreFactors": {
+        "need": {
+          "score": 87.3,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 65.8,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade C · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": -9,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Declining — increases need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 20.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 0,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "No major LED-announced investment landing in this parish"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 4.6511627907,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.5% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ]
+        },
+        "intersection": {
+          "score": 17.9,
+          "formula": "need × opportunity / 100",
+          "derivation": "87.3 × 20.5 / 100 = 17.9",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      }
+    },
+    {
+      "id": "053045",
+      "name": "Florida Parishes Juvenile Detention Center",
+      "lat": 30.492854,
+      "lng": -90.151997,
+      "parish": "Statewide",
+      "schoolSystem": "Juvenile Site",
+      "sps2025": 59.4,
+      "letterGrade": "D",
+      "spsTrend": {
+        "2024": 51,
+        "2025": 59.4
+      },
+      "interventionUrgency": "URGENT",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 2,
+        "equity_subgroups": "Economically Disadvantaged",
+        "on_track_exit": true
+      },
+      "scores": {
+        "need": 82,
+        "opportunity": 20.5,
+        "equity": 100,
+        "intersection": 16.8
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "28528 Highway 190, Covington, 70433",
+      "gradeConfig": "3-12",
+      "sini_short": "CIR",
+      "onTrackExit": true,
+      "ledTopCompany": null,
+      "ledTotalJobs": 0,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 1,
+      "clusterLabel": "Mid-poverty · improving",
+      "barrierIndex": 34.3,
+      "improvementProbability": 67.7,
+      "scoreFactors": {
+        "need": {
+          "score": 82,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 59.4,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade D · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": null,
+              "unit": null,
+              "weight": 0.2,
+              "context": "Not enough years to trend"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 10,
+            "context": "Comprehensive Intervention Required · on track to exit in 2026 (−5)"
+          }
+        },
+        "opportunity": {
+          "score": 20.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 0,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "No major LED-announced investment landing in this parish"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 4.6511627907,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.5% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 3,
+            "context": "1 subgroup flagged: Economically Disadvantaged"
+          }
+        },
+        "intersection": {
+          "score": 16.8,
+          "formula": "need × opportunity / 100",
+          "derivation": "82.0 × 20.5 / 100 = 16.8",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      }
+    },
+    {
+      "id": "A02003",
+      "name": "Southside Alternative High School",
+      "lat": 32.451891,
+      "lng": -92.111331,
+      "parish": "Statewide",
+      "schoolSystem": "Office of Juvenile Justice",
+      "sps2025": 81.6,
+      "letterGrade": "C",
+      "spsTrend": {
+        "2022": 58.8,
+        "2023": 70,
+        "2024": 76.7,
+        "2025": 81.6
+      },
+      "interventionUrgency": "URGENT",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 1,
+        "equity_subgroups": "",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 73.8,
+        "opportunity": 20.5,
+        "equity": 100,
+        "intersection": 15.1
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "4701 South Grand St., Monroe, 71202",
+      "gradeConfig": "1-12",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": null,
+      "ledTotalJobs": 0,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 1,
+      "clusterLabel": "Mid-poverty · improving",
+      "barrierIndex": 14.3,
+      "improvementProbability": 89.2,
+      "scoreFactors": {
+        "need": {
+          "score": 73.8,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 81.6,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade C · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 22.8,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 20.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 0,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "No major LED-announced investment landing in this parish"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 4.6511627907,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.5% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ]
+        },
+        "intersection": {
+          "score": 15.1,
+          "formula": "need × opportunity / 100",
+          "derivation": "73.8 × 20.5 / 100 = 15.1",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      }
+    },
+    {
+      "id": "A02004",
+      "name": "Central Southwest Alternative High School",
+      "lat": null,
+      "lng": null,
+      "parish": "Statewide",
+      "schoolSystem": "Office of Juvenile Justice",
+      "sps2025": 84.8,
+      "letterGrade": "C",
+      "spsTrend": {
+        "2022": 47.1,
+        "2023": 49.6,
+        "2024": 66.1,
+        "2025": 84.8
+      },
+      "interventionUrgency": "URGENT",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 1,
+        "equity_subgroups": "",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 70.7,
+        "opportunity": 20.5,
+        "equity": 100,
+        "intersection": 14.5
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "1536 Bordelon Rd., Bunkie, 71322",
+      "gradeConfig": "K-12",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": null,
+      "ledTotalJobs": 0,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 1,
+      "clusterLabel": "Mid-poverty · improving",
+      "barrierIndex": 14.3,
+      "improvementProbability": 90.1,
+      "scoreFactors": {
+        "need": {
+          "score": 70.7,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 84.8,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade C · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 37.7,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 20.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 0,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "No major LED-announced investment landing in this parish"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 4.6511627907,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.5% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ]
+        },
+        "intersection": {
+          "score": 14.5,
+          "formula": "need × opportunity / 100",
+          "derivation": "70.7 × 20.5 / 100 = 14.5",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      }
+    },
+    {
+      "id": "A02002",
+      "name": "Riverside Alternative High School",
+      "lat": 29.938517,
+      "lng": -90.168734,
+      "parish": "Statewide",
+      "schoolSystem": "Office of Juvenile Justice",
+      "sps2025": 116.1,
+      "letterGrade": "A",
+      "spsTrend": {
+        "2022": 69.5,
+        "2023": 85.1,
+        "2024": 101,
+        "2025": 116.1
+      },
+      "interventionUrgency": "URGENT",
+      "sini": {
+        "label": "Comprehensive Intervention Required",
+        "short": "CIR",
+        "worst_short": "CIR",
+        "subgroup_count": 1,
+        "equity_subgroups": "",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 47.6,
+        "opportunity": 20.5,
+        "equity": 100,
+        "intersection": 9.8
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "3225 River Road, Bridge City, 70094",
+      "gradeConfig": "1-12",
+      "sini_short": "CIR",
+      "onTrackExit": false,
+      "ledTopCompany": null,
+      "ledTotalJobs": 0,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 1,
+      "clusterLabel": "Mid-poverty · improving",
+      "barrierIndex": 14.3,
+      "improvementProbability": 95,
+      "scoreFactors": {
+        "need": {
+          "score": 47.6,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 116.1,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade A · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 46.6,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 15,
+            "context": "Comprehensive Intervention Required"
+          }
+        },
+        "opportunity": {
+          "score": 20.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 0,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "No major LED-announced investment landing in this parish"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 4.6511627907,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.5% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ]
+        },
+        "intersection": {
+          "score": 9.8,
+          "formula": "need × opportunity / 100",
+          "derivation": "47.6 × 20.5 / 100 = 9.8",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      }
+    },
+    {
+      "id": "345001",
+      "name": "University View Academy, Inc. (FRM LA Connections)",
+      "lat": 30.442734,
+      "lng": -91.100675,
+      "parish": "Statewide",
+      "schoolSystem": "University View Academy, Inc. (FRM LA Connections)",
+      "sps2025": 70.9,
+      "letterGrade": "C",
+      "spsTrend": {
+        "2022": 63.7,
+        "2023": 68.3,
+        "2024": 67.9,
+        "2025": 70.9
+      },
+      "interventionUrgency": "WATCH",
+      "sini": {
+        "label": null,
+        "short": null,
+        "worst_short": "UIN",
+        "subgroup_count": 1,
+        "equity_subgroups": "Students with Disabilities",
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 75.2,
+        "opportunity": 20.5,
+        "equity": 100,
+        "intersection": 15.4
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "3113 Valley Creek Dr, Baton Rouge, 70808",
+      "gradeConfig": "K-12",
+      "sini_short": "UIN",
+      "onTrackExit": false,
+      "ledTopCompany": null,
+      "ledTotalJobs": 0,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 0,
+      "clusterLabel": "Mid-poverty · SpEd-heavy · improving",
+      "barrierIndex": 29.3,
+      "improvementProbability": 18.5,
+      "scoreFactors": {
+        "need": {
+          "score": 75.2,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 70.9,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade C · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 7.2,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ],
+          "booster": {
+            "label": "State intervention (SINI) boost",
+            "boost": 4,
+            "context": "UIN"
+          }
+        },
+        "opportunity": {
+          "score": 20.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 0,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "No major LED-announced investment landing in this parish"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 4.6511627907,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.5% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ],
+          "booster": {
+            "label": "Equity subgroup boost",
+            "boost": 3,
+            "context": "1 subgroup flagged: Students with Disabilities"
+          }
+        },
+        "intersection": {
+          "score": 15.4,
+          "formula": "need × opportunity / 100",
+          "derivation": "75.2 × 20.5 / 100 = 15.4",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      }
+    },
+    {
+      "id": "WAG001",
+      "name": "Louisiana Virtual Charter Academy",
+      "lat": null,
+      "lng": null,
+      "parish": "Statewide",
+      "schoolSystem": "Louisiana Virtual Charter Academy",
+      "sps2025": 69,
+      "letterGrade": "C",
+      "spsTrend": {
+        "2022": 57.9,
+        "2023": 65,
+        "2024": 68.5,
+        "2025": 69
+      },
+      "interventionUrgency": null,
+      "sini": {
+        "label": null,
+        "short": null,
+        "worst_short": null,
+        "subgroup_count": 0,
+        "equity_subgroups": null,
+        "on_track_exit": false
+      },
+      "scores": {
+        "need": 71.5,
+        "opportunity": 20.5,
+        "equity": 100,
+        "intersection": 14.7
+      },
+      "bucket": "IMPROVE_EXISTING",
+      "address": "4962 Florida Blvd, Baton Rouge, 70806",
+      "gradeConfig": "K-12",
+      "sini_short": null,
+      "onTrackExit": false,
+      "ledTopCompany": null,
+      "ledTotalJobs": 0,
+      "frlPct": null,
+      "spedPct": null,
+      "clusterId": 1,
+      "clusterLabel": "Mid-poverty · improving",
+      "barrierIndex": 14.3,
+      "improvementProbability": 1.2,
+      "scoreFactors": {
+        "need": {
+          "score": 71.5,
+          "formula": "50% SPS + 30% poverty + 20% trend, + SINI boost",
+          "factors": [
+            {
+              "label": "School Performance Score (2025)",
+              "value": 69,
+              "unit": "SPS",
+              "weight": 0.5,
+              "context": "Letter grade C · lower SPS → higher need"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "SPS trend (2022 → 2025)",
+              "value": 11.1,
+              "unit": "pts",
+              "weight": 0.2,
+              "context": "Improving — reduces need"
+            }
+          ]
+        },
+        "opportunity": {
+          "score": 20.5,
+          "formula": "60% LED jobs in parish + 40% BLS unemployment trend",
+          "factors": [
+            {
+              "label": "Projected jobs (LED — parish-wide)",
+              "value": 0,
+              "unit": "jobs",
+              "weight": 0.6,
+              "context": "No major LED-announced investment landing in this parish"
+            },
+            {
+              "label": "MSA unemployment trend",
+              "value": 4.6511627907,
+              "unit": "% YoY",
+              "weight": 0.4,
+              "context": "Current rate 4.5% · rising unemployment reduces opportunity"
+            }
+          ]
+        },
+        "equity": {
+          "score": 100,
+          "formula": "50% FRL% + 30% poverty + 20% SPED%, + equity subgroup boost",
+          "factors": [
+            {
+              "label": "Free/Reduced Lunch %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.5,
+              "context": "Not reported for this school (RSD-eligible only) — uses default"
+            },
+            {
+              "label": "Parish poverty",
+              "value": null,
+              "unit": "%",
+              "weight": 0.3,
+              "context": "from Census / CHR"
+            },
+            {
+              "label": "Special Education %",
+              "value": null,
+              "unit": "%",
+              "weight": 0.2,
+              "context": "Not reported — uses default"
+            }
+          ]
+        },
+        "intersection": {
+          "score": 14.7,
+          "formula": "need × opportunity / 100",
+          "derivation": "71.5 × 20.5 / 100 = 14.7",
+          "context": "Strict — high only when failing schools sit in the path of major investment."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "scraped_at": "2026-07-07T15:41:12Z",
+  "source": "opportunitylouisiana.gov \u2014 LED press releases (verified)",
+  "data_policy": "Every record is scraped from a live LED press-release URL that returns HTTP 200. Numerical fields the article does not state are stored as null \u2014 they are NOT estimated or imputed.",
+  "count": 10,
+  "total_investments": 13,
+  "parishes": {
+    "Caddo": {
+      "parish": "Caddo",
+      "total_investment_usd": 6080000000,
+      "total_direct_jobs": 361,
+      "total_construction_jobs": 750,
+      "total_projected_jobs": 1458,
+      "investment_count": 3,
+      "sectors": [
+        "information_technology",
+        "manufacturing_advanced",
+        "energy_technology"
+      ],
+      "investments": [
+        {
+          "company": "Amazon Web Services",
+          "sector": "information_technology",
+          "investment_usd": 6000000000,
+          "direct_jobs": 270,
+          "indirect_jobs": 850,
+          "construction_jobs": 750,
+          "total_projected_jobs": 1120,
+          "avg_salary": null,
+          "announced_date": "2026-02-23",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/amazon-selects-louisiana-for-12-billion-data-center-campuses-in-major-u-s-expansion",
+          "notes": "$12B multi-campus data center spanning Caddo and Bossier parishes.",
+          "scraped_at": "2026-07-07T15:41:00Z"
+        },
+        {
+          "company": "Ascentek",
+          "sector": "manufacturing_advanced",
+          "investment_usd": 50000000,
+          "direct_jobs": 91,
+          "indirect_jobs": 247,
+          "construction_jobs": null,
+          "total_projected_jobs": 338,
+          "avg_salary": null,
+          "announced_date": "2025-06-27",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/ascentek-announces-50-million-investment-to-expand-and-enhance-manufacturing-and-distribution-facility-in-shreveport",
+          "notes": "$50M Shreveport facility expansion for advanced manufacturing.",
+          "scraped_at": "2026-07-07T15:41:11Z"
+        },
+        {
+          "company": "SLB",
+          "sector": "energy_technology",
+          "investment_usd": 30000000,
+          "direct_jobs": null,
+          "indirect_jobs": null,
+          "construction_jobs": null,
+          "total_projected_jobs": null,
+          "avg_salary": null,
+          "announced_date": "2025-12",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/louisiana-closes-record-year-with-new-investment-and-strong-momentum",
+          "notes": "SLB doubling its Shreveport footprint with $30M expansion. Job count not disclosed in LED summary; treat as unknown.",
+          "scraped_at": "2026-07-07T15:41:12Z"
+        }
+      ]
+    },
+    "Bossier": {
+      "parish": "Bossier",
+      "total_investment_usd": 6000000000,
+      "total_direct_jobs": 270,
+      "total_construction_jobs": 750,
+      "total_projected_jobs": 1120,
+      "investment_count": 1,
+      "sectors": [
+        "information_technology"
+      ],
+      "investments": [
+        {
+          "company": "Amazon Web Services",
+          "sector": "information_technology",
+          "investment_usd": 6000000000,
+          "direct_jobs": 270,
+          "indirect_jobs": 850,
+          "construction_jobs": 750,
+          "total_projected_jobs": 1120,
+          "avg_salary": null,
+          "announced_date": "2026-02-23",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/amazon-selects-louisiana-for-12-billion-data-center-campuses-in-major-u-s-expansion",
+          "notes": "$12B multi-campus data center spanning Caddo and Bossier parishes.",
+          "scraped_at": "2026-07-07T15:41:00Z"
+        }
+      ]
+    },
+    "St. Mary": {
+      "parish": "St. Mary",
+      "total_investment_usd": 300000000,
+      "total_direct_jobs": 1500,
+      "total_construction_jobs": 0,
+      "total_projected_jobs": 3270,
+      "investment_count": 1,
+      "sectors": [
+        "defense_maritime"
+      ],
+      "investments": [
+        {
+          "company": "Saronic Technologies",
+          "sector": "defense_maritime",
+          "investment_usd": 300000000,
+          "direct_jobs": 1500,
+          "indirect_jobs": 1770,
+          "construction_jobs": null,
+          "total_projected_jobs": 3270,
+          "avg_salary": 87936,
+          "announced_date": "2025-12-03",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/saronic-technologies-investing-300-million-to-expand-franklin-shipyard-creating-3200-jobs-in-louisianas-bayou-region",
+          "notes": "Autonomous surface vessel production expansion at former Gulf Craft shipyard, Franklin (St. Mary Parish).",
+          "scraped_at": "2026-07-07T15:41:01Z"
+        }
+      ]
+    },
+    "Ascension": {
+      "parish": "Ascension",
+      "total_investment_usd": 9800000000,
+      "total_direct_jobs": 1403,
+      "total_construction_jobs": 0,
+      "total_projected_jobs": 5814,
+      "investment_count": 2,
+      "sectors": [
+        "manufacturing_steel",
+        "manufacturing_industrial"
+      ],
+      "investments": [
+        {
+          "company": "Hyundai Steel Company",
+          "sector": "manufacturing_steel",
+          "investment_usd": 5800000000,
+          "direct_jobs": 1300,
+          "indirect_jobs": 4100,
+          "construction_jobs": null,
+          "total_projected_jobs": 5400,
+          "avg_salary": 95000,
+          "announced_date": "2025-03-24",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/louisiana-wins-again-governor-jeff-landry-led-secure-5-8-billion-hyundai-steel-plant",
+          "notes": "Ultra-low-carbon EAF steel mill. First Hyundai North American facility. RiverPlex MegaPark, Donaldsonville (Ascension).",
+          "scraped_at": "2026-07-07T15:41:02Z"
+        },
+        {
+          "company": "CF Industries / JERA / Mitsui (Blue Point Complex)",
+          "sector": "manufacturing_industrial",
+          "investment_usd": 4000000000,
+          "direct_jobs": 103,
+          "indirect_jobs": 311,
+          "construction_jobs": null,
+          "total_projected_jobs": 414,
+          "avg_salary": 110000,
+          "announced_date": "2025-04-08",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/another-louisiana-win-cf-industries-jera-and-mitsui-announce-4-billion-final-investment-decision-to-construct-worlds-largest-ammonia-facility-in-ascension-parish",
+          "notes": "$4B world's-largest low-carbon ammonia facility. RiverPlex MegaPark, west bank of Ascension Parish.",
+          "scraped_at": "2026-07-07T15:41:08Z"
+        }
+      ]
+    },
+    "Iberville": {
+      "parish": "Iberville",
+      "total_investment_usd": 3400000000,
+      "total_direct_jobs": 163,
+      "total_construction_jobs": 0,
+      "total_projected_jobs": 818,
+      "investment_count": 1,
+      "sectors": [
+        "manufacturing_chemical"
+      ],
+      "investments": [
+        {
+          "company": "Shintech Louisiana",
+          "sector": "manufacturing_chemical",
+          "investment_usd": 3400000000,
+          "direct_jobs": 163,
+          "indirect_jobs": 655,
+          "construction_jobs": null,
+          "total_projected_jobs": 818,
+          "avg_salary": 117329,
+          "announced_date": "2026-03-04",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/shintech-louisiana-announces-3-4-billion-expansion-building-on-25-years-of-growth-and-commitment",
+          "notes": "Second ethylene unit and fourth chlor-alkali/VCM unit at existing Iberville Parish facility.",
+          "scraped_at": "2026-07-07T15:41:03Z"
+        }
+      ]
+    },
+    "Richland": {
+      "parish": "Richland",
+      "total_investment_usd": 10000000000,
+      "total_direct_jobs": 0,
+      "total_construction_jobs": 5000,
+      "total_projected_jobs": 5000,
+      "investment_count": 1,
+      "sectors": [
+        "information_technology"
+      ],
+      "investments": [
+        {
+          "company": "Meta AI Data Center",
+          "sector": "information_technology",
+          "investment_usd": 10000000000,
+          "direct_jobs": null,
+          "indirect_jobs": null,
+          "construction_jobs": 5000,
+          "total_projected_jobs": 5000,
+          "avg_salary": null,
+          "announced_date": "2025-01-08",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/louisiana-earns-deal-of-the-year-award-for-historic-10-billion-meta-ai-data-center-project-in-northeast-louisiana",
+          "notes": "4M sq-ft campus on former Franklin Farm megasite, Richland Parish. Business Facilities 2024 Platinum Deal of the Year.",
+          "scraped_at": "2026-07-07T15:41:06Z"
+        }
+      ]
+    },
+    "Calcasieu": {
+      "parish": "Calcasieu",
+      "total_investment_usd": 17500000000,
+      "total_direct_jobs": 1300,
+      "total_construction_jobs": 0,
+      "total_projected_jobs": 1300,
+      "investment_count": 1,
+      "sectors": [
+        "energy_lng"
+      ],
+      "investments": [
+        {
+          "company": "Woodside Energy",
+          "sector": "energy_lng",
+          "investment_usd": 17500000000,
+          "direct_jobs": 1300,
+          "indirect_jobs": null,
+          "construction_jobs": null,
+          "total_projected_jobs": 1300,
+          "avg_salary": null,
+          "announced_date": "2025-04-28",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/historic-investment-woodside-energy-announces-17-5-billion-final-investment-decision-for-lng-facility-in-southwest-louisiana-becomes-largest-foreign-direct-investment-in-state-history",
+          "notes": "$17.5B Louisiana LNG export terminal \u2014 largest foreign direct investment in state history.",
+          "scraped_at": "2026-07-07T15:41:07Z"
+        }
+      ]
+    },
+    "West Feliciana": {
+      "parish": "West Feliciana",
+      "total_investment_usd": 10000000000,
+      "total_direct_jobs": 75,
+      "total_construction_jobs": 1000,
+      "total_projected_jobs": 268,
+      "investment_count": 1,
+      "sectors": [
+        "information_technology"
+      ],
+      "investments": [
+        {
+          "company": "Hut 8",
+          "sector": "information_technology",
+          "investment_usd": 10000000000,
+          "direct_jobs": 75,
+          "indirect_jobs": 193,
+          "construction_jobs": 1000,
+          "total_projected_jobs": 268,
+          "avg_salary": null,
+          "announced_date": "2025-12-17",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/hut-8-selects-southeast-louisiana-as-site-of-10-billion-artificial-intelligence-data-center",
+          "notes": "River Bend AI data center campus supporting Fluidstack (backed by Google). Phase I investment.",
+          "scraped_at": "2026-07-07T15:41:09Z"
+        }
+      ]
+    },
+    "Livingston": {
+      "parish": "Livingston",
+      "total_investment_usd": 25000000,
+      "total_direct_jobs": 76,
+      "total_construction_jobs": 0,
+      "total_projected_jobs": 212,
+      "investment_count": 1,
+      "sectors": [
+        "manufacturing_industrial"
+      ],
+      "investments": [
+        {
+          "company": "Epic Piping",
+          "sector": "manufacturing_industrial",
+          "investment_usd": 25000000,
+          "direct_jobs": 76,
+          "indirect_jobs": 136,
+          "construction_jobs": null,
+          "total_projected_jobs": 212,
+          "avg_salary": 58377,
+          "announced_date": "2025-12-10",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/epic-piping-expands-louisiana-operations-to-support-the-states-growing-data-center-and-energy-sectors",
+          "notes": "HQ expansion in Livingston Parish for natural gas, nuclear, and data-center pipe production.",
+          "scraped_at": "2026-07-07T15:41:10Z"
+        }
+      ]
+    },
+    "Unknown (Southeast Louisiana)": {
+      "parish": "Unknown (Southeast Louisiana)",
+      "total_investment_usd": 850000000,
+      "total_direct_jobs": 0,
+      "total_construction_jobs": 0,
+      "total_projected_jobs": 0,
+      "investment_count": 1,
+      "sectors": [
+        "manufacturing_advanced"
+      ],
+      "investments": [
+        {
+          "company": "ElementUSA",
+          "sector": "manufacturing_advanced",
+          "investment_usd": 850000000,
+          "direct_jobs": null,
+          "indirect_jobs": null,
+          "construction_jobs": null,
+          "total_projected_jobs": null,
+          "avg_salary": null,
+          "announced_date": "2025-12",
+          "status": "announced",
+          "source_url": "https://www.opportunitylouisiana.gov/news/louisiana-closes-record-year-with-new-investment-and-strong-momentum",
+          "notes": "ElementUSA rare-earth and critical-mineral refining facility. LED only states 'Southeast Louisiana' \u2014 exact parish not disclosed.",
+          "scraped_at": "2026-07-07T15:41:12Z"
+        }
+      ]
+    }
+  }
+}

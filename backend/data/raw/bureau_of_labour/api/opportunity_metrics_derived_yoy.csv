@@ -1,0 +1,10 @@
+region_key,metric_group,metric,series_id,current_year,current_period,current_value,year_ago_value,yoy_pct_change,interpretation
+louisiana_state,laus_unemployment,unemployment_rate_sa,LASST220000000000003,2026,M03,4.4,4.3,2.32558139534885,demand_pressure_proxy
+alexandria_msa,laus_unemployment,unemployment_rate_sa,LAUMT221078000000003,2026,M02,4.2,3.8,10.526315789473696,demand_pressure_proxy
+batonrouge_msa,laus_unemployment,unemployment_rate_sa,LAUMT221294000000003,2026,M02,4.2,3.8,10.526315789473696,demand_pressure_proxy
+lafayette_msa,laus_unemployment,unemployment_rate_sa,LAUMT222918000000003,2026,M02,4.0,3.6,11.111111111111107,demand_pressure_proxy
+lakecharles_msa,laus_unemployment,unemployment_rate_sa,LAUMT222934000000003,2026,M02,4.7,4.4,6.818181818181814,demand_pressure_proxy
+monroe_msa,laus_unemployment,unemployment_rate_sa,LAUMT223374000000003,2026,M02,4.9,4.9,0.0,demand_pressure_proxy
+neworleans_msa,laus_unemployment,unemployment_rate_sa,LAUMT223538000000003,2026,M02,4.5,4.1,9.75609756097562,demand_pressure_proxy
+shreveport_msa,laus_unemployment,unemployment_rate_sa,LAUMT224334000000003,2026,M02,4.5,4.2,7.142857142857138,demand_pressure_proxy
+regional_division,cpi,cpi_u_west_south_central_sa,CUUR0370SA0,2026,M04,131.429,127.363,3.1924499265877864,employment_growth_proxy
